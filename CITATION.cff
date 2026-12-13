@@ -1,0 +1,57 @@
+cff-version: "1.2.0"
+message: "Please cite the preprint identified in the preferred citation."
+title: "Quantitative simultaneous quantum recovery from overlap permanents, subgroup immanant monotonicity, and multi-photon interferometry"
+authors:
+  - family-names: "Wu"
+    given-names: "Peiwei"
+    orcid: "https://orcid.org/0009-0008-3096-1669"
+  - family-names: "Peng"
+    given-names: "Qian"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+    email: "qianpeng@student.unimelb.edu.au"
+contact:
+  - family-names: "Peng"
+    given-names: "Qian"
+    orcid: "https://orcid.org/0009-0009-2486-2485"
+    email: "qianpeng@student.unimelb.edu.au"
+version: "1.0.0"
+date-released: "2026-12-13"
+repository-code: "https://github.com/zxcipo753/quantum-channel-immanant-monotonicity-petz-recovery"
+license: "MIT"
+abstract: >-
+  The increase in the permanent of the Petz–Rényi overlap matrix controls the
+  worst trace-norm error of a single recovery channel for a finite quantum
+  experiment. The optimal dimension-free exponent is 1/4 for two states,
+  1/5 for three, and 1/8 for every fixed size at least four. For classical
+  experiments it is 1/2 at every size at least two. A prescribed Petz channel
+  based on a mixture with positive weights admits a bound with exponent 1/24.
+  We characterize which pairs equality of a subgroup permanent detects,
+  give necessary and sufficient character inequalities for decreasing
+  subgroup immanants, and determine the cycle phases governing Gaussian
+  intensity tests and multi-photon interference.
+keywords:
+  - quantum statistical experiments
+  - simultaneous recovery
+  - Petz recovery map
+  - Petz–Rényi overlaps
+  - matrix permanents
+  - subgroup immanants
+  - finite group characters
+  - Gaussian intensity moments
+  - multi-photon interference
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Quantitative simultaneous quantum recovery from overlap permanents, subgroup immanant monotonicity, and multi-photon interferometry"
+  authors:
+    - family-names: "Wu"
+      given-names: "Peiwei"
+      orcid: "https://orcid.org/0009-0008-3096-1669"
+    - family-names: "Peng"
+      given-names: "Qian"
+      orcid: "https://orcid.org/0009-0009-2486-2485"
+      email: "qianpeng@student.unimelb.edu.au"
+  year: 2026
+  date-published: "2026-12-13"
+  version: "1.0.0"
+  url: "https://github.com/zxcipo753/quantum-channel-immanant-monotonicity-petz-recovery"

@@ -1,0 +1,33 @@
+{
+  "title": "Quantitative simultaneous quantum recovery from overlap permanents, subgroup immanant monotonicity, and multi-photon interferometry",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "creators": [
+    {
+      "name": "Wu, Peiwei",
+      "orcid": "0009-0008-3096-1669",
+      "affiliations": []
+    },
+    {
+      "name": "Peng, Qian",
+      "orcid": "0009-0009-2486-2485",
+      "affiliations": []
+    }
+  ],
+  "version": "1.0.0",
+  "publication_date": "2026-12-13",
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "quantum statistical experiments",
+    "simultaneous recovery",
+    "Petz recovery map",
+    "Petz–Rényi overlaps",
+    "matrix permanents",
+    "subgroup immanants",
+    "finite group characters",
+    "Gaussian intensity moments",
+    "multi-photon interference"
+  ],
+  "description": "<p>For a finite family of quantum states and a channel, let D be the increase in the permanent of the Petz–Rényi overlap matrix at a fixed exponent strictly between zero and one. The optimal power of D in a dimension-free bound on the worst trace-norm error of a single recovery channel is 1/4 for two states, 1/5 for three, and 1/8 for every fixed size at least four. For classical experiments the optimal power is 1/2 at every size at least two. The three-state estimate uses both directed triangles in the permanent and a spectral projection of the error of a minimizing contraction.</p><p>Equality is equivalent to simultaneous recovery even for states with kernels. Petz channels based on arbitrary mixtures with positive weights, their fixed rotations and a continuous average admit an estimate with exponent 1/24. In contrast, a growing family can preserve every root fidelity while the optimal error tends to two.</p><p>A support graph criterion identifies the recoverable subsets certified by equality of a subgroup permanent. Universal decrease of subgroup immanants is equivalent to a countable family of character inequalities. Finite classifications cover the full symmetric group, every action through five letters and several classes of abelian actions.</p><p>For complex Gaussian covariances with fixed edge phases, the signs of the real parts of cycle products characterize monotonicity of intensity transforms and their associated moments. Canonical purifications realize the affinity permanent as a scaled bunching probability at a specified balanced port. Direct injection of mixed states can change the bunching probability in either direction.</p>"
+}

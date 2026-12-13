@@ -1,0 +1,2171 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=1.06in,headheight=14pt]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{microtype,booktabs,xcolor}
+\definecolor{inkblue}{RGB}{20,62,101}
+\usepackage[colorlinks=true,linkcolor=inkblue,citecolor=inkblue,urlcolor=inkblue]{hyperref}
+\hypersetup{pdftitle={Quantitative simultaneous quantum recovery from overlap permanents, subgroup immanant monotonicity, and multi-photon interferometry}, pdfauthor={Peiwei Wu and Qian Peng}}
+
+\allowdisplaybreaks[2]
+\setlength{\emergencystretch}{1.5em}
+\raggedbottom
+\hyphenation{Antigravity}
+\clubpenalty=5000
+\widowpenalty=5000
+\displaywidowpenalty=5000
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}{Proposition}
+\renewcommand{\theproposition}{\Alph{proposition}}
+\theoremstyle{definition}
+\newtheorem{definition}{Definition}[section]
+\newtheorem{example}{Example}[section]
+\theoremstyle{remark}
+\newtheorem{remark}{Remark}[section]
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\per}{per}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\diag}{diag}
+\DeclareMathOperator{\id}{id}
+\DeclareMathOperator{\sgn}{sign}
+\renewcommand{\Re}{\operatorname{Re}}
+\renewcommand{\Im}{\operatorname{Im}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\ii}{\mathrm{i}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathcal{R}}
+\newcommand{\epsopt}{\varepsilon_*}
+
+\title{Quantitative simultaneous quantum recovery from overlap permanents, subgroup immanant monotonicity, and multi-photon interferometry}
+\makeatletter
+\let\fulltitle\@title
+\renewcommand{\@title}{\parbox{0.84\textwidth}{\centering\fulltitle}}
+\makeatother
+\author{Peiwei Wu \and Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.}}
+\date{December 13, 2026}
+
+\begin{document}
+\maketitle
+\setlength{\abovedisplayskip}{10pt plus 2pt minus 4pt}
+\setlength{\belowdisplayskip}{10pt plus 2pt minus 4pt}
+
+\begin{abstract}
+How accurately can a single channel recover a finite family of quantum states if the permanent of their Petz--R\'enyi overlap matrix increases by \(D\)?
+For each fixed \(0<\alpha<1\), we determine the optimal exponent in a dimension-free bound on the worst trace-norm error. It is \(1/4\) for two states, \(1/5\) for three and \(1/8\) for every fixed family size at least four. For classical experiments it is \(1/2\) at every nontrivial size. A polar decomposition aligns two families of rectangular matrices even for singular states. With three labels, the two directed triangle terms give a stronger estimate after spectral localization. For a prescribed Petz channel based on any mixture with positive weights, its fixed rotations and a continuous average, we obtain exponent \(1/24\). The entire root fidelity array can remain unchanged while the optimal error tends to two.
+
+For subgroup immanants we determine which pairs equality forces to be recoverable and characterize universal decrease by countably many explicit character inequalities. We give a normal-subgroup criterion for nonpositive real parts off the identity and finite classifications for several families of actions. Finally we characterize the cycle phases governing Gaussian intensity statistics and identify the optical preparations and measurements that realize these tests.
+\end{abstract}
+
+\section{Experiments and the question of stability}\label{sec:intro}
+
+A channel acts on an unknown member of a finite family of states.
+A recovery map has access to the output, but it does not know which state was sent.
+How much can we say about its worst error from a single scalar measurement on the family? We study this question for a permanent that, at the midpoint of the Petz--R\'enyi family, can be measured by photon bunching with canonical purifications.
+
+Let \(n\ge1\) and let \(\rho_1,\ldots,\rho_n\) be positive semidefinite matrices of trace one on a common finite-dimensional complex Hilbert space \(\mathcal H\).
+A channel \(\Phi\) is a completely positive trace-preserving linear map, with output space \(\mathcal H'\).
+Complete positivity means positivity after tensoring with every identity map.
+Put \(a_i=\Phi(\rho_i)\).
+Our measure of approximate reversibility is
+\[
+  \epsopt=\inf_{\R}\max_{1\le i\le n}\|\R(a_i)-\rho_i\|_1 ,
+\]
+where a \emph{single} channel \(\R\) acts on all the outputs.
+We use the unhalved trace norm.
+The subscripts \(1,2,\infty\) on matrix norms denote the sum, Euclidean norm and maximum of the singular values, respectively.
+We set every real or complex power to zero on the kernel, including the power with exponent zero.
+
+\begin{definition}[Overlap arrays]\label{def:arrays}
+For \(0<\alpha<1\) define the Petz--R\'enyi overlaps, the affinities and the root fidelities by
+\[
+  B_{ij}(\alpha)=\tr\rho_i^\alpha\rho_j^{1-\alpha},\qquad
+  K=B(1/2),\qquad F_{ij}=\|\sqrt{\rho_i}\sqrt{\rho_j}\|_1 .
+\]
+A prime denotes evaluation on the outputs. We suppress the exponent when it is fixed and write
+\[
+  \begin{aligned}
+ b_{ij}&=B'_{ij}-B_{ij}, & q_{ij}&=B'_{ij}B'_{ji}-B_{ij}B_{ji},\\
+ D&=\per B'-\per B, & \per M&=\sum_{\pi\in S_n}\prod_{i=1}^n M_{i,\pi(i)} .
+ \end{aligned}
+\]
+\end{definition}
+
+\paragraph{The recovery problem.}
+Gao and Wilde~\cite{GaoWilde} relate the loss of quantum \(f\)-divergences under processing to recovery by rotated Petz maps.
+Gao, Li, Marvian and Rouz\'{e}~\cite{GaoLi} characterize sufficiency for smooth full-support families through preservation of regular quantum Fisher information metrics.
+Here the data concern pairs of members of a finite experiment, possibly with different kernels.
+Bounds on divergences to a common reference are unavailable at the outset.
+Even if each pair admits a recovery map, those maps need not come with a prescription for acting on the entire family.
+
+Our first step is to lift the scalar gaps to the off-diagonal blocks of a difference of Gram matrices whose diagonal blocks vanish.
+A single polar decomposition then aligns the two families of columns.
+Theorem~\ref{thm:polar} gives an explicit weighted estimate and implies \(\epsopt=O_{n,\alpha}(D^{1/8})\).
+Corollary~\ref{thm:equivalence} identifies equality, and Proposition~\ref{prop:reference} gives the separate bound for a prescribed reference.
+The constants are uniform even as eigenvalues or overlaps vanish.
+
+\paragraph{Why the number of labels matters.}
+For \(n\ge2\), the optimal exponent is the largest \(\gamma\) for which \(\epsopt\le C(n,\alpha)D^\gamma\) holds in all dimensions.
+Theorems~\ref{thm:refinements}--\ref{thm:triple} give
+\[
+  \gamma_{\mathrm{quantum}}(n)=
+ \begin{cases}
+  1/4 & n=2,\\
+  1/5 & n=3,\\
+  1/8 & n\ge4,
+ \end{cases}
+ \qquad
+ \gamma_{\mathrm{classical}}(n)=1/2\quad(n\ge2).
+\]
+For four states, two binary distinctions can require the same output direction.
+The cross overlaps change only to fourth order in the tilt of the states.
+A permutation that uses a changed entry has to cross between the pairs at least twice.
+For three states the two directed triangles can register a change to first order.
+Exploiting this contribution requires a localized estimate for the error of a common contraction.
+For two states a binary decision projection suffices.
+Section~\ref{sec:fidelity} shows that even exact preservation of \(F\) allows \(\epsopt\) to tend to two as the number of labels grows.
+
+\paragraph{Permutation statistics and optical tests.}
+Sections~\ref{sec:subgroup}--\ref{sec:classification} ask what remains true when one sums over a subgroup and weights each permutation by a character.
+Theorem~\ref{thm:graph} gives the exact graph condition for recovery at equality.
+Theorem~\ref{thm:normal} gives a normal-subgroup criterion extending the two-class situation studied by Gagola~\cite{Gagola}.
+Theorem~\ref{thm:criterion} characterizes universal nonincrease by a countable set of arithmetic inequalities.
+Theorems~\ref{thm:symmetric-group}--\ref{thm:directed} and Proposition~\ref{prop:abelian} give finite descriptions for several classes of actions.
+Sections~\ref{sec:gaussian} and~\ref{sec:optics} identify the cycle phases that govern Gaussian intensity tests and the optical experiments that measure these statistics.
+The pure-state Gram criterion in Chefles, Jozsa and Winter~\cite{Chefles} and the three-photon phase observed by Menssen et al.~\cite{Menssen} give two points of comparison.
+We give self-contained proofs throughout.
+
+\subsection{Elementary matrix facts}\label{sec:matrix}
+
+We recall the finite-dimensional facts used in the proofs.
+The spectral theorem for a Hermitian matrix follows by maximizing its real quadratic form on the unit sphere, differentiating along orthogonal directions and iterating on the invariant orthogonal complement.
+Applying it to \(X^*X\) and normalizing the images under \(X\) of the eigenvectors with positive eigenvalues gives the singular value decomposition.
+Thus \(X=U|X|\) with \(|X|=(X^*X)^{1/2}\) and \(U\) isometric on the support.
+We can complete \(U\) to an isometry if the target is large enough.
+The same decomposition gives
+\(\|X\|_1=\max_{\|T\|_\infty\le1}|\tr TX|\)
+by pairing singular bases.
+Consequently \(\|XY\|_1\le\|X\|_2\|Y\|_2\) by applying Cauchy--Schwarz to the entries in the trace pairing.
+For Hermitian \(X\), the positive and negative parts give trace-norm contraction under every positive trace-preserving map by the triangle inequality.
+Maximization of \(\tr QX\) over \(0\le Q\le I\) gives \(\tr X_+\), by diagonalizing \(X\).
+
+Here are two square-root inequalities we will need.
+If \(0\le A\le B\), then \(\sqrt A\le\sqrt B\).
+Indeed, inversion reverses the positive definite order by conjugation and diagonalization, and
+\[
+  \sqrt A=c^{-1}\int_0^\infty t^{-1/2} A(A+tI)^{-1}\,dt,\qquad
+ c=\int_0^\infty u^{-1/2}(1+u)^{-1}\,du
+\]
+follows entrywise in an eigenbasis.
+For each positive \(t\) the matrix factor is \(I-t(A+tI)^{-1}\), so the integral preserves the order.
+We also have
+\begin{equation}\label{eq:roots}
+  \|\sqrt A-\sqrt B\|_2^2\le\|A-B\|_1.
+\end{equation}
+With \(T=\sqrt A-\sqrt B\), test \(A-B=\sqrt A T+T\sqrt B\) against \(\sgn T\).
+The resulting trace is \(\tr|T|(\sqrt A+\sqrt B)\ge\tr T^2\), since on each unit eigenvector of \(T\) the sum of two nonnegative expectations dominates their absolute difference.
+
+Every channel has an isometric realization.
+Apply the identity tensored with the channel to \(\sum_{kl}|k,k\rangle\langle l,l|\).
+Factor the positive result as a sum of outer products of vectors \(\sum_k |k\rangle\otimes V_h|k\rangle\).
+Reading off the blocks gives \(\Phi(X)=\sum_h V_h X V_h^*\) and trace preservation gives \(\sum_h V_h^*V_h=I\).
+Thus \(Vx=\sum_h V_h x\otimes|h\rangle\) is an isometry.
+Writing \(E\) for the space with basis \((|h\rangle)_h\), we use
+\[
+  A_i=V\rho_iV^*,\qquad a_i=\tr_E A_i=\Phi(\rho_i).
+\]
+Conjugation by an isometry preserves the three arrays in Definition~\ref{def:arrays}.
+To return to the original input one may use \(X\mapsto V^*XV+\tr((I-VV^*)X)\omega\) with any fixed state \(\omega\).
+This is a channel by decomposing the last term in eigenbases.
+We allow the same trace completion on unused output supports.
+
+A purification of \(A\) is a matrix \(X\) with \(XX^*=A\), viewed as a vector by listing its entries.
+After padding the two spaces to equal dimension, the singular value decomposition gives \(X=\sqrt A U\) for a unitary \(U\).
+Maximizing the absolute inner product of two such vectors gives \(F\) by trace-norm duality and polar decomposition.
+A partial trace leaves the old purifications available by enlarging the auxiliary space.
+Hence \(F'\ge F\) entrywise.
+
+All three arrays have entries in \([0,1]\) and unit diagonal.
+For \(B\) use eigenbases, weighting \(x^\alpha y^{1-\alpha}\le\alpha x+(1-\alpha)y\) by squared basis overlaps (the scalar inequality follows by differentiation).
+For \(F\) use Cauchy--Schwarz.
+The zeros of each array correspond precisely to orthogonal supports, by these expansions or the product of the square roots.
+The zero pattern is therefore symmetric, although \(B\) itself can be asymmetric even for diagonal states.
+The matrix \(K\) is the Hilbert--Schmidt Gram matrix of the square roots.
+All finite-dimensional maps and variational problems below are over complex spaces, with real parts of scalar products used in convex duality.
+
+\section{A residual estimate and a common recovery channel}\label{sec:residual}
+
+A scalar overlap records only a trace.
+To align all labels at once we will need the trace norm of an entire operator.
+We obtain it by writing the overlap gap as an integral of nonnegative quadratic errors.
+For \(0<\beta<1\) put
+\[
+  c_\beta=\int_0^\infty\frac{u^{-\beta}}{1+u}\,du,\qquad
+ C_\alpha=\frac{\sqrt{c_\alpha(1/\alpha+1/(1-\alpha))}}{c_{1/2}}.
+\]
+Both constants are finite and \(c_\beta=c_{1-\beta}\) by inversion.
+
+Write \(N=\binom n2\) for the number of unordered pairs.
+
+\begin{theorem}[Simultaneous recovery]\label{thm:polar}
+All \(b_{ij}\) are nonnegative.
+For any probability vector \(p\) with strictly positive entries there is an explicit common channel \(\R\) such that, with \(e_i=\|\R(a_i)-\rho_i\|_1\),
+\begin{equation}\label{eq:weighted}
+  \sum_i p_i e_i^2\le 4C_\alpha\sum_{i\ne j}\sqrt{p_ip_j}\sqrt{\min(b_{ij},b_{ji})}.
+\end{equation}
+In particular, for uniform weights and \(n\ge2\),
+\begin{equation}\label{eq:uniform}
+  \max_i e_i\le 2\sqrt{2C_\alpha}\,
+ \min\left\{N^{1/2}\max_{i\ne j}b_{ij}^{1/4},
+                  N^{3/8} D^{1/8}\right\}.
+\end{equation}
+The bounds may be capped at two.
+They are independent of the dimension, the supports and the spectra.
+For \(\ell=\log(\per B'/\per B)\) one may substitute \(n!(1-e^{-\ell})\) for \(D\), since \(1\le\per B\le\per B'\le n!\).
+\end{theorem}
+
+\begin{proof}
+\emph{A quadratic variational formula.} For positive semidefinite matrices \(A,B_0\), minimize over square matrices \(X\) of the same size
+\[
+  h_t(X)=\tr(I-X)^* A(I-X)+t\tr X B_0 X^*,\qquad t>0 .
+\]
+The normal equation is \(A(I-X)=t X B_0\).
+In left and right eigenbases the solution multiplies the identity entries by \(x/(x+ty)\), with value zero when \(x=y=0\).
+In particular the coefficient at \(x>0,\ y=0\) is one.
+The minimum is the sum of \(xty/(x+ty)\) times the squared basis overlaps, interpreting the summand as zero at a double zero.
+For any increment \(J\) from a solution the excess is exactly
+\begin{equation}\label{eq:excess}
+  \|\sqrt A J\|_2^2+t\|J\sqrt{B_0}\|_2^2,
+\end{equation}
+by expansion.
+Now use \(A=A_i,B_0=A_j\).
+On restricting to matrices \(X=X^{\mathrm{out}}\otimes I_E\), partial trace converts each term of \(h_t\) into the corresponding term for \(a_i,a_j\).
+The restricted minimum is therefore the output minimum.
+Let \(J_t\) be the lifted output solution minus the input solution and \(g(t)\) its excess.
+Integrating the minimum against \(t^{-1-\beta}\) and substituting \(t=xu/y\) gives \(c_\beta\tr A^{1-\beta} B_0^\beta\).
+Thus
+\[
+  \int_0^\infty t^{-1-\beta}g(t)\,dt=c_\beta(B_{ij}'(1-\beta)-B_{ij}(1-\beta))\ge0 .
+\]
+\emph{An operator estimate.} Integrate \(A(I-X)=tXB_0\) for the minimizer against \(t^{-3/2}/c_{1/2}\).
+In the two eigenbases the coefficient of the basis overlap becomes \(\sqrt{xy}\), so this yields \(\sqrt A\sqrt{B_0}\), including all zeros.
+Consequently
+\[
+  \begin{aligned}
+ D_{ij}&=\sqrt{a_i}\sqrt{a_j}-\tr_E(\sqrt{A_i}\sqrt{A_j})\\
+       &=c_{1/2}^{-1}\int_0^\infty t^{-3/2}\bigl(-\tr_E(A_iJ_t)\bigr)\,dt .
+ \end{aligned}
+\]
+The expression in parentheses equals \(t\tr_E(J_t A_j)\), by subtracting the two equations after partial trace.
+Test against a contraction tensored with the identity.
+The two representations and \eqref{eq:excess} give
+\[
+  \|\tr_E(A_iJ_t)\|_1
+ \le\min\{\|\sqrt{A_i}\|_2\|\sqrt{A_i}J_t\|_2,\,
+ t\|J_t\sqrt{A_j}\|_2\|\sqrt{A_j}\|_2\}
+ \le\min(1,\sqrt t)\sqrt{g(t)} .
+\]
+Apply Cauchy--Schwarz with the first factor \(t^{-(1+\beta)/2}\sqrt{g(t)}\). The squared integral for the second factor is
+\(\int_0^\infty t^{-2+\beta}\min(1,t)\,dt=1/\beta+1/(1-\beta)\).
+Using \(\beta=1-\alpha\) and \(\beta=\alpha\) in turn gives
+\begin{equation}\label{eq:residual}
+  \|D_{ij}\|_1\le C_\alpha\sqrt{\min(b_{ij},b_{ji})}.
+\end{equation}
+
+\emph{Simultaneous alignment.} For an orthonormal basis of \(E\) form the rectangular column maps
+\[
+  W_i=\sqrt{a_i},\qquad
+ Y_i x=\sum_h \sqrt{A_i}(x\otimes |h\rangle)\otimes |h\rangle .
+\]
+The last factor is a copy of \(E\).
+Then \(Y_i^*Y_j=\tr_E(\sqrt{A_i}\sqrt{A_j})\) and tracing out the copy from \(Y_iY_i^*\) gives \(A_i\).
+Form the two block rows
+\[
+  W=(\sqrt{p_1}W_1,\ldots,\sqrt{p_n}W_n),\qquad
+ Y=(\sqrt{p_1}Y_1,\ldots,\sqrt{p_n}Y_n).
+\] Write \(G=W^*W,\ G'=Y^*Y,\ d=\|G-G'\|_1\).
+The prime on \(G'\) distinguishes the second block Gram matrix.
+The diagonal blocks agree.
+By the triangle inequality \(d\le\sum_{i\ne j}\sqrt{p_i p_j}\|D_{ij}\|_1\).
+
+Take the polar isometry \(U\) of \(YW^*\), completing on the kernel and padding its target if necessary.
+This minimizes \(\|UW-Y\|_2^2\), whose minimum is \(2-2\|YW^*\|_1\) by trace duality.
+Padding can always be done by enlarging the last auxiliary factor.
+By the polar decompositions of \(Y,W\), the trace norm equals \(\|\sqrt{G'}\sqrt G\|_1\).
+The minimum is therefore at most \(\|\sqrt{G'}-\sqrt G\|_2^2\le d\) by \eqref{eq:roots}.
+Thus \(\sum_i p_i\|UW_i-Y_i\|_2^2\le d\).
+The recovery sends \(a\) to \(UaU^*\), discards the copy, and returns through \(V\) as above.
+Indeed \(UW_iW_i^*U^*=Ua_iU^*\), while \(Y_iY_i^*\) has marginal \(A_i\).
+Subtracting the two outer products one factor at a time and using trace-norm contraction gives
+\[
+  e_i\le(\|UW_i\|_2+\|Y_i\|_2)\|UW_i-Y_i\|_2=2\|UW_i-Y_i\|_2.
+\]
+Together with \eqref{eq:residual} this proves \eqref{eq:weighted}.
+The same purifications give a weighted mean root fidelity loss at most \(d/2\), by their real inner products and monotonicity under the final channel.
+
+\emph{From pairs to a permanent.} Every permutation product is nondecreasing, so \(D\ge\sum_{i<j}q_{ij}\) by retaining transpositions.
+Also \(q_{ij}\ge b_{ij}b_{ji}\), hence \(\sqrt{\min(b_{ij},b_{ji})}\le q_{ij}^{1/4}\).
+For uniform weights we therefore have
+\[
+  \max_i e_i^2\le 8C_\alpha\sum_{i<j}\sqrt{\min(b_{ij},b_{ji})}
+ \le 8C_\alpha\min\{N\max_{i\ne j}\sqrt{b_{ij}},N^{3/4}D^{1/4}\},
+\]
+where the second bound uses concavity. This proves \eqref{eq:uniform}.
+
+ For an individual directed gap we can also use interpolation. In fact \(B_{ij}'\le (B_{ji}')^\theta\) with \(\theta=\min(\alpha,1-\alpha)/\max(\alpha,1-\alpha)\). Write \(\alpha=\theta(1-\alpha)+(1-\theta)u\) with \(u=0\) for \(\alpha\le1/2\) and \(u=1\) otherwise. The endpoint sum is at most one. Scalar H\"older in the eigenbasis sum now gives the claim, by normalizing the two sums and applying the weighted arithmetic--geometric mean inequality. It follows that \(q_{ij}\ge b_{ij}B_{ji}'\ge b_{ij}^{1+1/\theta}\).
+\end{proof}
+
+\begin{example}[Asymmetric gaps]\label{ex:gaps}
+At \(\alpha=1/3\), merge two private atoms of masses \(1\) and \(1/64\) belonging to disjoint distributions.
+The two gaps are \(1/16\) and \(1/4\), while \(D=1/64\).
+Only the smaller gap is guaranteed to be at most \(\sqrt D\).
+\end{example}
+
+\subsection{Exact equivalences}\label{sec:exact}
+
+\begin{corollary}[Exact recovery]\label{thm:equivalence}
+Fix any one \(\alpha\in(0,1)\). The following conditions are equivalent.
+
+\begin{enumerate}
+\item A common channel recovers the experiment.
+\item All entries of \(B\) are preserved.
+\item For some integers \(r_i\ge1\) the permanent is preserved after repeating row \(i\) and column \(i\) with multiplicity \(r_i\) for each \(i\).
+In particular the ordinary permanent suffices.
+\item The reciprocal determinant \(L_B(z)=1/\det(I-\diag(z)B)\) is preserved at one point \(z_i>0\) in the common interior.
+\end{enumerate}
+
+At equality every Petz channel based on \(\sigma=\sum_i p_i\rho_i\), \(p_i>0,\ \sum_i p_i=1\), recovers all states.
+\end{corollary}
+
+\begin{proof}
+A recovery implies equality by processing twice.
+Conversely, entrywise equality gives a common recovery by \eqref{eq:weighted}.
+A strict change gives a strictly increasing transposition product by symmetry of the zero pattern, also for repeated labels.
+The common interior consists of the points where both weighted matrices have spectral radius less than one.
+For such a matrix \(T\),
+\[
+  1/\det(I-T)=\exp\sum_{k\ge1}\tr(T^k)/k .
+\]
+Indeed triangularize over the complex numbers by successively extending eigenvectors to bases and apply the scalar power series to the diagonal.
+The traces increase termwise, strictly at \(k=2\) when any edge changes.
+Positive tests sufficiently near zero exist by the row sum bound on eigenvalues.
+
+To identify the Petz channel, the common recovery already obtained also recovers \(\sigma\) by linearity.
+Apply \eqref{eq:excess} to \(A_i,S=\sum_i p_i A_i\), with \(s=\sum_i p_i a_i\).
+Since the pair \((\rho_i,\sigma)\) is recoverable, processing in both directions gives equality of its overlaps.
+The variational gap is zero at every \(t>0\) by nonnegativity, continuity and integration.
+Thus the two solutions act identically on \(\sqrt S\).
+Integrating \(X_t\) against \(t^{-1/2}/c_{1/2}\) on the right support of \(S\) gives \(\sqrt{A_i}S^{-1/2}\) by the scalar substitution.
+On the output side one gets \(\sqrt{a_i}s^{-1/2}\).
+Here \(S=V\sigma V^*\) and \(s=\Phi(\sigma)\).
+The support of \(A_i\) lies in that of \(S\), and \(S\) is supported on \(\supp s\otimes E\) since its trace on the complement is zero.
+Hence
+\[
+  \sqrt{A_i}=(\sqrt{a_i}s^{-1/2}\otimes I)\sqrt S.
+\]
+Taking the adjoint times this identity and pulling back through \(V\) yields
+\[
+  \mathcal P_{\Phi,\sigma}(a)=\sqrt\sigma\,\Phi^*(s^{-1/2}a s^{-1/2})\sqrt\sigma ,
+\]
+with \(\mathcal P_{\Phi,\sigma}(a_i)=\rho_i\), where \(\Phi^*(X)=\sum_h V_h^* X V_h\).
+This is completely positive and has output trace \(\tr(a\,\supp s)\), writing the support as a projection.
+Complete the missing trace as in Section~\ref{sec:intro}.
+The polar construction in \eqref{eq:weighted} is independent of this identification.
+\end{proof}
+
+\subsection{A quantitative bound for reference-dependent Petz channels}\label{sec:reference}
+
+If the recovering channel must be specified by a reference state, we can still control every label.
+For example, for two point masses and their uniform mixture, the overlap of a member with the mixture is \(2^{\alpha-1}\), whereas the mean of its two overlaps with the members is \(1/2\).
+Erasing both labels makes all these overlaps one.
+Thus even classically the gaps to the mixture cannot simply be read off by averaging the pairwise gaps.
+We first use the polar channel to estimate the affinity loss to the mixture.
+
+\begin{proposition}[Prescribed Petz channels]\label{prop:reference}
+Fix \(p_i>0,\ \sum p_i=1\), use the notation \(\sigma,s,S\) of Corollary~\ref{thm:equivalence} and its proof, and set
+\[
+  d_0=C_\alpha\sum_{i\ne j}\sqrt{p_i p_j}\sqrt{\min(b_{ij},b_{ji})},
+ \qquad \kappa_i=\min\{1,\sqrt{2d_0}(1+p_i^{-1/2})\}.
+\]
+Write \(c=c_{1/2}\) and \(c(t)=\int_0^\infty u^{-1/2+\ii t}(1+u)^{-1}du\), which is real and positive as proved below.
+For \(t\in\mathbb R\) define on \(\supp s\)
+\[
+  \mathcal P_t(a)=
+ \sigma^{1/2-\ii t}\Phi^*\!\left(s^{-1/2+\ii t}a\,s^{-1/2-\ii t}\right)
+ \sigma^{1/2+\ii t}.
+\]
+Use trace completion off the support. Then
+\begin{equation*}\tag{P}\label{eq:reference}
+  \|\mathcal P_t(a_i)-\rho_i\|_1
+ \le \frac{c}{c(t)}\,4\left(\frac{8\kappa_i}{c^2\sqrt{p_i}}\right)^{1/3}.
+\end{equation*}
+One may use \(d_0\le C_\alpha N^{3/4}D^{1/4}\) on the right, since \(2\sqrt{p_i p_j}\le1\).
+This gives power \(1/24\) for fixed positive weights, without any spectral parameter.
+At \(t=0\) the prefactor \(c/c(t)\) is one.
+The exponent for these prescribed maps is not claimed to be optimal.
+For the common probability density \(c(t)^2/\int_{\mathbb R} c(v)^2dv\) the averaged map satisfies the same estimate with that prefactor replaced by \(c\int c(t)dt/\int c(t)^2dt\).
+\end{proposition}
+
+\begin{proof}
+\emph{Passage to a mixture.} We use the recovery constructed in Theorem~\ref{thm:polar}.
+For any states \(A,B_0\), root fidelity squared is at most affinity.
+Indeed choose a unitary \(U\) attaining the trace norm.
+Apply Cauchy--Schwarz to the product of \(A^{1/4}B_0^{1/4}\) and \(B_0^{1/4}UA^{1/4}\) in the cyclic trace.
+The first squared Hilbert--Schmidt norm is the affinity and the second is at most one by Cauchy--Schwarz on \(U\sqrt A U^*,\sqrt{B_0}\).
+Consequently if two unit purifications are at Euclidean distance \(r\), then
+\[
+  \|\sqrt A-\sqrt{B_0}\|_2^2
+ \le 2(1-F(A,B_0)^2)\le4(1-F(A,B_0))\le2r^2 .
+\]
+The last inequality uses their real inner product.
+This bound persists after any common channel since root fidelity increases.
+In the polar construction the squared purification distances are at most \(d_0/p_i\) for each member and at most \(d_0\) for the mixtures, by concatenating the two families with amplitudes \(\sqrt{p_i}\) and orthogonal auxiliary labels.
+After the final return channel this compares \(\rho_i,\sigma\) with the recovered \(a_i,s\).
+Set \(\widehat\rho_i=\R(a_i)\) and \(\widehat\sigma=\R(s)\).
+Data processing for affinity under \(\R\), followed by Cauchy--Schwarz on the two terms of the telescoping difference, gives
+\[
+  \begin{aligned}
+ \tr\sqrt{a_i}\sqrt s-\tr\sqrt{\rho_i}\sqrt\sigma
+ &\le\tr\sqrt{\widehat\rho_i}\sqrt{\widehat\sigma}-\tr\sqrt{\rho_i}\sqrt\sigma\\
+ &\le\|\sqrt{\widehat\rho_i}-\sqrt{\rho_i}\|_2+
+       \|\sqrt{\widehat\sigma}-\sqrt\sigma\|_2\\
+ &\le\sqrt{2d_0}\,(1+p_i^{-1/2}).
+ \end{aligned}
+\]
+The gap is also at most one, hence
+\[
+  0\le g_i=\tr\sqrt{a_i}\sqrt s-
+            \tr\sqrt{A_i}\sqrt S\le\kappa_i .
+\]
+This step uses no identity expressing the power of a mixture as a mixture of powers.
+
+\emph{Complex powers.} Take the minimizers for \(A_i,S\) and \(a_i,s\), using \(v>0\) as the residual parameter and \(J_v\) for their lifted difference.
+With \(z=1/2+\ii t\), integrating \(X_v\) against \(v^{z-1}/c(t)\) on the right support of \(S\) gives \(A_i^z S^{-z}\), by the same eigenbasis substitution as in Corollary~\ref{thm:equivalence}.
+Thus the Hilbert--Schmidt distance between
+\[
+  A_i^z S^{-\ii t}
+       \quad\text{and}\quad (a_i^z s^{-z}\otimes I)\sqrt S
+\]
+is at most \(c(t)^{-1}\int_0^\infty v^{-1/2}\|J_v\sqrt S\|_2\,dv\).
+Both displayed matrices have Hilbert--Schmidt norm one by tracing.
+The adjoint products are
+\[
+  S^{\ii t}A_i S^{-\ii t},\qquad
+ \sqrt S\,(s^{-\bar z}a_i s^{-z}\otimes I)\sqrt S .
+\]
+Conjugate by \(S^{-\ii t}\) on the support of \(S\) and pull back through \(V\).
+The resulting states are \(\rho_i\) and \(\mathcal P_t(a_i)\), respectively.
+Their trace-norm distance is at most twice the Hilbert--Schmidt distance between the original matrices, by factoring the difference of the two adjoint products.
+The displayed recovery is completely positive by its factors and trace preserving on the support by cyclicity.
+
+\emph{The two ranges of integration.} Denote the excess in \eqref{eq:excess} by \(g(v)\) for the pair \(A_i,S\), so \(\int_0^\infty v^{-3/2}g(v)\,dv=cg_i\).
+On \(0<v<T\), use \(\int_0^T v^{-1/2}\,dv=2\sqrt T\) in Cauchy--Schwarz.
+Before division by \(c(t)\) this gives
+\[
+  \int_0^T v^{-1/2}\|J_v\sqrt S\|_2\,dv
+ \le \left(\int_0^T v^{-3/2}g(v)\,dv\right)^{1/2}
+      \left(\int_0^T v^{-1/2}\,dv\right)^{1/2}
+ \le\sqrt{2c g_i}\,T^{1/4}.
+\] For the tail, the input minimizer satisfies
+\[
+  \|X_v\sqrt S\|_2^2\le v^{-2}\tr A_i S^{-1} A_i
+                           \le v^{-2}/p_i .
+\]
+The first inequality uses \(x/(x+vy)\le x/(vy)\) for \(y>0\).
+For the second, \(S\ge p_i A_i\) gives \(\|S^{-1/2}A_i^{1/2}\|_\infty^2\le1/p_i\) and \(\tr A_i=1\).
+The same holds for the output solution, also when lifted and multiplied by \(\sqrt S\) by partial tracing.
+Hence the tail contributes at most \(4T^{-1/2}/\sqrt{p_i}\).
+For \(g_i>0\) take \(T^{3/4}=4/(\sqrt{p_i}\sqrt{2c g_i})\) so that the two bounds coincide, or send \(T\to\infty\) for \(g_i=0\).
+Multiplying by \(2/c(t)\) and using \(g_i\le\kappa_i\) gives \eqref{eq:reference}.
+
+\emph{Normalization of the rotations.} Define \(\Gamma(z)=\int_0^\infty v^{z-1}e^{-v}dv\) for \(\Re z>0\).
+Changing variables in \(\Gamma(z)\Gamma(\bar z)\) to the sum and ratio of the two variables gives \(c(t)=|\Gamma(z)|^2\) since \(z+\bar z=1\).
+To see strict positivity, approximate the exponential on \([0,m]\) by \((1-v/m)^m\), extended by zero above \(m\).
+It is dominated by \(e^{-v}\), and integration by parts after scaling gives the integral \(m^z m!/[z(z+1)\cdots(z+m)]\).
+Taking squared moduli and dividing by the expression at zero rotation yields
+\[
+  c(t)/c=\prod_{j=0}^\infty
+                          (1+t^2/(j+1/2)^2)^{-1}.
+\]
+The product is positive since the logarithmic sum converges, and at most \((1+4t^2)^{-1}\).
+Both integrals for the density are finite and positive.
+Integrating the bound proves the assertion by convexity of trace norm.
+\end{proof}
+
+\begin{remark}[Dependence on the reference]\label{rem:posterior}
+Suppose two point masses are revealed except for a common erasure of probability \(t\).
+For weights \(1/4,3/4\) the classical Petz map uses this prior on erasure, so the respective errors are \(3t/2,t/2\).
+Equal guessing gives minimax error \(t\), as will also follow from \eqref{eq:contrast}.
+\end{remark}
+
+\subsection{Binary and classical refinements}\label{sec:binary}
+
+\begin{theorem}[Two states and classical experiments]\label{thm:refinements}
+For two states the polar construction of Theorem~\ref{thm:polar} with equal weights gives
+\begin{equation}\label{eq:binary}
+  \max_i e_i\le (10C_\alpha+2\sqrt{2C_\alpha}) D^{1/4}.
+\end{equation}
+For classical input distributions and a stochastic channel, there is a posterior recovery at every size with
+\begin{equation}\label{eq:classical}
+  \max_i e_i\le \frac{2\sqrt{n-1}}{\sqrt{\min(\alpha,1-\alpha)}}\sqrt D .
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+\emph{Two quantum states.} Drop the common weight in the block rows, so that \(\tr G=\tr G'=2\).
+Use \(E=UW-Y,\ S=WW^*,\ T=|YW^*|\) locally in this proof.
+As before \(\|E\|_2^2\le d\), \(0\le\tr(S-T)\le d/2\).
+We claim
+\begin{equation}\label{eq:contraction}
+  \|EW^*\|_1=\|S-T\|_1\le 2d .
+\end{equation}
+Put \(J=(G'-G)_+\) and \(Z=(S^2+WJW^*)^{1/2}\).
+Since \(S^2=WGW^*\) and \(T^2=WG'W^*\), square-root monotonicity gives \(Z\ge S,T\).
+On the support of \(S\), expand \(\tr(Z-S)S^{-1}(Z-S)\ge0\) and use cyclicity.
+We obtain
+\[
+  2\tr(Z-S)\le\tr\bigl((Z^2-S^2)S^{-1}\bigr)
+     =\tr(JW^*S^{-1}W)\le d ,
+\]
+since \(W^*S^{-1}W\) is a projection.
+All matrices vanish on the complementary subspace.
+Hence \(\tr(T-S)_+\le\tr(Z-S)\le d/2\).
+Now \(EW^*=U(S-T)\), and \(\|S-T\|_1=\tr(S-T)+2\tr(T-S)_+\le2d\), proving \eqref{eq:contraction}.
+
+Let \(Q\) project on the positive spectrum of \(a_1-a_2\). By \eqref{eq:roots},
+\[
+  r=\tr a_1(I-Q)+\tr a_2 Q
+ =1-\tfrac12\|a_1-a_2\|_1\le K'_{12}.
+\]
+With \(E_i=UW_i-Y_i\), split \(E_1W_1^*\) on the right by \(Q,I-Q\).
+On \(Q\) subtract \(E_2 W_2^* Q\) from \(EW^* Q\).
+More explicitly,
+\[
+  \begin{aligned}
+ \|E_1W_1^*\|_1
+ &\le \|EW^*Q\|_1+\|E_2W_2^*Q\|_1+\|E_1W_1^*(I-Q)\|_1\\
+ &\le 2d+\|E_2\|_2\sqrt{\tr a_2Q}
+            +\|E_1\|_2\sqrt{\tr a_1(I-Q)}\le2d+\sqrt{dr},
+ \end{aligned}
+\]
+by Cauchy--Schwarz.
+The interchanged argument gives the same bound for label two.
+Expanding \(Y_i=UW_i-E_i\) now gives \(e_i\le 2\|E_iW_i^*\|_1+\|E_i\|_2^2\le 5d+2\sqrt{dr}\).
+Let \(m=\min(b_{12},b_{21})\), \(k=K'_{12}\).
+Cauchy--Schwarz on the eigenbasis sum gives \(k\le\sqrt{B'_{12}B'_{21}}\).
+Since \(D=q_{12}\) dominates both \(b_{12}B'_{21}\) and \(b_{21}B'_{12}\), their geometric mean gives \(D\ge m k\).
+Also \(D\ge m^2\), while \(d\le2C_\alpha\sqrt m\).
+Consequently \(5d\le10C_\alpha D^{1/4}\) and \(dr\le2C_\alpha\sqrt m\,k\le2C_\alpha\sqrt D\), since \(k\le1\).
+These inequalities prove \eqref{eq:binary}, including the case \(k=0\).
+
+\emph{Classical experiments.} Retain the joint input-output distribution and write it as \(a_i(y)r_i(x|y)\).
+For zero mass any conditional law will do.
+Recover at \(y\) by mixing the \(r_j\) with weights \(a_j(y)/\sum_l a_l(y)\), arbitrary at an unused point.
+For distributions \(r,s\) put \(h=1-\sum\sqrt{rs}\).
+Factoring their difference gives \(\|r-s\|_1\le\sqrt{8h}\).
+The function \(1-\sum r^u s^{1-u}\) is concave on the open interval by differentiating the common-support terms and has nonnegative endpoint limits.
+It is at least \(2\min(u,1-u)h\).
+Write \(w=a_i a_j/\sum_l a_l\) pointwise, setting \(w=0\) where the denominator vanishes.
+The joint experiment has the original overlaps, since summing the common transition probabilities over \(y\) gives one.
+Thus
+\[
+  b_{ij}=\sum_y a_i(y)^\alpha a_j(y)^{1-\alpha}
+ \left(1-\sum_x r_i(x\mid y)^\alpha r_j(x\mid y)^{1-\alpha}\right).
+\]
+It follows that
+\[
+  b_{ij}\ge 2\min(\alpha,1-\alpha)\sum_y w(y)h(r_i,r_j),\qquad
+ B'_{ji}\ge\sum_y w(y)
+\]
+since \(w\le\min(a_i,a_j)\). By Cauchy--Schwarz, with \(\mu=\min(\alpha,1-\alpha)\),
+\[
+  \sum_y w\|r_i-r_j\|_1
+ \le \sqrt{8\left(\sum_y w\right)\left(\sum_y w h(r_i,r_j)\right)}
+ \le 2\sqrt{b_{ij}B'_{ji}/\mu}\le2\sqrt{q_{ij}/\mu}.
+\]
+After discarding the output coordinate, the error is at most the sum of these contributions over \(j\ne i\).
+The inequality \(\sum_{j\ne i}\sqrt{q_{ij}}\le\sqrt{(n-1)D}\) gives \eqref{eq:classical}.
+\end{proof}
+
+\subsection{Lower bounds and the role of size}\label{sec:lower}
+
+To bound \(\epsopt\) from below, we compare the distinguishability of signed combinations before and after the channel.
+For any real \(c_i\),
+\begin{equation}\label{eq:contrast}
+  \epsopt\sum_i |c_i| \ge \left\|\sum_i c_i\rho_i\right\|_1-\left\|\sum_i c_i a_i\right\|_1 .
+\end{equation}
+Indeed apply contraction and the triangle inequality to any recovery. Write \([v]=vv^*\) for a unit vector.
+
+\begin{theorem}[Sharpness]\label{thm:sharpness}
+The power of \(D\) in \eqref{eq:uniform} is optimal for each \(n\ge4\).
+The power in \eqref{eq:binary} is optimal for two quantum states, and that in \eqref{eq:classical} is optimal for classical experiments at each \(n\ge2\).
+The power \(1/4\) of the largest ordered gap in \eqref{eq:uniform} is optimal already for two states.
+All these obstructions persist under arbitrarily small faithful perturbations.
+For a single label the optimum vanishes by constant preparation.
+\end{theorem}
+
+\begin{proof}
+\emph{Four or more labels.} Take orthonormal \(u,v,w\), \(0<t<1/2, x=t^2, c=\sqrt{1-x}\). For four output labels use the pure states of
+\[
+  cu+tw,\quad cu-tw,\quad cv+tw,\quad cv-tw .
+\]
+Append to the inputs the pure flag \(|0\rangle\) on the first pair and an orthogonal flag \(|1\rangle\) on the second.
+The channel discards the flag.
+The within-pair overlaps are \((1-2x)^2\) before and after, the four cross overlaps go from zero to \(x^2\), independently of \(\alpha\).
+Each newly contributing permutation crosses twice or more.
+Hence \(4x^4\le D\le24x^4\).
+In \eqref{eq:contrast} use the signs \(+,-,+,-\).
+Within the first pair the difference is \(2ct(uw^*+wu^*)\), and within the second it is \(2ct(vw^*+wv^*)\).
+The input norm is \(8ct\), the output norm \(4\sqrt2 ct\), since the two off-diagonal directions now share \(w\).
+Thus \(\epsopt\ge(2-\sqrt2)ct\).
+Extra orthogonal labels in disjoint summands leave the permanent difference unchanged.
+This also explains why merely testing rare classical collisions misses the quantum obstruction.
+
+\emph{Two labels.} For the first input take the equal mixture of the flagged plus states \(cu+tw,cv+tw\).
+For the second take the equal mixture of \(u,v\) with the corresponding flags.
+Again forget the flag.
+Both input overlaps equal \(1-x\).
+For \(\beta\) running through \(\alpha,1-\alpha\), the two ordered output overlaps are
+\begin{equation}\label{eq:binary-spectrum}
+  (1-x)\frac{(1+x)^{\beta-1}+(1-x)^{\beta-1}}2 .
+\end{equation}
+Indeed the sum and difference of the two plus vectors diagonalize the first output with eigenvalues \((1\pm x)/2\).
+Their normalized squared projections onto \(\operatorname{span}(u,v)\) are \((1-x)/(1\pm x)\).
+The average in \eqref{eq:binary-spectrum} is
+\[
+  1+\tfrac12(\beta-1)(\beta-2)x^2+O(x^4),
+\]
+by Taylor expansion at zero.
+The quadratic coefficient is strictly positive.
+Thus \(D\) and each gap have order \(t^4\).
+The input difference has norm \(2t\) by diagonalizing each two-dimensional difference of rank-one projections.
+The output difference has off-diagonal part of norm \(\sqrt2 ct\) and diagonal part of norm \(2x\).
+By \eqref{eq:contrast}, \(2\epsopt\ge 2t-\sqrt2 ct-2x\), which is of order \(t\) as \(t\downarrow0\).
+
+\emph{Classical pairs.} Send the two laws \(((1\pm t)/2,(1\mp t)/2)\) to a single point.
+The least worst error is \(t\), by \eqref{eq:contrast} and the midpoint.
+Taylor expansion of \((1+t)^\alpha(1-t)^{1-\alpha}\) and its reflection gives \(D=4\alpha(1-\alpha)t^2+O(t^4)\).
+For a different small-overlap test take disjoint point masses and reveal the label except for a common erasure of probability \(\eta\).
+Then \(D=\eta^2\) and the optimum is \(\eta\) by \eqref{eq:contrast} and guessing uniformly on erasure.
+
+\emph{Extension and perturbation.} All binary examples admit additional isolated labels.
+At any fixed \(t\), mixing an arbitrarily small amount of a full-rank state into each input preserves the lower estimates to within any prescribed tolerance, by continuity of positive powers and \eqref{eq:contrast}.
+For continuity, uniform polynomial approximation on \([0,1]\) follows also from the explicit series in Section~\ref{sec:classification}.
+Take tolerances smaller than half the indicated leading scales.
+In the classical case the perturbing state may be chosen diagonal.
+At \(n=1\) the constant channel preparing \(\rho_1\) has zero error.
+\end{proof}
+
+\begin{example}[The rare third label]\label{ex:third}
+For three labels we need a separate obstruction.
+Take outputs \([cu+tw],[u],\,t[w]+(1-t)[v]\).
+Give the first two the same flag and the third the other flag.
+Only the pair \(\{1,3\}\) changes, and the pair \(\{2,3\}\) has zero overlap.
+The new entries are \(B'_{31}=t^{2+\alpha}\) and \(B'_{13}=t^{3-\alpha}\), so \(D=t^5\).
+If a recovery has error \(e\), and \(P\) projects on flag zero, then \(\tr P\R([w])\le e/t\) by testing the third state.
+Project the recovered difference of the first two onto \(P\).
+Its norm is at most \(2t^2+2ct\sqrt{e/t}\).
+Indeed, if \(R_h\) are Kraus operators of \(\R\), then
+\[
+  \|P\R(uw^*)P\|_1
+ =\left\|\sum_h(PR_hu)(PR_hw)^*\right\|_1
+ \le\left(\sum_h\|PR_hu\|^2\sum_h\|PR_hw\|^2\right)^{1/2}
+ \le\sqrt{e/t}.
+\]
+The two diagonal terms contribute at most \(2t^2\) by contraction. The target difference has norm \(2t\). Therefore
+\[
+  2t\le2e+2t^2+2ct\sqrt{e/t},
+\]
+forcing \(e\ge t/16\) for \(t\le1/4\). This excludes powers above \(1/5\) at size three.
+\end{example}
+
+\begin{remark}[Logarithmic scale]\label{rem:log}
+With \(1\le\per B\le\per B'\le n!\), the mean value theorem gives \(D/n!\le\ell\le D\).
+All lower examples have \(D\to0\), so the optimal exponents at fixed \(n\) are unchanged for the log ratio.
+\end{remark}
+
+\paragraph{Small overlaps and growing families.} The estimates require no lower bound on the positive overlaps.
+For example, give the endpoints of each edge of an \(n\)-vertex path a common coordinate of mass \(\eta\) and fill with private mass, \(0<\eta<1/2\).
+Alternatively use the pure vectors of square roots of these probabilities and attach distinct orthogonal flags before discarding them.
+In the latter case the new overlaps are \(\eta^2\) on edges.
+Only matchings contribute, giving permanent recurrence \(p_j=p_{j-1}+\eta^4p_{j-2}\), \(p_0=p_1=1\), by inspecting the last vertex.
+Rephasing the two endpoint amplitudes changes no edge modulus.
+A measurement of the private coordinates followed by preparation errs by at most \(4\eta\).
+
+A bound from the largest gap alone must allow size dependence.
+For \(n\ge2\) reveal a uniformly random unordered pair containing the input label, starting from distinct point masses.
+Every new off-diagonal overlap is \(1/(n-1)\), but the optimum error is one.
+Indeed the posterior for a uniform label is fair on each pair, so the mean correct diagonal probability is at most half, and uniform guessing attains it for every label.
+This example leaves open the optimal dependence on \(n\) of the constant for the full permanent.
+
+\subsection{An arbitrarily large failure of root fidelity}\label{sec:fidelity}
+
+Consider the two vectors \(u=(1,0)\) and \(v=(3,4)/5\), and measure in the coordinate basis.
+The root fidelity is \(3/5\) on both sides, whereas affinity increases from \(9/25\) to \(3/5\).
+Use all \(2^m\) tensor words with this coordinate measurement.
+All amplitudes are nonnegative, so the inner product of any two words equals the classical root fidelity of their measurement distributions.
+Thus the full root fidelity array and its permanent remain unchanged.
+For a uniform random word the posterior conditional on the measured word is a product.
+In one coordinate the posterior mean state is \([v]\) on observing the second symbol and \((25[u]+9[v])/34\) on the first.
+The latter has positive determinant and trace one, so its top eigenvalue satisfies \(\lambda<1\).
+The outcome probabilities in this order are \(8/25,17/25\).
+The determinant of the mixed posterior is \(144/1156\), so \(\lambda\le 1-144/1156\) since its smaller eigenvalue is at least its determinant.
+For any recovery, its mean test probability against the original pure state is at most
+\[
+  (8/25+17\lambda/25)^m ,
+\]
+by maximizing against each posterior mean, whose top eigenvalue factors.
+Testing a trace-zero difference against twice a projection minus identity proves
+\[
+  \epsopt\ge2\bigl(1-(8/25+17\lambda/25)^m\bigr)
+ \ge 2\left[1-\left(1-\frac{17}{25}\frac{144}{1156}\right)^m\right].
+\]
+This exceeds \(1.99\) already at \(m=80\) and tends to two.
+Growth of the number of labels is necessary for this limit, since constant preparation of the mean gives error at most \(2(1-1/n)\).
+
+\subsection{The sharp three-state estimate}\label{sec:three}
+
+Example~\ref{ex:third} rules out every exponent above \(1/5\).
+To see what \eqref{eq:uniform} loses, start with a three-vertex path of affinities \(1/8,1/8\) and create the missing edge with affinity \(d>0\) by merging two private atoms.
+The changed transposition contributes \(d^2\), while the two directed triangles together contribute \(d/32\).
+A bound that drops both triangles misses the leading term.
+We retain it by testing the operator residual on subspaces selected by the error of a common contraction.
+
+\begin{theorem}[Three states]\label{thm:triple}
+For \(n=3\) the optimal exponent is \(1/5\). One explicit bound is
+\begin{equation}\label{eq:triple}
+  \epsopt\le 4(2B_*)^{8/5}D^{1/5},\qquad
+ A_*=432\sqrt{C_\alpha}\,2880^{3/8},\qquad
+ B_*=\frac{4A_*}{1-2^{-1/8}} .
+\end{equation}
+The constants are chosen for simplicity.
+The channel is obtained by one convex minimization over contractions and trace completion.
+Here \(\mathcal H'\) is the channel output space.
+\end{theorem}
+
+\begin{proof}
+The argument has four steps.
+The notation \(H=|X|\) is local to this proof.
+Throughout this proof \(W_i,Y_i,D_{ij}\) have the meanings in Theorem~\ref{thm:polar}, without scalar weights.
+Denote the target of \(Y_i\) by \(\mathcal D\).
+Write \(Y_i=V_i W_i\) with \(V_i\) an isometry after completion, possible because \(Y_i^*Y_i=a_i\).
+
+\smallskip
+\noindent\textit{Step 1. A linear approximation problem.}\enspace For \(U\colon\mathcal H^\prime\to\mathcal D\), minimize
+\[
+  l=\min_{\|U\|_\infty\le1}\sum_{i=1}^3\|(V_i-U)a_i\|_1 .
+\]
+The minimum exists by compactness.
+Use \(a\mapsto UaU^*+\tr((I-U^*U)a)\omega\) with any fixed state on \(\mathcal D\), then discard the auxiliary factor and return through the original isometry.
+Indeed, \(V_i a_i V_i^*=Y_iY_i^*\), and
+\[
+  V_i a_i V_i^*-U a_i U^*=(V_i-U)a_iV_i^*+Ua_i(V_i-U)^* .
+\]
+The trace norm is bounded by twice the corresponding summand in \(l\).
+The missing trace is the trace of this difference and obeys the same bound.
+Thus \(\epsopt\le4l\).
+
+Assume \(l>0\). There exist contractions \(T_i:\mathcal D\to\mathcal H'\) such that for a minimizer \(U\)
+\begin{equation}\label{eq:dual}
+  \begin{aligned}
+ X&=\sum_i a_i T_i, & H&=|X|=UX,\\
+ Z&=\sum_i Y_i W_i T_i=H+L, & L&\ge0,\qquad \tr L=l .
+ \end{aligned}
+\end{equation}
+Indeed separate the compact convex set of triples \(((V_i-U)a_i)_i\) from the open ball of radius \(l\) in the sum trace norm.
+For a direct separation proof, take closest points in Euclidean distance between that set and the closed ball of radius \(l-\epsilon\).
+Pair with the normalized difference of the points.
+Differentiating squared distance along segments gives separation.
+A convergent subsequence of the unit normals as \(\epsilon\downarrow0\) gives a separating functional.
+Normalize it in the dual norm.
+Trace duality writes this functional as \((D_i)_i\mapsto\Re\sum_i\tr(D_iT_i)\), with \(\max_i\|T_i\|_\infty=1\).
+Its supremum on the open ball is \(l\).
+At the minimizer its value is therefore both at least \(l\) by separation and at most \(l\) by duality.
+Each trace attains its individual bound, and \(U\) maximizes \(\Re\tr UX\) because the \(U\)-dependent term in the separating functional is \(-\Re\tr UX\).
+Equality in the singular-basis argument forces each positive singular direction to be paired exactly, since a unit vector paired with a contraction has real inner product one only at coincidence.
+Thus \(UX=|X|\) and each \((V_i-U)a_i T_i\) is positive.
+Summing these positive matrices gives \(L=Z-UX\), of trace \(l\), as asserted in \eqref{eq:dual}.
+
+\smallskip
+\noindent\textit{Step 2. How much can three terms cancel?}\enspace For a matrix \(M\) let \(F_p(M)=\sum_j s_j(M)^p\), where singular values are decreasing and padded by zeros.
+For \(0<p\le1\),
+\begin{equation}\label{eq:singular}
+  \begin{aligned}
+ F_p\Big(\sum_{j=1}^k M_j\Big)&\le k\sum_j F_p(M_j),\\
+ F_p(M_1\cdots M_k)&\le k\prod_j F_{p_j}(M_j)^{p/p_j},
+ \qquad p_j>0,\quad \sum_j 1/p_j=1/p .
+ \end{aligned}
+\end{equation}
+To prove these estimates, remove the first \(r-1\) singular terms from each matrix.
+The sum of remainders differs from the original sum by rank at most \(k(r-1)\).
+The product of remainders differs from the original product by the same rank bound by telescoping.
+An operator within operator norm \(b\) of a matrix of rank \(q\) has \(s_{q+1}\le b\), by intersecting the approximant's kernel with the first \(q+1\) right singular directions.
+Bound each consecutive block of \(k\) singular values starting at \(k(r-1)+1\) by the sum or product of the \(r\)-th values.
+Sum using scalar subadditivity of \(x^p\), or H\"older on the sequences.
+The latter follows by normalizing the power sums and using weighted arithmetic-geometric mean.
+Extra left or right contractions only reduce singular values by the same rank approximation argument.
+
+Let \(P\) be any orthogonal projection on \(\mathcal D\), and set
+\[
+  x=\|XP\|_1\le3,\quad r_i=\|a_iT_iP\|_1\le1,\quad
+ k_{ij}=\sqrt{B'_{ij}B'_{ji}},\qquad m_i=\max_{j\ne i} k_{ij}.
+\]
+We claim
+\begin{equation}\label{eq:cancel}
+  r_i\le24(x+m_i^{2/5}).
+\end{equation}
+Put \(R=|(a_iT_iP)^*|\le a_i\) by square-root order. Left multiply
+\(a_iT_iP=XP-\sum_{j\ne i}a_jT_jP\) by \(R^{1/4}\) and take \(F_{4/5}\).
+The left side gives \(r_i\) by polar decomposition.
+For the term \(R^{1/4}XP\) use exponents \(4,1\) in \eqref{eq:singular}.
+For the two others factor
+\(R^{1/4}a_j=(R^{1/4}a_j^{1/4})a_j^{3/4}\) and use exponents \(2,4/3\).
+The squared Hilbert--Schmidt norm of the first factor is at most \(\tr\sqrt{a_i}\sqrt{a_j}\le k_{ij}\) by square-root order and Cauchy--Schwarz.
+In fact \(F_4(R^{1/4})=\tr R=r_i\) and \(F_{4/3}(a_j^{3/4})=1\).
+The sum in \eqref{eq:singular} gives a factor three and each product a factor two.
+Therefore
+\[
+  r_i\le6r_i^{1/5}x^{4/5}+12m_i^{2/5}.
+\]
+If the first term is at least \(r_i/2\), then \(r_i\le12^{5/4}x\).
+Otherwise \(r_i\le24m_i^{2/5}\).
+Since \(12^{5/4}<24\), this proves \eqref{eq:cancel}.
+
+\smallskip
+\noindent\textit{Step 3. Localizing the residual.}\enspace Put \(D_T=Z^*Z-X^*X\). We prove
+\begin{equation}\label{eq:localization}
+  F_{1/2}(P D_T P)\le A_*\big(D^{1/5}+D^{1/8}x^{3/8}\big).
+\end{equation}
+Write \(M_i=W_i T_i P\), so \(\|M_i\|_2^2\le r_i\) by the trace pairing of \(a_i T_iP\) with the contraction \(PT_i^*\).
+Expanding \(P D_T P\) gives the six terms \(-M_i^*D_{ij}M_j\), \(i\ne j\).
+
+The integral used to prove \eqref{eq:residual} allows two factorizations of its integrand.
+With \(g(t)\) the excess for \(A_i,A_j\), we have
+\[
+  -\tr_E(A_iJ_t)=\sqrt{a_i} C_t=\widetilde C_t\sqrt{a_j},\quad
+            \|C_t\|_2\le\sqrt{g(t)},\quad
+            \|\widetilde C_t\|_2\le\sqrt{t g(t)} .
+\]
+For the first factor take \(-a_i^{-1/2}\tr_E(A_iJ_t)\). In the Hilbert--Schmidt pairing with \(Q\), Cauchy--Schwarz uses
+\(\|\sqrt{A_i}(a_i^{-1/2}Q\otimes I)\|_2\le\|Q\|_2\) and \eqref{eq:excess}.
+For the second factor take \(t\tr_E(J_t A_j)a_j^{-1/2}\) and apply the first calculation to the adjoint with \(J_t^*\).
+The support projections act identically on the relevant side, since \(A_i\) is supported over \(a_i\).
+
+If \(r_i r_j=0\) the term is zero.
+Otherwise split at \(s=r_i/r_j\), using the right factorization below \(s\) and the left one above \(s\).
+Integrate the middle factors first, so that no triangle inequality for \(F_{1/2}\) under an integral is needed.
+Write
+\[
+  \begin{aligned}
+ R_s&=c_{1/2}^{-1}\int_0^s t^{-3/2}\widetilde C_t\,dt,
+ & L_s&=c_{1/2}^{-1}\int_s^\infty t^{-3/2} C_t\,dt,\\
+ D_{ij}&=R_sW_j+W_iL_s .
+ \end{aligned}
+\] The Hilbert--Schmidt norms of \(R_s,L_s\) are at most
+\[
+  C_\alpha\sqrt{b_{ij}(1-\beta)}\,s^{\beta/2},\qquad
+ C_\alpha\sqrt{b_{ij}(1-\beta)}\,s^{(\beta-1)/2},
+\]
+respectively, where \(b_{ij}(u)\) denotes the gap at exponent \(u\), and \(\beta\) is either \(\alpha\) or \(1-\alpha\).
+Indeed the second Cauchy--Schwarz integrals are \(s^\beta/\beta\) and \(s^{\beta-1}/(1-\beta)\).
+In \eqref{eq:singular} the triples of exponents for the two products are \(2,2,1\) and \(1,2,2\), using \(\|W_i M_i\|_1=r_i\).
+In detail, the products of the three norm bounds, apart from their common factor \(C_\alpha\sqrt{b_{ij}(1-\beta)}\), are equal since
+\[
+  r_i^{1/2}s^{\beta/2}r_j
+ =r_i s^{(\beta-1)/2}r_j^{1/2}
+ =r_i^{(1+\beta)/2}r_j^{(2-\beta)/2}.
+\] Adding by \eqref{eq:singular} gives
+\[
+  F_{1/2}(M_i^*D_{ij}M_j)
+ \le 12\sqrt{C_\alpha}
+ \left[\sqrt{b_{ij}(1-\beta)}\,r_i^{(1+\beta)/2}r_j^{(2-\beta)/2}\right]^{1/2}.
+\]
+Take the geometric mean of the two estimates. The bracket becomes
+\(d_{ij}(r_i r_j)^{3/4}\), with \(d_{ij}=(b_{ij}b_{ji})^{1/4}\).
+
+The key estimates are
+\[
+  d_{ij}^2\le\sqrt D,\qquad d_{ij}^2 m_i m_j\le D.
+\]
+The first follows from \(b_{ij}b_{ji}\le q_{ij}\le D\).
+For the second, the transposition gives \(D\ge d_{ij}^2 k_{ij}\) by the geometric mean of \(b_{ij}B'_{ji},b_{ji}B'_{ij}\).
+In each oriented triangle through the third label \(h\), retain the change of the marked arrow times the final values of the other arrows.
+The omitted difference is the initial marked entry times the increase of the remaining product, hence nonnegative.
+The arithmetic--geometric mean inequality gives
+\[
+  D\ge b_{ij}B'_{jh}B'_{hi}+b_{ji}B'_{ih}B'_{hj}
+ \ge2d_{ij}^2 k_{ih} k_{jh}.
+\] Either \(m_i m_j\le k_{ij}\) or \(m_i m_j=k_{ih} k_{jh}\).
+Raising \(d_{ij}^2\le\sqrt D\) to power \(1/10\) and \(d_{ij}^2m_im_j\le D\) to power \(3/20\), then multiplying, gives \(d_{ij}^{1/2}(m_i m_j)^{3/20}\le D^{1/5}\).
+By \eqref{eq:cancel} and \(x\le3,\ m_i,m_j\le1\),
+\[
+  r_i r_j\le576\bigl((m_i m_j)^{2/5}+5x\bigr).
+\]
+It follows from scalar subadditivity that
+\[
+  d_{ij}^{1/2}(r_i r_j)^{3/8}
+ \le 2880^{3/8}\bigl(D^{1/5}+D^{1/8}x^{3/8}\bigr).
+\]
+The sum bound \eqref{eq:singular} on six terms costs a factor six. Since \(6\cdot6\cdot12=432\), this proves \eqref{eq:localization}.
+
+\smallskip
+\noindent\textit{Step 4. Summing the localized estimates.}\enspace For \(0<\eta\le1\) let \(P\) be the positive spectral projection of \(L-\eta H\).
+Write \(A=PLP,\ B_0=PHP\) on its range.
+Then \(A\ge\eta B_0\) and \((I-P)LP=\eta(I-P)HP\).
+Use the polar decomposition \(X=W_X|X|=W_X H\), where \(W_X\) is a partial isometry with \(\|W_X\|_\infty\le1\).
+Decompose the column as
+\[
+  HP=PHP+(I-P)HP=B_0+\eta^{-1}(I-P)LP.
+\]
+Since \(\tr B_0\le\eta^{-1}\tr A\le l/\eta\) and \(\|(I-P)LP\|_1\le\|L\|_1=l\), we obtain
+\[
+  \begin{aligned}
+ x=\|XP\|_1=\|W_X H P\|_1
+ &\le \|HP\|_1\\
+ &\le \|PHP\|_1+\eta^{-1}\|(I-P)LP\|_1
+ \le \frac{2l}{\eta}.
+ \end{aligned}
+\]
+In fact \(x=\|HP\|_1\), since \(W_X\) acts isometrically on the range of \(H\).
+The same projection controls the sign of the terms coupling the two spectral subspaces.
+Indeed \(D_T=L^2+LH+HL\) by \eqref{eq:dual}, so
+\[
+  \begin{aligned}
+ P D_T P &= A^2+AB_0+B_0A+(1+2/\eta)PL(I-P)LP\\
+ &\ge A^2+AB_0+B_0A.
+ \end{aligned}
+\]
+Here \(PL(I-P)LP\) is the adjoint product of \((I-P)LP\). Retaining its sign avoids commuting a compression with a square root.
+
+Write \(S=|PD_TP|^{1/2}\) on this range.
+Put \(E=cS+\epsilon I,\ W=A+E\), \(c=\sqrt\eta,\ \epsilon>0\).
+Since \(PD_TP\le S^2\) and \(W\ge cS+\epsilon I\), inversion and diagonalization of \(S\) give
+\[
+  \tr(W^{-1}PD_TP)\le\tr(W^{-1}S^2)
+ \le\tr\bigl((cS+\epsilon I)^{-1}S^2\bigr)\le\tr S/c .
+\] On the lower side,
+\[
+  \tr W^{-1}A^2\ge\tr A-\tr E,\qquad
+ |\tr W^{-1}EB_0|\le
+       \eta^{-1/2}\sqrt{\tr E\,\tr B_0}.
+\]
+The first follows by expanding \(A=W-E\) in the trace.
+The second follows by factoring the trace into \(B_0^{1/2}W^{-1/2}, W^{-1/2}E,B_0^{1/2}\), of norms at most \(\eta^{-1/2},\sqrt{\tr E},\sqrt{\tr B_0}\) in operator, Hilbert--Schmidt and Hilbert--Schmidt norm.
+Indeed \(W\ge\eta B_0\) and \(W\ge E\) give the first two norm bounds.
+In the cross terms substitute \(A=W-E\) to obtain
+\[
+  \begin{aligned}
+ \tr W^{-1}(AB_0+B_0A)
+ &=2\tr B_0-2\Re\tr(W^{-1}EB_0)\\
+ &\ge \tr B_0-\eta^{-1}\tr E ,
+ \end{aligned}
+\]
+using \(2uv\le u^2+v^2\). Combine the upper and lower bounds and let \(\epsilon\downarrow0\). This gives
+\begin{equation}\label{eq:spectral}
+  \tr A+\tr B_0
+                 \le (1/c+c+c/\eta)\tr S
+                 \le 3\eta^{-1/2}\tr S .
+\end{equation}
+The estimate is trivial for the zero projection.
+
+Set \(f(\eta)=\tr(L-\eta H)_+\).
+Then \(f(1)\le\tr A\) at \(\eta=1\), and \(f(\eta)-f(2\eta)\le\eta\tr B_0\) by testing the second maximum with the first projection.
+As \(\eta\downarrow0\), \(f(\eta)\to l\) by trace-norm continuity.
+With \(\eta_j=2^{-j}\), let \(P_j\) be the corresponding positive spectral projection.
+Telescoping from \(f(1)\) and using \eqref{eq:spectral} gives
+\[
+  \begin{aligned}
+ l&=f(1)+\sum_{j\ge1}\bigl(f(\eta_j)-f(2\eta_j)\bigr)\\
+  &\le 3\sum_{j\ge0}\eta_j^{1/2}F_{1/2}(P_jD_TP_j)\\
+  &\le 3A_*\sum_{j\ge0}
+   \bigl(\eta_j^{1/2}D^{1/5}+(2l)^{3/8}\eta_j^{1/8}D^{1/8}\bigr),
+ \end{aligned}
+\]
+by \eqref{eq:localization} and \(x\le2l/\eta_j\) at each scale.
+The two series have ratios \(2^{-1/2},2^{-1/8}\).
+Since \(3\cdot2^{3/8}<4\), this gives
+\[
+  l\le B_*(D^{1/5}+D^{1/8}l^{3/8}).
+\]
+One term on the right is at least \(l/2\), so \(l\le(2B_*)^{8/5}D^{1/5}\).
+Using \(\epsopt\le4l\) proves \eqref{eq:triple}, and Example~\ref{ex:third} gives sharpness.
+For a faithful variant of that example, perturb each input by trace distance \(o(t)\), small enough also to change the deficit by \(o(t^5)\).
+The optimum changes by at most twice the largest perturbation by contraction and the triangle inequality.
+\end{proof}
+
+\section{Subgroup immanants and recovery at equality}\label{sec:subgroup}
+
+The permanent gives positive weight to every transposition.
+A subgroup may omit some of those permutations, and a character may change the signs of the remaining terms.
+We first separate these two issues.
+
+\begin{definition}[Normalized subgroup immanant]\label{def:immanant}
+
+Let \(H\le S_n\) be a permutation group. For a complex irreducible character \(\chi\), put \(f=\chi(1)\) and
+\[
+  m_g(M)=\prod_i M_{i,g(i)},\qquad
+  d_\chi^H(M)=f^{-1}\sum_{g\in H}\chi(g)m_g(M).
+\]
+Universal increase or decrease means a real-valued weak order, respectively \(d_\chi^H(M^\prime)\ge d_\chi^H(M)\) or \(d_\chi^H(M^\prime)\le d_\chi^H(M)\), for every experiment and every channel.
+We use the same convention on classical experiments with stochastic maps.
+The fixed points in \(m_g\) contribute one throughout.
+\end{definition}
+
+We call \(K\) and \(F\) the symmetric domains.
+At \(\alpha\ne 1/2\) we call \(B(\alpha)\) the directed domain, since its two entries on a pair can vary independently.
+The symbol \(H\) in Sections~\ref{sec:subgroup}--\ref{sec:classification} denotes a group.
+
+\paragraph{Projection formula.} We record the group-theoretic facts needed in the sequel.
+Average an inner product to make each representation unitary.
+Orthogonal complements give complete reducibility.
+An intertwining map between irreducibles is zero or an isomorphism by kernel and range, and in the endomorphism case is scalar by taking an eigenvalue.
+Averaging \(T\mapsto U(g)TV(g)^*\) projects onto intertwiners.
+Its trace gives character orthogonality
+\[
+  |H|^{-1}\sum_{g\in H}\chi(g)\overline{\psi(g)}=\ind_{\chi=\psi}.
+\]
+In the regular action by translation, the trace is zero off the identity and \(|H|\) at the identity.
+Thus each irreducible occurs with its degree as multiplicity, the sum of squared degrees is \(|H|\), and every group algebra element acting as zero in all irreducibles is zero (apply it to the identity basis vector).
+In any unitary representation \(U\),
+\[
+  P_\chi=\frac f{|H|}\sum_g\overline{\chi(g)}U(g)
+\]
+is the orthogonal projection onto the sum of copies of that irreducible.
+Indeed it commutes with \(U\) by conjugacy invariance and its scalars on irreducibles follow by tracing.
+The center of the group algebra therefore has dimension the number of irreducibles, since these projections are independent and central elements are determined by their scalars.
+The class sums give a second basis, since a central element has constant coefficients on conjugacy classes.
+
+Let \(U(g)\) place the tensor factor at \(i\) into position \(g(i)\), and use inner products linear in the second slot.
+For \(M_{ij}=\langle u_i,v_j\rangle\), inverting the summation index gives
+\begin{equation}\label{eq:projection}
+  d_\chi^H(M)=\frac{|H|}{f^2}
+ \left\langle P_\chi\bigotimes_i u_i,P_\chi\bigotimes_i v_i\right\rangle .
+\end{equation}
+In particular the value is nonnegative for Gram matrices.
+For \(B\) take \(u_i=\rho_i^\alpha,\ v_i=\rho_i^{1-\alpha}\) as Hilbert--Schmidt vectors.
+These two vector families need not coincide.
+
+\begin{theorem}[Reality and increase]\label{thm:reality}
+On \(K\) and \(F\) all subgroup characters give real values.
+At \(\alpha\ne1/2\), reality on \(B\) is equivalent to \(\chi\) real-valued, even if only classical experiments are used.
+On each domain, universal increase holds exactly for the trivial character.
+\end{theorem}
+
+\begin{proof}
+On symmetric arrays inverse permutations have the same monomial and conjugate coefficients.
+For \(\alpha\ne1/2\) the classical arrays contain an open set in the space of directed off-diagonal entries.
+For each unordered pair allocate a separate coordinate carrying positive masses \(a,b\) at its endpoints only.
+Fill with private mass.
+The map \((a,b)\mapsto(a^\alpha b^{1-\alpha},b^\alpha a^{1-\alpha})\) is invertible in logarithmic coordinates with determinant \(2\alpha-1\).
+Taking all masses sufficiently small leaves room for the private mass and allows independent variation at every pair.
+Different permutations have different directed monomials, so vanishing of the imaginary polynomial on this open set forces every coefficient to vanish, by iterated univariate polynomial uniqueness.
+The trivial character increases by entrywise processing.
+For every nontrivial character, sending distinct point masses to one point takes the value from one to zero by orthogonality.
+\end{proof}
+
+\begin{theorem}[Fixed support graph]\label{thm:graph}
+Let \(G\) be the graph on the labels with an edge for each strictly positive off-diagonal overlap.
+Let \(E(g)\) be the undirected edges used by the nonfixed arrows of \(g\), with repetitions removed.
+Define
+\begin{equation}\label{eq:coverage}
+  \mathcal C_H(G)=
+ \{e:\text{some }g\in H\text{ has }e\in E(g),\ E(g)\setminus\{e\}\subseteq G\}.
+\end{equation}
+Here and below a graph may stand for its edge set.
+Equality under processing for \(d^H_\ind(B)\) forces simultaneous recovery on any subset whose pairs are all in \(\mathcal C_H(G)\), with one common channel for the chosen subset.
+For a fixed input graph this is the exact universal guarantee.
+In particular full recovery is certified precisely when \eqref{eq:coverage} contains every pair.
+With no support restriction the criterion is \(H=S_n\).
+For a complete graph it is transitivity.
+\end{theorem}
+
+\begin{proof}
+Every summand for the trivial character is nondecreasing, so equality holds term by term.
+By Theorem~\ref{thm:polar} applied to the two labels, \(b_{ij}=0\) forces recovery of that pair by \eqref{eq:weighted} and hence \(b_{ji}=0\) by processing in both directions.
+Consequently a strict increase in either direction forces \emph{both} output entries on that pair to be strictly positive, even for a newly created edge.
+If a covered edge changes, choose \(g\) as in \eqref{eq:coverage}.
+Every other edge in its monomial is positive already at the input.
+The monomial therefore increases strictly, a contradiction.
+Apply Corollary~\ref{thm:equivalence} to the chosen subset.
+
+More precisely, for a known output graph \(G'\), equality is equivalent to preservation of every directed entry in every permutation whose nonfixed arrows are supported in \(G'\).
+Terms outside this list vanish throughout, and each listed term ends positive.
+
+If a pair is uncovered, realize \(G\) by giving each edge its own small equal mass at both endpoints.
+Reserve a private coordinate at each vertex for the remainder.
+At the two specified endpoints split off additional private masses \(h>0\) and merge just those two coordinates.
+The sole changed pair increases by \(h\) in both directions, even if it was already present.
+No changed product can end positive by \eqref{eq:coverage}.
+Recovery of this pair is impossible by processing twice.
+
+For the empty graph \eqref{eq:coverage} consists of the transpositions in \(H\).
+Such edges form disjoint complete components, since conjugating \((ij)\) by \((jk)\) gives \((ik)\).
+All transpositions generate \(S_n\) by factoring cycles.
+On the complete graph \eqref{eq:coverage} gives exactly the pairs in common orbits.
+For an intransitive action one can even use faithful diagonal states, identical within each orbit and distinct across orbits, then erase all distinctions.
+\end{proof}
+
+\begin{example}[A missing edge]\label{ex:coverage}
+The cyclic group generated by \((123)\) acts transitively, yet it misses a single pair merged from three isolated point masses.
+On the path with edges \(\{1,2\},\{2,3\}\), the very same action detects a change on the closing edge \(\{1,3\}\).
+\end{example}
+
+\section{Nonpositive characters and products}\label{sec:normal}
+
+For a decreasing statistic the simplest sufficient condition is nonpositivity of the coefficients away from the identity.
+On symmetric arrays only their real parts matter.
+The following criterion treats both possibilities.
+When the character is real-valued, the nonzero values occur on two conjugacy classes, as in the setting of Gagola~\cite{Gagola}.
+
+\begin{theorem}[Normal-subgroup criterion]\label{thm:normal}
+Let \(H\) now be any finite group.
+For a nontrivial irreducible \(\chi\) write \(r=1\) if \(\chi\) is real-valued and \(r=2\) otherwise.
+The following conditions are equivalent.
+
+\begin{enumerate}
+\item\label{it:negative} \(\Re\chi(g)\le0\) for all \(g\ne1\).
+\item\label{it:exceptional} There is a nonidentity normal subgroup \(N\) such that precisely the distinct characters among \(\chi,\bar\chi\) have kernels not containing \(N\).
+\item\label{it:degree} For a nonidentity normal \(N\) not contained in \(\ker\chi\),
+   \begin{equation}\label{eq:degree}
+  |H|-|H/N|=rf^2 .
+\end{equation}
+\end{enumerate}
+
+In this case \(N\) is the unique minimal nonidentity normal subgroup, is elementary abelian, and
+\begin{equation}\label{eq:character}
+  \frac{\Re\chi(g)}{f}=
+ \begin{cases}1&g=1,\\-1/(|N|-1)&g\in N\setminus\{1\},\\0&g\notin N.\end{cases}
+\end{equation}
+For the real inequality \(\chi(g)\le0\) require \(r=1\).
+The group of order one satisfies the empty inequality.
+No other trivial character does.
+\end{theorem}
+
+\begin{proof}
+Under condition~\ref{it:negative}, \(\mu(1)=0,\ \mu(g)=-\Re\chi(g)/f\) elsewhere is a symmetric central probability by orthogonality.
+Let \(N\) be generated by its support.
+This subgroup is normal by conjugacy invariance and nontrivial since \(\mu(1)=0\).
+For any irreducible other than \(\chi,\bar\chi\), the average of its matrices against \(\mu\) is the identity, by taking traces and using centrality.
+Hence every supported group element acts trivially there, since the weighted sum of squared displacements of each vector is zero.
+Conversely \(\chi,\bar\chi\) cannot be trivial on \(N\), since there is a strictly negative real value.
+This proves condition~\ref{it:exceptional}.
+Characters trivial on \(N\) are exactly the inflated irreducibles of \(H/N\).
+The difference of the two regular degree sums counts precisely the squared degrees of the remaining characters.
+The exceptional characters contribute \(rf^2\), so condition~\ref{it:exceptional} is equivalent to condition~\ref{it:degree}.
+Subtracting the regular characters themselves gives
+\[
+  rf\Re\chi(g)=|H|\ind_{g=1}-|H/N|\ind_{g\in N},
+\]
+proving \eqref{eq:character} and the reverse implication.
+
+The kernel of \(\chi\) is trivial, since \eqref{eq:character} attains one only at the identity.
+No nonidentity normal subgroup \(M\) is contained in the kernel of an exceptional character.
+Thus every irreducible of \(H/M\) kills the image of \(N\), and faithfulness of the regular action gives \(N\subseteq M\).
+
+To determine the structure of \(N\), observe that class indicators are linear combinations of irreducible characters by orthogonality and the center dimension calculation.
+On \(N\), all but at most two characters are constant.
+The space of restricted class functions invariant under inversion has dimension at most two, since inversion exchanges the two exceptional characters if distinct.
+Hence \(N\setminus\{1\}\) is a single orbit under conjugation and inversion together.
+If \(\chi\) is real, the restricted class functions themselves have dimension at most two, so this is a single conjugacy class.
+
+All its elements have the same order, necessarily a prime \(p\) by taking powers.
+No different prime divides \(|N|\).
+Indeed for a prime \(l\) dividing \(|N|\), cyclic rotation acts on the \(|N|^{l-1}\) tuples with product identity, so the number of constant tuples is divisible by \(l\), giving a nonidentity element of order \(l\).
+Conjugation within the resulting \(p\)-group has noncentral orbits divisible by \(p\) (orbit sizes are subgroup indices by the coset bijection).
+Thus its center is nontrivial, and characteristic, hence equals \(N\) by minimality.
+An abelian group of exponent \(p\) is a vector space over the prime field by repeated addition.
+\end{proof}
+
+On symmetric matrices with diagonal one, \eqref{eq:character} gives precisely
+\begin{equation}\label{eq:normal}
+  1-\frac1{|N|-1}\sum_{g\in N\setminus\{1\}}m_g(M).
+\end{equation}
+For \(r=1\) this also holds on directed matrices.
+It decreases and lies in \([0,1]\) on the \emph{unit-diagonal} cube of entries in \([0,1]\).
+The diagonal restriction is essential.
+With zero diagonal and both off-diagonal entries one, the sign statistic of \(S_2\) equals \(-1\).
+More generally any real universally decreasing statistic of a nontrivial irreducible lies in \([0,1]\) on the overlap domain, since one can prepare each ensemble from distinct point masses and erase it to one point.
+
+\paragraph{Doubly transitive actions.} For a doubly transitive action on at least two points, subtracting the trivial character from the permutation character gives an irreducible character.
+The commuting matrices are constant on the two orbits of ordered pairs, so the sum of squared multiplicities is two by the intertwiner calculation.
+The constant subspace accounts for one.
+For the affine permutations \(x\mapsto ax+b\), \(a\ne0\), of any finite field, two different inputs and two different targets determine a unique transformation.
+Nonidentity elements fix at most one point, giving \eqref{eq:normal} with translations as \(N\).
+This includes the actions of degrees two and three.
+On four letters the even permutations are doubly transitive (choose the parity on the two remaining letters) and the same proof applies.
+For the cyclic group of order four the two faithful linear characters give \eqref{eq:normal} only on symmetric arrays, with \(N\) of order two.
+
+\paragraph{Products and cancellations.} For a direct product acting on disjoint sets, independent summation factors the statistic of a tensor product of characters into the corresponding product of statistics.
+The character is irreducible by multiplying the norm-one character inner products.
+Nonnegative decreasing factors give a decreasing product even with positive coefficients at some nonidentity elements.
+For example, the two disjoint swaps give
+\[
+  (1-M_{12}M_{21})(1-M_{34}M_{43}).
+\]
+The coefficient of the double swap is positive.
+
+Now let the dihedral group of order eight act on the square with generators \(r=(1234),s=(13)\).
+The linear character with \(r\mapsto-1,s\mapsto-1\) gives positive value at \(rs\), a double transposition with neither of its two factors in the group.
+Merging the two pairs separately leaves only the identity and \(rs\) in the sum, raising the value from one to two.
+Its degree-two geometric character instead has values \(2,-2,0\) at identity, half turn and elsewhere, by traces of planar rotations and reflections.
+Its squared norm is one and \eqref{eq:degree} applies.
+
+\section{A general classification by character inequalities}\label{sec:classification}
+
+The product example shows why a test on each individual coefficient can miss cancellations.
+We now give a criterion valid for every action.
+It is a countable intersection of explicit half-spaces in character coordinates.
+The normals depend only on the degree of the permutation action and the chosen overlap, and can be generated by polynomial arithmetic.
+In particular the criterion contains no optimization over channels, quantum states or test matrices.
+It gives finite certificates for failure.
+We do not claim a finite stopping bound for acceptance.
+
+\subsection{The local criterion}\label{sec:local}
+
+Set \(f_c=\sum_{g\in S_n}c_gm_g\) for arbitrary real \(c_g\).
+A subgroup statistic on a symmetric domain uses \(c_g=\Re\chi(g)/f\) on \(H\) and zero elsewhere.
+On the directed domain we first require reality as in Theorem~\ref{thm:reality}.
+For a symmetric domain let the variables be edges \(e=\{i,j\}\), identifying opposite entries.
+In the directed case let them be arrows \(e=(i,j)\), \(i\ne j\).
+Write \(p_{eg}=\partial_e m_g\) in these variables after setting diagonal entries to one.
+Thus in the directed case retain a monomial only if its arrow occurs, deleting that arrow.
+In the symmetric case multiply by the number of occurrences and delete one occurrence.
+
+\begin{lemma}[An infinitesimal test]\label{thm:derivative}
+Universal decrease is equivalent to
+\begin{equation}\label{eq:derivative}
+  \sum_g c_g p_{eg}(M)\le0
+\end{equation}
+for every edge or arrow at every attainable overlap array of the given kind.
+Reverse the inequalities for increase.
+This holds also for the purely classical version.
+\end{lemma}
+
+\begin{proof}
+The attainable set is convex, since common block sums of states with weights \(1-t,t\) give the same convex combination of all their overlaps, including trace norms of the block products.
+Interpolate linearly between the two arrays.
+Each coordinate of the segment is nondecreasing, and \eqref{eq:derivative} makes the derivative of \(f_c\) along the segment nonpositive.
+For necessity, start at any experiment, give labels \(i,j\) respective extra private atoms with masses \(\delta a,\delta b\) by reducing their original blocks proportionately, and merge the two atoms by a channel acting identically on the old block.
+Across this last channel only the selected pair changes.
+Both arrays tend to the original array as \(\delta\downarrow0\).
+On the symmetric domain the increase is \(\delta\sqrt{ab}\).
+On the directed domain the two increases are \(\delta a^\alpha b^{1-\alpha},\delta b^\alpha a^{1-\alpha}\).
+Divide the difference by \(\delta\) and let \(\delta\downarrow0\).
+Polynomial differentiability gives the asserted derivative sign in the symmetric case and a nonpositive weighted sum of the two directed derivatives in the other case.
+The ratio of the two coefficients ranges over all positive numbers for \(\alpha\ne1/2\), proving the two signs separately.
+This proof gives a channel witnessing every strict failure of \eqref{eq:derivative}.
+\end{proof}
+
+\paragraph{Sparse tests.} Isolating a pair gives \(c_{(ij)}\le0\).
+If \(e_1,e_2\) belong to the same part of a partition \(\mathcal B\), the directed test also gives
+\[
+  \sum_{\substack{g\in S_{\mathcal B}\\ g(e_1)=e_2}}c_g\le0,
+\]
+where \(S_{\mathcal B}\) preserves each part.
+Indeed take the array equal to one within parts and zero elsewhere.
+On symmetric arrays add the reverse-arrow sum.
+For a matching of disjoint pairs, this gives, at a marked pair, the sum over submatchings containing it.
+
+More generally, on the graph of a chordless cycle with one edge absent, the derivative in the missing symmetric entry is the sum of the two cycle coefficients times the path product, keeping other vertices isolated.
+This gives \(c_C+c_{C^{-1}}\le0\) for every length at least three, and \(c_C\le0\) separately for directed tests.
+In the directed case differentiating the transposition monomial leaves the reverse entry, which is zero.
+These individual tests are sharp for statistics supported on the identity and the indicated cycle and its inverse.
+For arbitrary matchings all the submatching tests together are sufficient for polynomials supported on one matching's subsets, since in pair products the derivatives are multi-affine, hence interpolate their corner values.
+
+\subsection{Explicit half-spaces with no experimental parameters}\label{sec:rows}
+
+To remove the attainable-array quantifier from Lemma~\ref{thm:derivative} we approximate matrix powers uniformly, then average the derivatives against polynomial weights.
+Concentrating these weights at single points will recover the original inequalities.
+The construction works also for irrational exponents.
+All matrix polynomial substitutions use ordinary matrix multiplication.
+For integers \(d,l,m\ge1\) introduce \(2nd^2\) formal real variables, two per entry of each \(X_i\) of size \(d\).
+Each entry is the first variable plus \(\ii\) times the second, divided by \(2d\).
+Form polynomials
+\[
+  J_i=X_iX_i^*,\quad t_i=\tr J_i,\qquad
+ A_i=J_i\sum_{h=0}^{l-1}(1-t_i)^h .
+\]
+For \(0<\beta<1\) define the rational-coefficient polynomials in \(\beta\)
+\[
+  \begin{aligned}
+ b_1(\beta)&=\beta,& b_{j+1}(\beta)&=b_j(\beta)\frac{j-\beta}{j+1},\\
+ P_{\beta,m}(x)&=\sum_{j=1}^m b_j(\beta)[1-(1-x)^j],&
+ R_{\beta,m}&=\prod_{j=1}^m (1-\beta/j).
+ \end{aligned}
+\]
+Use unit diagonals and the following substitutions \(Z_{ij}\) for \(i\ne j\).
+\begin{equation}\label{eq:substitution}
+  \begin{array}{@{}ccc@{}}\toprule
+ \text{Array} & Z_{ij}& \delta_m\\ \midrule
+ B&\tr P_{\alpha,m}(A_i)P_{1-\alpha,m}(A_j)
+       &d(R_{\alpha,m}+R_{1-\alpha,m})\\
+ F&\tr P_{1/2,m}(A_i A_j)&dR_{1/2,m}\\ \bottomrule
+\end{array}
+\end{equation}
+Use \(\alpha=1/2\) in the first line for \(K\).
+For the classical restriction set all off-diagonal variables of \(X_i\) to zero.
+For a polynomial of the remaining \(s\) variables use the rational functional
+\[
+  \mathcal I(x^\nu)=\prod_{h=1}^s
+ \begin{cases}0&\nu_h\text{ odd},\\ 1/(\nu_h+1)&\nu_h\text{ even}.\end{cases}
+\]
+For any two multi-indices \(a,b\) of nonnegative integers set \(w=\prod_h(1+x_h)^{a_h}(1-x_h)^{b_h}\). Define the rows
+\begin{equation}\label{eq:row}
+  L_g(e,d,l,m,a,b)=\frac{\mathcal I(w\,p_{eg}(Z))}{\mathcal I(w)} .
+\end{equation}
+All are real polynomials in \(\alpha\) with rational coefficients, or rationals for \(F\).
+Gaussian rational arithmetic suffices before cancellation of imaginary parts.
+
+\begin{theorem}[All permutation actions]\label{thm:criterion}
+For any \(H\le S_n\), irreducible \(\chi\) of degree \(f\), and any of the overlap domains, the following conditions are necessary and sufficient for universal nonincrease.
+
+\begin{enumerate}
+\item In the directed case require \(\Im\chi(g)=0\) on \(H\).
+\item Require, for the rows \eqref{eq:row},
+\begin{equation}\label{eq:test}
+  \sum_{g\in H}\Re\chi(g)\,L_g(e,d,l,m,a,b)
+                       \ \le\ 2n f |H|\,\delta_m .
+\end{equation}
+  It suffices to use one \(e\) per \(H\)-orbit of edges or arrows. Equivalently sum by conjugacy classes, adding the entries of each row in a class before pairing with its character value.
+\end{enumerate}
+
+For general \(f_c\), with every edge or arrow tested, use the full coefficient vector \(c\) on the left and replace \(f|H|\) on the right by \(\sum_g|c_g|\).
+Negate \(c\) for universal increase.
+The orbit reduction then uses the relabelings preserving \(c\).
+In the classical version it suffices to use the single size \(d=n(n-1)+n\) for directed arrays, or \(\binom n2+n\) for symmetric ones.
+\end{theorem}
+
+\begin{proof}
+\emph{Uniform approximation.} We show that \eqref{eq:row} eliminates the attainable-array quantifier in \eqref{eq:derivative}.
+First, \(b_j(\beta)=R_{\beta,j-1}-R_{\beta,j}\), with \(R_{\beta,0}=1\) and \(R_{\beta,m}\downarrow0\) since \(\log(1-u)\le-u\) and the harmonic sum diverges by grouping powers of two.
+Thus the series \(1-\sum_{j\ge1} b_j(\beta) z^j\) converges uniformly on \([0,1]\).
+On \(0\le z<1\) the recurrence gives the differential equation \((1-z)y'=-\beta y,\ y(0)=1\), so the sum is \((1-z)^\beta\).
+It follows that
+\begin{equation}\label{eq:tail}
+  0\le x^\beta-P_{\beta,m}(x)\le R_{\beta,m}
+                     \quad(0\le x\le1).
+\end{equation}
+\emph{Necessity.} On the variable cube \([-1,1]^s\) the trace \(t_i\) is at most \(1/2\), and \(A_i\) is positive of trace \(1-(1-t_i)^l\).
+Complete each of these subnormalized states by a private atom of the missing mass.
+Off-diagonal overlaps depend only on the original block.
+Let \(M\) be the array of these completed states.
+By \eqref{eq:tail}, subtracting products one factor at a time and tracing against positive contractions shows \(0\le Z_{ij}\le M_{ij}\le1\) and \(M_{ij}-Z_{ij}\le\delta_m\).
+For the \(F\) row of \eqref{eq:substitution} use cyclicity for each positive integer power to replace \(A_i A_j\) inside the trace by \(A_i^{1/2}A_j A_i^{1/2}\), whose square-root trace is the trace norm by singular values.
+In particular all polynomials are real on a cube with interior and so have real coefficients.
+Telescoping a product of at most \(n\) contractions in \([0,1]\) gives
+\[
+  |p_{eg}(Z)-p_{eg}(M)|\le2n\delta_m .
+\]
+The functional \(\mathcal I\) is normalized cube integration by elementary integration of powers.
+The weight is nonnegative, positive in the interior.
+Integrating \eqref{eq:derivative} and allowing for the approximation error gives \eqref{eq:test}, using \(|\chi(g)|\le f\) by unitarity.
+
+\emph{Sufficiency.} Conversely, fix \(d,l\) and a weight.
+Let \(m\) tend to infinity, which removes the allowance and gives \eqref{eq:derivative} averaged against the weight.
+These averages see every point of the closed cube.
+Indeed for \(u_h=(1+x_h)/2\) the weighted law has density proportional to \(u_h^{a_h}(1-u_h)^{b_h}\) independently.
+Integration by parts gives integral \(a!b!/(a+b+1)!\) on \([0,1]\) for such a factor, hence mean \((a+1)/(a+b+2)\) and variance at most \(1/(4(a+b+3))\).
+Let each sum \(a_h+b_h\) tend to infinity with ratios tending to the desired coordinates.
+The integral of the squared distance tends to zero, so the mean of every continuous function tends to its value there by uniform continuity and bounding the mass outside any fixed ball.
+Continuity follows here from \eqref{eq:tail}.
+Thus \eqref{eq:derivative} holds pointwise for the completed blocks.
+
+To obtain any prescribed \(d\)-dimensional tuple set the actual values of \(X_i\) equal to \(\sqrt{\rho_i}/(2d)\), allowed by the cube.
+Let \(l\) tend to infinity.
+Then \(A_i\to\rho_i\).
+This gives \eqref{eq:derivative} in general.
+A violated row conversely ensures a point of strict violation in \eqref{eq:derivative}, and the private-atom construction gives a witness.
+By continuity we may approximate the violating point by rational cube coordinates before the merge.
+Relabeling the variables proves the orbit reduction.
+
+\emph{Classical alphabet size.} A classical outcome contributes a vector consisting of its \(n\) probabilities across the labels and all its off-diagonal contributions.
+Scaling these probabilities scales the vector.
+If the number of nonzero vectors exceeds their stated dimension, a real dependence has both signs by the probability coordinates.
+Subtract a multiple from the coefficients, initially all one, until one vanishes with none negative.
+This preserves the sum and can be iterated.
+It gives the claimed finite alphabet bound.
+\end{proof}
+
+The arithmetic test is uniform in the action, including subdirect products and actions with fixed points.
+For simultaneous validity at every open-interval exponent one may use just rational exponents there, by continuity at each interior exponent.
+The countable character test does not identify a finite list of all structural mechanisms.
+In particular we have not assumed that nonpositive characters and disjoint products exhaust the answer.
+
+\begin{example}[A first row of the criterion]\label{ex:row}
+Take \(n=2\), \(d=l=m=1\), \(w=1\) and the symmetric derivative of a transposition.
+Then \(t_i=(x_i^2+y_i^2)/4\) has cube mean \(1/6\) and \(P_{1/2,1}(t)=t/2\).
+The derivative is twice the substituted entry.
+Its mean is \(1/72\) for \(K\) and \(1/36\) for \(F\).
+The approximations differ even though a completed scalar block gives the same exact off-diagonal overlap for the two arrays.
+\end{example}
+
+\subsection{A finite simplification for the full symmetric group}\label{sec:full}
+
+\begin{theorem}[The full symmetric group]\label{thm:symmetric-group}
+For \(H=S_n,\ n>1\), the only universally decreasing irreducible characters are the sign character for \(n=2\) and the character of the two-dimensional standard representation for \(n=3\).
+For \(n=1\) the statistic is constant.
+\end{theorem}
+
+\begin{proof}
+Characters are real since reversing every cycle conjugates a permutation to its inverse.
+The two examples follow from \eqref{eq:normal}.
+We give classical witnesses excluding all others.
+For the trivial character merge two labels.
+
+\emph{Constituents of binary words.} Consider the permutation modules \(V_k\) on \(k\)-subsets.
+They exhaust the constituents of the tensor power of a two-dimensional space by using binary words and grouping by their number of ones.
+Complements identify \(V_k,V_{n-k}\).
+Let \(U_k\) sum over all ways to add an element, with adjoint deleting one.
+Counting exchanges and the unchanged terms gives
+\[
+  U_k^* U_k-U_{k-1}U_{k-1}^*=(n-2k)I
+\]
+with the initial lower operator zero.
+Thus \(V_{k-1}\) embeds in \(V_k\) for \(1\le k\le n/2\).
+Commuting matrices are constant on the \(k+1\) orbits of ordered pairs determined by intersection size.
+Their dimension equals the sum of squared multiplicities, by the intertwiner calculation.
+At level zero there is only the trivial representation.
+At level \(k\), the \(k\) inequivalent constituents from level \(k-1\) already account for \(k\) of the \(k+1\) dimensions of the commutant.
+Raising an existing multiplicity from one to two would cost three more dimensions.
+Thus there is exactly one new irreducible, with multiplicity one.
+Its dimension is \(\binom nk-\binom n{k-1}\).
+A transposition fixes \(\binom nk-2\binom{n-2}{k-1}\) subsets at level \(k\).
+Subtract the corresponding level \(k-1\) count and divide by the dimension to get the character ratio
+\[
+  1-\frac{2k(n-k+1)}{n(n-1)} .
+\]
+This is positive when \(n\ge5\), since the numerator subtracted is at most \(n(n+2)/2<n(n-1)\), and also for \(n=4,k=1\).
+A single merge gives an increase.
+For \(n=4,k=2\) the transposition value is zero but a double transposition fixes two pairs and no singletons, giving character two.
+Merge these two pairs separately.
+
+\emph{Constituents absent from binary words.} In this case a stochastic map can introduce the missing component by enlarging the alphabet.
+We will choose a map for which the first nonzero contributions on the two sides of the inner product have the same sign.
+The input value then vanishes by \eqref{eq:projection}.
+Choose distinct \(x_j\in[-1,1]\) summing to zero, \(1\le j\le n\), and send the two symbols to the laws \((1\pm\tau x_j)/n\), \(0<\tau<1\).
+At label \(i\) use binary probabilities \((1\pm t_i)/2\) in corresponding order.
+The output probabilities are \((1+\tau t_i x_j)/n\).
+In the uniform inner product on the \(n\) points the two vector families at output are \((1+\tau t_i x)^\beta\), \(\beta=\alpha,1-\alpha\).
+Orthogonalize \(1,x,\ldots,x^{n-1}\) in order with positive leading projection lengths \(h_j\), possible since a polynomial of degree less than \(n\) vanishing at \(n\) points is zero.
+The coordinate of degree \(j\) equals
+\[
+  h_j\binom\beta j t_i^j\tau^j+O(\tau^{j+1})
+\]
+by Taylor's formula.
+Split the tensor basis into orbits of exponent words.
+The orbit of distinct letters carries the regular action, so choose the least total degree \(k\) on which \(P_\chi\) is nonzero.
+On each orbit \(O\) at this degree let \(v_O=(\prod_i t_i^{j_i})_{j\in O}\), where \(j=(j_1,\ldots,j_n)\).
+At least one \(P_\chi v_O\) is a nonzero polynomial since the monomials are distinct and the projection has a nonzero column.
+Choose \(t\) in the open cube where it is nonzero.
+The coefficient of \(\tau^{2k}\) in \eqref{eq:projection} is
+\[
+  \frac{n!}{f^2}\sum_O\|P_\chi v_O\|^2
+          \prod_i h_{j_i}^2\binom\alpha{j_i}\binom{1-\alpha}{j_i}>0.
+\]
+The product is constant on the orbit and positive, because both binomial coefficients have the same sign at each order.
+Orbits of smaller total degree project to zero and those of larger degree contribute only at higher orders.
+Thus sufficiently small positive \(\tau\) gives a strict increase.
+The classical fidelity case uses \(\alpha=1/2\).
+\end{proof}
+
+\begin{example}[The alternating character on three letters]\label{ex:binaryrank}
+Take the two point masses on a binary alphabet and their midpoint.
+Their affinity matrix has rank at most two and hence determinant zero.
+Send the two symbols to \((49,50,1)/100\) and \((1,50,49)/100\).
+The third output is their midpoint.
+The new matrix of square-root vectors has rows
+\[
+  \frac1{10}(7,\sqrt{50},1),\qquad
+ \frac1{10}(1,\sqrt{50},7),\qquad
+ \frac1{10}(5,\sqrt{50},5).
+\]
+Squaring its determinant gives \(9/1250\) for the determinant of the new affinity matrix.
+\end{example}
+
+\subsection{A finite classification through five letters}\label{sec:small}
+
+\begin{theorem}[Actions on at most five letters]\label{thm:census}
+For every subgroup action on at most five letters, the symmetric decreasing cases are exactly the constant case, the characters of Theorem~\ref{thm:normal}, and cases in which the real coefficient polynomial factors across two disjoint actions into statistics with nonpositive real coefficients off the identity.
+In the directed case retain just the real-valued characters in this list.
+Table~\ref{tab:census} counts 195 labeled subgroups and 729 labeled subgroup--character pairs.
+Each irreducible has weight one within its subgroup, independently of its dimension.
+\end{theorem}
+
+\begin{table}[tbp]
+\centering
+\caption{Classification of labeled subgroup--character pairs. Groups are counted both with labels and up to relabeling (classes). The last column counts real-valued characters in the three accepted categories.}
+\label{tab:census}
+\small
+\setlength{\tabcolsep}{3.6pt}
+\begin{tabular}{@{}rrrrrrrrrr@{}}
+\toprule
+& \multicolumn{2}{c}{Subgroups} & & \multicolumn{3}{c}{Symmetric successes}
+& \multicolumn{2}{c}{Exclusions} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){5-7}\cmidrule(lr){8-9}
+\(n\)& Labeled & Classes & Pairs & Constant & Nonpos. & Product & Cycle & Partition & Directed \\
+\midrule
+1 & 1 & 1 & 1 & 1 & 0 & 0 & 0 & 0 & 1 \\
+2 & 2 & 2 & 3 & 1 & 1 & 0 & 1 & 0 & 2 \\
+3 & 6 & 4 & 13 & 1 & 6 & 0 & 6 & 0 & 5 \\
+4 & 30 & 11 & 95 & 1 & 31 & 3 & 44 & 16 & 21 \\
+5 & 156 & 19 & 617 & 1 & 121 & 45 & 369 & 81 & 97 \\
+\midrule
+\multicolumn{1}{@{}l}{Total} &195&37&729&5&159&48&420&97&126\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{proof}
+The following exhaustive algorithm gives Table~\ref{tab:census}.
+The companion program implements the enumeration.
+Its exclusions hold at every fixed \(0<\alpha<1\).
+In particular an exclusion on symmetric arrays obtained with equal endpoint masses also excludes the directed order for a real character.
+
+\begin{enumerate}
+\item \emph{Subgroups.} Start with the trivial subgroup.
+For each representative so far adjoin each permutation outside it in turn, closing under right multiplication by the generators until stationary.
+Whenever new, mark all conjugates under the full symmetric group and process one representative.
+This exhausts the subgroups by induction on a generating sequence, since conjugating before adjoining merely relabels the additional generator.
+Use the number of distinct conjugates as weight.
+\item \emph{Central projections.} For each representative list its conjugacy classes \(C_i\), starting with the identity.
+Write \(\nu(g)=i\) when \(g\in C_i\), starting at \(i=0\).
+In the class sum basis, multiplication by the central element with coefficient \(s^i\) on \(C_i\) has matrix
+\[
+  M_{ij}=\sum_{t\in C_j}s^{\nu(c_i t^{-1})},\qquad c_i\in C_i.
+\] Work modulo 601, trying \(2\le s<50\) until the number of distinct one-dimensional eigenspaces equals the number of classes.
+Test all residues as eigenvalues by row reduction.
+This splitting check succeeds on the stated finite range.
+On each resulting line scale a coefficient vector \(v\) by \(v(1)/\sum_g v(g)v(g^{-1})\) to get an idempotent \(z\).
+Verify \(z^2=z\) on every conjugacy class.
+Recover \(f^2=|H|z(1)\) by its least nonnegative residue and use the positive integer square root.
+The character residue is \(|H|z(g^{-1})/f\).
+Check the sum of the squared degrees and the character inner products in the field.
+\item \emph{Lifting the cyclic multiplicities.} For an element of order \(t\), use a primitive \(t\)-th root \(w\) obtained from a fixed generator of the field's multiplicative group by the power \(600/t\).
+For \(0\le j<t\) recover the multiplicity of \(w^j\) by the least nonnegative residue of
+\[
+  t^{-1}\sum_{k=0}^{t-1} w^{-jk}\chi(g^k).
+\]
+   Check that the multiplicities sum to \(f\). The character is real-valued precisely when reflection of the index \(j\mapsto-j\bmod t\) preserves the list for every class. Indeed this tests conjugation invariance of the restriction to each cyclic subgroup. Compute \(4\Re\chi\) by linearity using the lists of \(4\cos(2\pi j/t)\) for orders \(1,2,3,4,6\). For order five the list starts with \(4,\sqrt5-1,-\sqrt5-1\) and then reflects. Indeed a primitive fifth root plus its reciprocal solves \(x^2+x-1=0\), with the positive root at angle \(2\pi/5\). Compare \(a+b\sqrt5\) with zero by signs and squaring.
+\item \emph{Classification.} Count constants first, then all rows with nonpositive real parts off the identity.
+For these latter rows generate the subgroup from the negative support and verify \eqref{eq:degree} and \eqref{eq:character}.
+For the next class split the positions in all ways into two sets each of size at least two.
+Take \(A,B\) to be the subgroups supported on those sets.
+Require both factors to be nontrivial, \(|A||B|=|H|\), nonpositive real character parts off the identity in each factor, and
+\[
+  f\Re\chi(ab)=\Re\chi(a)\Re\chi(b)\qquad(a\in A,b\in B).
+\]
+   The implementation uses only rows with rational real parts for this step. On symmetric arrays the real parts suffice. Each normalized restricted polynomial has constant term one and nonpositive remaining coefficients, with sum of coefficients nonnegative by averaging the restricted representation onto its invariant space. This verifies the product test.
+
+For each remaining row first seek a permutation with just one nontrivial cycle and positive real character part.
+Failing that, enumerate partitions by restricted growth words beginning with zero, each next letter at most one beyond the current maximum.
+Within each part test each marked pair by summing real character parts over permutations preserving every part, counted once per marked arrow.
+A strictly positive sum excludes the row by Lemma~\ref{thm:derivative}.
+Every remaining row has such a witness.
+The witnesses are valid classically using equal masses on the marked pair.
+For a long cycle use the path construction with that closing pair, where the first derivative is positive.
+The final column discards all nonreal successes.
+\end{enumerate}
+
+\emph{Justification of the arithmetic.} Trial division through 24 proves that 601 is prime.
+Testing the powers \(600/p\) for \(p=2,3,5\) verifies a generator.
+Every element order here divides 60. In a unitary representation all eigenvalues are 60th roots by diagonalizing the action of each cyclic subgroup (or using its distinct linear factors).
+Thus the central projections of Section~\ref{sec:subgroup} have coefficients in \(\mathbb Z[\zeta,1/120]\) for \(\zeta=e^{2\pi\ii/60}\).
+Evaluation at a primitive 60th root in the field respects every polynomial identity in this ring.
+We include the argument.
+
+The polynomial with all primitive \(m\)-th roots as zeros is monic integral by induction dividing \(x^m-1\) by the proper-divisor polynomials.
+Its monic irreducible factors over the rationals are integral, since products of primitive integer polynomials are primitive by reducing modulo each prime, then clearing denominators.
+If a root \(\xi\) of one such factor \(f_0\) has \(\xi^p\) in a different factor \(g_0\) for a prime \(p\nmid m\), then \(f_0(x)\) divides \(g_0(x^p)\).
+Modulo \(p\) this last polynomial is \(g_0(x)^p\), forcing a repeated factor of \(x^m-1\), impossible by its derivative.
+Factoring each positive exponent coprime to \(m\) into primes proves irreducibility.
+
+At \(m=60\) every primitive field root annihilates this polynomial by the divisor factorization, and the denominators are invertible.
+The reduced projections are nonzero since \(1\le f^2\le120\).
+They are orthogonal idempotents summing to identity, as numerous as the class sums, so form a basis of the reduced center.
+Simple spectrum recovers precisely their lines.
+If \(v=\lambda z\) on one such line, then \(\sum_g v(g)v(g^{-1})=\lambda^2 z(1)\) and \(v(1)=\lambda z(1)\), which justifies the scaling.
+Finally the cyclic Fourier sum recovers the actual integer multiplicities by the geometric sum, since each is smaller than the prime.
+This proves the arithmetic assertions used in the table.
+\end{proof}
+
+\subsection{Finite structure for abelian directed actions}\label{sec:abelian}
+
+\begin{theorem}[Abelian actions]\label{thm:directed}
+For an abelian permutation group in the directed domain, universal nonincrease holds exactly for a direct product of disjointly supported groups of order two with the character negative on each generator.
+Each generator can interchange several pairs simultaneously.
+The empty product gives the trivial action.
+This statement holds also on the symmetric domains if the group has exponent two.
+\end{theorem}
+
+\begin{proof}
+Use Theorem~\ref{thm:reality} to require a real linear character in the directed case.
+Irreducibles of abelian groups are linear since all matrices commute with the representation and hence are scalar.
+In the exponent-two case the character is automatically real.
+On any transitive orbit of an abelian group all point stabilizers coincide by conjugation.
+Labeling the orbit by cosets therefore makes each element act by a translation of an abelian quotient.
+Distinct translations use disjoint directed edges.
+An undirected edge specifies a translation up to sign.
+
+\emph{Sparse arrays.} Call a nonidentity element indecomposable if it is not a product of two nonidentity elements of the group with disjoint supports.
+We use the following sparse test for an element \(g\).
+Realize a classical array on the edges of \(g\) using separate pair atoms.
+On orbits with translations of order greater than two, arrange the forward overlap along \(g\) to be \(h\), the reverse \(h^p\) with fixed \(p>1\) sufficiently close to one.
+This is possible in the directed domain for small \(h\), since solving the logarithmic two-by-two system in Theorem~\ref{thm:reality} gives positive exponents for both atom masses by continuity at \(p=1\).
+On order-two orbits use equal masses \(h\).
+Keep all other edges zero.
+Any surviving permutation translates each active orbit by \(g\), its inverse or zero.
+The square of a surviving element that omits some moved orbits need not be a restriction of \(g\).
+We therefore analyze the involutions first.
+
+\emph{The involutions.} Consider the subgroup \(J\) of all involutions together with the identity.
+On its orbits all translations have order at most two.
+For an indecomposable element of \(J\) the only nonidentity permutation supported on its matching is itself, even in the larger group, since any such permutation is an involution.
+Its character must be negative by a matching merge.
+View \(J\) as a binary linear code by choosing a vector space basis of each of its orbit quotients and listing all translation coordinates.
+A nonzero codeword of minimal coordinate support under inclusion is indecomposable, since disjoint permutation supports give disjoint coordinate supports.
+It therefore has negative character.
+
+Two distinct minimal words cannot intersect.
+Otherwise take an intersecting pair with smallest union.
+Their sum contains a minimal word.
+This word meets both differences by minimality of the original two.
+Taking it with either original word gives a smaller union unless it contains both differences entirely.
+In that last case it is their sum, of positive character, a contradiction.
+Every codeword is a disjoint sum of minimal words, by successively subtracting a minimal word in its support.
+
+\emph{From coordinates to moved points.} The resulting generators have disjoint permutation supports as well.
+If two contribute in one orbit quotient, their vectors there are linearly independent because their coordinate supports are disjoint.
+Change the basis there to send these two to the first coordinate vector and the sum of the first two, extending the other active generators to separate coordinates.
+On the two-generator span the new supports consist of a shared coordinate and two disjoint remainders, the second remainder nonempty.
+All other generators have disjoint coordinates from this span.
+If the first remainder is empty, the second generator ceases to be minimal, but its sum with the first is minimal and has positive character.
+If the first remainder is nonempty, the two original generators remain minimal and intersect.
+Both alternatives contradict the preceding argument, which applies in every basis.
+This proves the assertion.
+In particular each involution splits uniquely into whole disjoint generators.
+Their supports are unions of full orbits of the original abelian group because they are translations there.
+
+\emph{Excluding other orders.} For the directed case no element of odd prime order \(p_0\) can occur.
+Choose one with minimal permutation support among elements of that order.
+In the sparse array described above, any surviving nonidentity translation must have order \(p_0\) and use all moved orbits, so its character is positive, since a real linear character is trivial on elements of odd order.
+This contradicts decrease from distinct point masses by the channel preparing this array.
+Taking powers excludes every order with an odd factor.
+
+Suppose next that an element of order four occurs, and choose such a \(g\) moving as few points as possible.
+A surviving order-four element on its sparse array uses all its moved orbits.
+A surviving involution could use only the order-two orbits of \(g\), in which case multiplying \(g\) by it would reduce the support without lowering the order.
+Thus only order-four elements survive besides the identity.
+In the sum for the statistic the unique lowest power of \(h\) off the identity comes from \(g\), since any reversal of a noninvolutory translation costs a higher power.
+Hence \(\chi(g)=-1\) by decrease from distinct point masses.
+But \(g^2\) contains a generator \(a\) of \(J\) supported on some of its order-four orbits.
+Multiplying \(g\) by \(a\) only reverses those translations, so \(ga\) also has order four and minimum support, while \(\chi(ga)=1\).
+This contradiction excludes order four and all its multiples.
+Thus the group equals \(J\).
+Conversely the statistic factors as \(\prod_a(1-m_a)\), a product of nonnegative decreasing factors.
+This also proves the assertion about the symmetric domains in exponent two.
+\end{proof}
+
+\begin{example}[Two coupled rotations]\label{ex:squares}
+The symmetric domains admit further cancellations.
+On two disjoint four-cycles take the subgroup of exponent pairs \((a,b)\) modulo four with \(a\equiv b\pmod2\), acting by the respective rotations.
+Use the real linear character \((-1)^{(a+b)/2}\).
+All four odd-odd monomials coincide on symmetric arrays, and their coefficients sum to zero.
+The even-even part factors as \((1-m_{(2,0)})(1-m_{(0,2)})\).
+The character takes positive values away from the identity.
+The group has order eight, while the product of its two orbit actions has order sixteen.
+In the directed domain the odd-odd positive term \((1,3)\) can be favored by the construction in the proof.
+For instance, at \(\alpha=1/3\) the two directed values on one square can be \(1/16,1/32\) clockwise and counterclockwise, with the opposite assignment on the other square.
+Dedicated atoms of masses \(1/8,1/64\) give these values in the appropriate order.
+The increment from the identity array is
+\[
+  \bigl((1/16)^4-(1/32)^4\bigr)^2>0 .
+\]
+Thus even real characters need different tests.
+\end{example}
+
+\subsection{Symmetric abelian actions}\label{sec:symmetric}
+
+For an abelian action, label each orbit by its translation quotient as above.
+Two elements have the same monomial on symmetric arrays exactly when at each orbit their translations agree up to sign, with the sign allowed to differ from orbit to orbit.
+Indeed the edge multiset records the step of a translation up to reversal.
+Denote these equivalence classes by \(D\) locally in this subsection, and write \(w_D=\sum_{g\in D}\chi(g)\), real since \(D\) is inverse closed.
+Let \(J=\{g:g^2=1\}\).
+
+\begin{proposition}[Symmetric abelian actions]\label{prop:abelian}
+For an abelian group of order a power of two, universal decrease on either symmetric domain is equivalent to the following finite conditions.
+
+\begin{enumerate}
+\item The involution subgroup \(J\) has disjointly supported generators with character value \(-1\) on each.
+\item Every class \(D\) outside \(J\) has \(w_D=0\).
+\end{enumerate}
+
+For any abelian group satisfying universal symmetric decrease the first condition is necessary, and no prime greater than three divides its order.
+For abelian actions in which every orbit has size at most three, the following corner test is necessary and sufficient.
+Replace each two-point orbit by its pair product variable and each three-point orbit by its triangle product variable.
+The resulting multi-affine polynomial must have every one-coordinate derivative nonpositive at every zero-one corner.
+\end{proposition}
+
+\begin{proof}
+The matching argument of Theorem~\ref{thm:directed} applies to \(J\) in the larger group, since no element outside \(J\) survives on the matching of an involution.
+This proves the first necessity.
+It also proves sufficiency of the two stated conditions together, because all surviving terms then give the product over the disjoint generators.
+
+\emph{Groups of order a power of two.} Suppose now that the order is a power of two and some class outside \(J\) has nonzero coefficient.
+Choose such a \(g\) with minimum moved support.
+Put \(2^k=\operatorname{ord}g\), \(k\ge2\).
+The nonidentity involution \(g^{2^{k-1}}\) acts exactly on the orbits where the step of \(g\) has full order \(2^k\).
+It is a product of disjoint generators of \(J\).
+Take one such generator \(a\) in this product.
+On its support it adds the unique half turn in the cyclic subgroup generated by the local step.
+Multiplication by \(a\) carries the entire class of \(g\) bijectively to that of \(ga\).
+Indeed if a step is \(v\) or \(-v\), adding a step \(b\) with \(b=-b\) gives \(v+b\) or \(-(v+b)\), and applying the same operation twice is the identity.
+The new full-order steps still have full order because \(1+2^{k-1}\) is odd.
+The support is unchanged and the class sum changes sign.
+Hence one of these classes has positive coefficient.
+
+Use the sparse symmetric array on the edges of this positive class, with equal small masses at each pair of endpoints.
+Differentiate in a single edge on a full-order orbit.
+Any term with nonzero derivative must use this edge and be supported on the available edges.
+On each orbit it must translate by the indicated step up to sign or be zero there.
+It lies outside \(J\) since it uses the full-order orbit.
+All smaller-support classes of this kind have zero sum by minimality, and every term using the full support belongs to the selected class.
+The derivative is therefore strictly positive, contrary to Lemma~\ref{thm:derivative}.
+This proves necessity of the vanishing condition.
+
+\emph{Prime divisors.} An element of order \(p\ge5\) exists if that prime divides the group order by the tuple argument of Theorem~\ref{thm:normal}.
+Choose one with minimal support among elements of order \(p\).
+On its sparse edges the only surviving elements other than identity are the element and its inverse.
+Indeed any nonzero local step must be the specified step up to sign.
+Omitting an orbit would contradict minimality, as would mixing signs, by subtracting the original element in the translation coordinates to get a nonzero element of strictly smaller support.
+This remains true for every nonidentity power.
+Choose the power with character value one if the character is trivial there, or with real part \(\cos(2\pi/p)>0\) otherwise.
+The positive class increases the statistic above its value on distinct point masses, which is impossible.
+
+\emph{Small orbits.} On orbits of size two or three, every nonidentity translation contributes exactly the orbit variable specified in the statement.
+A multi-affine derivative is an interpolation of its corner values in the other variables.
+Nonpositive corner values therefore suffice.
+They are necessary since each corner of the other variables is realized by identifying all points within a chosen orbit or keeping them all distinct, with the different orbits disjoint.
+Merge the remaining orbit from separate points to one point.
+Its statistic change is exactly the tested derivative.
+\end{proof}
+
+\begin{example}[Three coupled translations]\label{ex:triples} Let \(\mathbb F_3^2\) translate three separate triples by steps \(a,b,a+b\), and take the linear character \(\exp(2\pi\ii(a-b)/3)\).
+If the three triangle variables are \(x,y,z\), summing the eight nonidentity terms gives
+\[
+  1-xy-xz-yz+2xyz .
+\]
+Its \(x\)-derivative is \(-y(1-z)-z(1-y)\), and the others follow by symmetry.
+This is another decreasing symmetric statistic with positive coefficients at some moves.
+The action has order nine, although the product of the three orbit actions has order 27.
+\end{example}
+
+\section{Complex Gaussian measurements with fixed phases}\label{sec:gaussian}
+
+Only affinities are used in this section.
+We allow some pairs to be omitted and the observed pairs to carry prescribed phases.
+The issue is that a longer cycle can have negative real part even when all pair moduli increase.
+
+\begin{definition}[Admissible endpoints]\label{def:covariance}
+Let \(G\) be a simple undirected graph on the labels, with \(u_{ji}=\overline{u_{ij}}\) and \(|u_{ij}|=1\) on its edges.
+In this section \(H\) denotes a Hermitian correlation matrix.
+We use
+\[
+  H_{ii}=1,\qquad
+ H_{ij}=\begin{cases}
+ u_{ij}K_{ij} & \{i,j\}\in G,\\
+ 0 & i\ne j,\ \{i,j\}\notin G.
+ \end{cases}
+\]
+Construct \(H'\) from \(K'\) with the same graph and phases.
+Both endpoints must be positive semidefinite for the Gaussian and Gram interpretations.
+\end{definition}
+
+This condition is substantive.
+A three-by-three matrix with diagonal one and off-diagonal signs \(+,+,-\) has negative determinant.
+Moreover, a zero outside \(G\) may record a known zero at both endpoints or an intentional omission.
+These two interpretations give different recovery guarantees.
+
+For a multi-index \(r\) of nonnegative integers let \(H[r]\) repeat row \(i\) and column \(i\) with multiplicity \(r_i\).
+Write \(r!=\prod_i r_i!\), \(z^r=\prod_i z_i^{r_i}\) and \(D_z=\diag z\).
+A standard circular Gaussian has density \(\pi^{-1}e^{-|g|^2}\) on the complex plane.
+Angular integration and radial substitution give \(\E\bar g^p g^q=\ind_{p=q}p!\), using integration by parts.
+For a vector of independent such variables put \(Z=H^{1/2}g\).
+Expansion and independence give
+\begin{equation}\label{eq:moments}
+  \begin{aligned}
+ \E\prod_i|Z_i|^{2r_i}&=\per H[r],\\
+ L_H(z)=\E\exp\Bigl(\sum_i z_i |Z_i|^2\Bigr)
+ &=\det(I-D_zH)^{-1}
+   =\sum_{r\ge0}\per H[r]\,\frac{z^r}{r!} .
+ \end{aligned}
+\end{equation}
+Indeed in each monomial the factorial counts all pairings between identical indices on the conjugated and unconjugated sides.
+Summing over an index on each pair gives the covariance entry.
+For the transform, diagonalize \(H^{1/2}D_zH^{1/2}\) for real \(z\) and use unitary invariance of the density.
+The integral is finite when the eigenvalues are below one, and each factor is the reciprocal of one minus that eigenvalue.
+The determinant identity \(\det(I-AB)=\det(I-BA)\) follows by eliminating either off-diagonal block of the matrix with identity diagonal blocks and off-diagonal blocks \(A,B\).
+The series holds near zero by absolute integration.
+The computation of \eqref{eq:moments} works for every positive semidefinite covariance, with arbitrary diagonal.
+Hence the reciprocal determinant identity extends coefficient by coefficient to arbitrary complex matrices.
+Indeed the polynomial differences vanish on the open cone of positive definite matrices in coordinates of a real Hermitian basis, which is also a complex basis of all matrices.
+
+Likewise, for \(M_{ij}=\langle u_i,v_j\rangle\), the Gaussian inner product of products of the linear forms with coefficient vectors \(u_i,v_i\) equals \(\per M\), by the same pairing count.
+This is the polynomial realization in symmetric Fock space.
+
+For \(\epsilon=\pm1\) and \(z_i>0\), the common interior means that \(I-\epsilon D_z^{1/2}H D_z^{1/2}\) and its primed counterpart are positive definite.
+For \(\epsilon=-1\) every such \(z\) is allowed.
+Universal increase below means increase for every experiment and channel with admissible endpoints for the fixed \(G,u\).
+
+\begin{theorem}[Cycle phases]\label{thm:phase}
+Fix \(\epsilon=1\) or \(-1\). The condition
+\begin{equation}\label{eq:phase}
+  \epsilon^{|C|}\Re u_C\ge0,\qquad
+       u_C=\prod_{(i,j)\text{ along }C}u_{ij}
+\end{equation}
+on each simple cycle \(C\) of \(G\) of length at least three is necessary and sufficient for universal increase of \(L_H(\epsilon z)\) for positive real \(z\) in the common interior.
+For the plus sign it is also equivalent to universal increase of all the moments in \eqref{eq:moments}, and separately of the single full permanent.
+For the minus sign it is equivalent to universal increase of the inverse moments
+\begin{equation}\label{eq:inverse}
+  \E\prod_i |Z_i|^{-2s_i},\qquad 0<s_i<1,
+\end{equation}
+even for any one prescribed such vector of exponents. Infinite values are ordered in the extended sense.
+
+Under \eqref{eq:phase} any changed observed edge gives strict increase of the transform, of every full-support positive moment in the plus case, and of any finite inverse moment in the minus case.
+Thus finite equality detects common recovery if all omitted pairs are known unchanged.
+For a partial set of modes use the induced graph and the same proviso.
+When all \(u_{ij}=1\), the negative-sign condition is precisely bipartiteness.
+\end{theorem}
+
+\begin{proof}
+\emph{The transform.} The determinant \(P=\det(I-\epsilon D_z H)\) expands as a sum over vertex-disjoint collections of cycles with factor \(-w_C\) per chosen cycle, including loops.
+Indeed the sign of a cycle of length \(k\) is \((-1)^{k-1}\), and selecting its \(k\) entries from the second summand of \(I-\epsilon D_zH\) contributes another \((-1)^k\).
+Group the two orientations when different.
+The weights are
+\[
+  w_i=\epsilon z_i,\quad w_{ij}=z_i z_j K_{ij}^2,\quad
+ w_C=2\epsilon^{|C|}\Re u_C\prod_{i\in C}z_i\prod_{ij\in C}K_{ij}
+                      \quad (|C|\ge3).
+\]
+Interpolate the endpoint matrices linearly.
+The Hermitian matrix \(I-\epsilon D_z^{1/2} H D_z^{1/2}\) stays positive definite in the common interior by convexity.
+Differentiating in one weight gives minus the complementary principal determinant, since every collection containing the chosen cycle consists of that cycle and a collection on the remaining vertices.
+All these determinants are positive by restriction of the quadratic form.
+Every nonloop weight increases weakly by \eqref{eq:phase}.
+A two-cycle weight increases strictly over the interpolation whenever its edge changes.
+
+In fact define \(b=1+\sum_i z_i\) and \(a\) as the minimum of one and the least eigenvalues of the two endpoint Hermitian test matrices just used.
+Then \(a>0\).
+Each interpolated test matrix has eigenvalues in \([a,b]\), since the weighted covariance is positive with trace \(\sum z_i\).
+The complementary determinants for pairs are at least \(a^{n-2}\) and \(P\le b^n\).
+Writing \(P_{C^c}\) for the complementary determinant and differentiating along the segment, we find
+\[
+  \frac{d}{dt}\frac1P=P^{-2}\sum_C P_{C^c}\frac{dw_C}{dt}.
+\]
+Retaining the two-cycles and integrating gives, for \(n\ge2\),
+\begin{equation}\label{eq:stability}
+  L_{H'}(\epsilon z)-L_H(\epsilon z)
+ \ge a^{n-2}b^{-2n}\sum_{ij\in G,\ i<j}z_i z_j\big((K'_{ij})^2-K_{ij}^2\big).
+\end{equation}
+This is quantitative even if longer cycles have zero real part.
+
+\emph{Positive moments.} Regard the weights as independent indeterminates.
+Write \(P_S\) for the disjoint-collection polynomial on \(S\), with \(P_\varnothing=1\).
+Separating the cycle at \(i\in S\) gives
+\[
+  \frac{P_{S-i}}{P_S}
+ =\left(1-\sum_{i\in C\subseteq S}w_C\frac{P_{S-C}}{P_{S-i}}\right)^{-1}.
+\]
+Each internal ratio telescopes into single deletions on smaller sets.
+Induction using the geometric series proves that these ratios and \(1/P_S\) have nonnegative coefficients.
+When \(\epsilon=1\) and \eqref{eq:phase} holds, all substituted weights are coefficientwise nonnegative and increase.
+
+For any specified pair, the monomial using its weight once and otherwise only loops occurs with positive coefficient at every full-support multiplicity.
+To see this set all other nonloop weights to zero.
+The reciprocal on the pair is
+\(((1-w_i)(1-w_j)-w_{ij})^{-1}\) and the other factors are \((1-w_k)^{-1}\).
+The coefficient linear in the pair weight contains all loop powers.
+This proves strictness.
+For the full permanent each two-cycle with the remaining points fixed contributes the square of its edge modulus.
+All other contributions, grouped by cycle orientations, are nondecreasing.
+Consequently
+\[
+  \per H'-\per H\ge
+ \sum_{\substack{\{i,j\}\in G\\ i<j}}\bigl((K'_{ij})^2-K_{ij}^2\bigr).
+\]
+When omitted pairs agree, this sum is \(\sum_{i<j}q_{ij}\) at \(\alpha=1/2\).
+Either the permanent bound or \eqref{eq:stability}, after dividing by the smallest positive pair weight in the latter when the graph is nonempty, gives an upper bound on this sum.
+The proof of \eqref{eq:uniform} allows that upper bound in place of \(D\).
+
+\emph{Inverse moments.} Integrating the negative transform gives
+\[
+  \E\prod_i|Z_i|^{-2s_i}
+ =\int_{(0,\infty)^n} L_H(-z)
+             \prod_{i=1}^n\frac{z_i^{s_i-1}\,dz_i}{\Gamma(s_i)},
+\]
+where \(\Gamma(s)=\int_0^\infty x^{s-1}e^{-x}dx\).
+The formula follows by scaling and nonnegative integration.
+If \(H\ge cI\) with \(c>0\), the transform is bounded above by \(\prod_i(1+c z_i)^{-1}\) by conjugation and determinant order (diagonalize after dividing by the smaller matrix).
+This is integrable against the stated weight.
+Positive semidefinite endpoints still admit the nonnegative integral and finite equality implies equality on every positive test by continuity and strictness.
+A lower bound for the increase of finite inverse moments follows already by integrating \eqref{eq:stability} over \([1,2]^n\) with \(a=1,\ b=1+2n\).
+In particular it is at least
+\[
+  (1+2n)^{-2n}\left(\prod_i\frac{2^{s_i}-1}{s_i\Gamma(s_i)}\right)
+ \sum_{\substack{\{i,j\}\in G\\ i<j}}\bigl((K'_{ij})^2-K_{ij}^2\bigr).
+\]
+Thus under the respective sign conditions, finite equality in any full-support test forces preservation of the observed pairs.
+When the omitted pairs also agree, Corollary~\ref{thm:equivalence} gives common recovery.
+Restricting to a subset of modes amounts to taking the induced graph.
+
+\emph{Necessity.} Choose a violating cycle of length \(m\), delete one edge and keep only the resulting path.
+Each path edge receives a private shared coordinate of mass \(h=1/8\) at its endpoints.
+Fill the remainder privately, reserving one extra private mass \(\delta\) at each of the path ends.
+Merge those two atoms.
+The closing edge alone increases, from zero to \(\delta\), and all unused vertices are isolated.
+Both phased matrices are at least \(3I/4\) for \(0\le\delta\le h\), since \(2|x_i x_j|\le|x_i|^2+|x_j|^2\) controls the off-diagonal form by the largest absolute row sum off the diagonal.
+If input positivity on all graph edges is required, a strict counterexample persists on adding sufficiently small shared masses by continuity.
+At zero the derivative of the two-cycle term vanishes.
+The unique newly active long cycle has negative weight derivative.
+The complementary determinant is positive.
+Hence for every fixed positive test in the interior at \(\delta=0\), the transform decreases for all sufficiently small positive \(\delta\), with the cutoff allowed to depend on the test.
+The permanent derivative is \(2h^{m-1}\Re u_C\), negative in the violating plus case.
+
+For \eqref{eq:inverse} we justify differentiation under the integral.
+Differentiating the determinant by cofactors gives the logarithmic derivative as a trace against
+\(D_z^{1/2}(I+D_z^{1/2}HD_z^{1/2})^{-1}D_z^{1/2}\le c^{-1}I\)
+by inversion.
+Its absolute value after pairing with \(\dot H\) is at most \(n\|\dot H\|_\infty/c\).
+The previous product bound dominates the derivative of the reciprocal times the integration weight uniformly.
+The integrated derivative is strictly negative.
+This proves necessity.
+
+Finally, a graph with all cycles even is bipartite by coloring by distance parity from a root in each component.
+An edge within one color gives an odd closed walk, from which repeatedly cutting at repeated vertices extracts an odd simple cycle.
+The reverse implication follows by alternating colors.
+\end{proof}
+
+\begin{example}[A closing edge and a singular covariance]\label{ex:closing}
+For a path on three vertices with edge values \(1/8\), close the path by \(\delta=1/1024\) with all phases one. Then
+\[
+  \det(I+H')-\det(I+H)=2\delta/64-2\delta^2=15/524288>0.
+\]
+The negative transform at \(z_i=1\) decreases. With negative closing phase the permanent changes by \(\delta^2-2\delta/64<0\).
+
+Finiteness in the equality assertion also matters.
+Repeat a single standard circular Gaussian variable in two coordinates and take \(s_1=2/5,\ s_2=3/5\).
+Each marginal inverse moment is finite, but the joint radial integral contains \(\int_0^1 x^{-1}e^{-x}\,dx\) and diverges.
+\end{example}
+
+\paragraph{Limits of the observations.} Omitting a pair can hide a loss of information.
+Merge two isolated point masses at an unobserved pair.
+Every recorded entry is identical.
+Replacing diagonal weights by all positive semidefinite matrix tests would order the covariance matrices by differentiation in every rank-one direction.
+Equal traces would then force equality.
+
+\section{Which optical measurements implement these statistics?}\label{sec:optics}
+
+\subsection{One photon per input port}\label{sec:ports}
+
+A photon has a mode vector and an internal vector.
+For orthogonal input modes \(e_i\) and unit internal vectors \(v_i\), the normalized bosonic input is
+\[
+  (n!)^{-1/2}\sum_{\pi\in S_n}\bigotimes_{j=1}^n
+                    (e_{\pi(j)}\otimes v_{\pi(j)}) .
+\]
+Different summands are orthogonal because their mode words differ.
+A passive interferometer applies the same mode unitary \(U\) to each factor and leaves internal vectors alone.
+Projecting every output mode on a specified port \(b\) leaves the internal sum with common scalar \(\prod_i U_{bi}/\sqrt{n!}\).
+In the double sum for its squared norm each relative permutation occurs \(n!\) times.
+Therefore, with \(M_{ij}=\langle v_i,v_j\rangle\),
+\begin{equation}\label{eq:port}
+  P_b=\prod_i |U_{bi}|^2\,\per M.
+\end{equation}
+A balanced row has \(|U_{bi}|^2=1/n\), attainable by completing a unit row to an orthonormal basis.
+Formula \eqref{eq:port} gives the probability of bunching at one specified port.
+Summing over \(n\) balanced ports multiplies it by \(n\).
+
+A second measurement uses the internal tensor product labeled by occupied input ports.
+Here \(H\le S_n\) again denotes a permutation group.
+The normalized symmetrization above is an isometric encoding of this space, since inner products between two such encoded words equal the products of the corresponding internal inner products.
+Thus the projections of Section~\ref{sec:subgroup} can be measured on this encoded subspace, or before mode mixing in the port description.
+By \eqref{eq:projection},
+\begin{equation}\label{eq:sector}
+  \Pr(\chi\mid H)=\frac{f^2}{|H|}d_\chi^H(M).
+\end{equation}
+One may implement a projection mathematically by an isometry attaching two orthogonal outcome vectors to the projected and complementary components, then reading the outcome.
+This gives a separate measurement of \eqref{eq:sector}.
+For example, the fully symmetric projection has probability \(\per M/n!\), while bunching at one balanced port has probability \(\per M/n^n\).
+For the full group these are the permutation isotypic sectors, conventionally indexed by Young diagrams \(\lambda\vdash n\).
+The statement uses only the irreducible projectors, so requires no dimension or branching formula.
+
+Take \(v_i=(\sqrt{\rho_i}\otimes I)\Omega\), \(\Omega=\sum_k |k,k\rangle\) in a common basis.
+The inner product is \(\tr\sqrt{\rho_i}\sqrt{\rho_j}=K_{ij}\) by expansion.
+Tracing out the second factor gives \(\rho_i\).
+Prepare the corresponding canonical vectors for the output states as well.
+Then the specified balanced-port probability is \(n^{-n}\per K\).
+By Theorem~\ref{thm:reality} the trivial sector alone is universally nondecreasing among full-group irreducible sectors.
+By Corollary~\ref{thm:equivalence} equality of the one probability is equivalent to common recovery.
+In \eqref{eq:uniform}, \eqref{eq:binary} or \eqref{eq:triple}, as appropriate for the family size, one may set \(D=n^n(P'_b-P_b)\).
+
+The preparation assumption is necessary.
+Acting with \(\Phi\otimes\id\) on an existing purification generally leaves a mixed state and does not prepare the canonical vector of the marginal.
+For instance a pure input with a depolarizing channel gives a mixed joint output.
+Even the map from a state to its canonical pure projector is nonlinear, since an equal mixture of two orthogonal pure states has a canonical vector with coherent cross terms between the two diagonal basis tensors.
+
+\subsection{Direct mixed-state injection}\label{sec:mixed}
+
+Now inject a mixed internal state \(\rho_i\) at each occupied port, independently and without an auxiliary system.
+For a specified balanced output port, spectral decomposition and linearity give
+\begin{equation}\label{eq:mixed}
+  n^n P_b^{\mathrm{mix}}
+    =\sum_{\pi\in S_n}\tr\left(U(\pi)\bigotimes_i\rho_i\right)
+    =\sum_{\pi\in S_n}\prod_{C\ \text{ cycle of }\ \pi}
+                                      \tr\prod_{i\in C}\rho_i .
+\end{equation}
+Here \(U(\pi)\) permutes internal factors.
+The trace expansion identifies successive basis indices around each cycle, with a simultaneous reversal absorbed by summing over inverses.
+
+For \(n>1\) erasing distinct orthogonal pure inputs to one pure state raises the right hand side from 1 to \(n!\).
+Sending identical pure states to \(I/d,\ d>1\), strictly lowers it from \(n!\) to \(\sum_\pi d^{\#\mathrm{cycles}(\pi)-n}\).
+Dephasing identical uniform superpositions gives the same decrease.
+This separates loss of purity from loss of information about the label.
+In particular even a recoverable singleton repeated at every port can change \eqref{eq:mixed}.
+
+The following bounds hold for arbitrary mixed inputs. In the last permanent the square root is taken entrywise.
+\begin{equation}\label{eq:sandwich}
+  1\le n^nP_b^{\mathrm{mix}}\le\per F
+                    \le\per(\sqrt{K_{ij}})_{ij}\le n!.
+\end{equation}
+For the first inequality reduce to pure vectors by linearity.
+In the Gaussian polynomial norm from \eqref{eq:moments}, multiplication by a unit linear form increases squared norm weakly.
+Rotate it to the first variable by unitarity.
+Each monomial norm is multiplied by its old first degree plus one, and distinct monomials remain orthogonal.
+Iterate from the constant one.
+
+For the second inequality write a cycle trace as the trace of the product of consecutive factors \(\sqrt{\rho_i}\sqrt{\rho_j}\) around the cycle.
+Its modulus is bounded by the product of their trace norms, by trace duality and submultiplicativity of operator norm.
+For the third, let \(U\) attain the trace norm for \(\sqrt A\sqrt B\).
+Hilbert--Schmidt Cauchy--Schwarz after factoring gives
+\[
+  |\tr U\sqrt A\sqrt B|^2
+ \le \|A^{1/4}B^{1/4}\|_2^2\,\|B^{1/4}UA^{1/4}\|_2^2
+ \le \tr\sqrt A\sqrt B .
+\]
+The second factor is at most one by Cauchy--Schwarz on \(U\sqrt A U^*,\sqrt B\). This proves \eqref{eq:sandwich}.
+
+Already for two pure states with vector overlap modulus \(r\in(0,1)\), \eqref{eq:mixed} is \(1+r^2>1+r^4=\per K\).
+Identical mixed states give the opposite strict inequality, \(1+\tr\rho^2<2\).
+
+\paragraph{Pure outputs from pure inputs.} Write \(M,M'\) for the Gram matrices of pure input and output vectors, respectively.
+We recall the transformation criterion of~\cite[Theorem~2]{Chefles} and its proof.
+Then \(M_{ij}=M'_{ij}E_{ij}\) for a Gram matrix \(E\) of environment unit vectors.
+Indeed a bipartite pure vector with pure marginal lies on that marginal line tensored with the other space by zero mass on the orthogonal complement.
+The converse holds too, since matching Gram matrices gives a well-defined isometry on the spans by comparing squared norms of linear combinations.
+Extend the isometry after enlarging the environment and trace it out.
+
+If every nonzero output cycle product is real and nonnegative, \eqref{eq:port} cannot decrease.
+Each output permutation product is then nonnegative and its input real part is at most that product by \(|E_{ij}|\le1\).
+Inverse permutations cancel imaginary parts.
+This covers two photons and arbitrary sizes with phases removable by rephasing.
+Isometries preserve \eqref{eq:mixed} for every mixed ensemble by cyclicity.
+The phase condition is sufficient.
+We leave open its possible relaxation for general pure-output phase patterns.
+
+\subsection{Collective phases and Gaussian counts}\label{sec:phases}
+
+Return to the Hermitian correlation matrix \(H\) of Section~\ref{sec:gaussian}.
+For each admissible \(H\) choose internal vectors as columns of \(H^{1/2}\).
+Rephasing individual vectors cancels around each cycle.
+The phase \(\arg u_C\) of a nonzero cycle product is the collective interference phase, the triad phase for three modes~\cite{Menssen}.
+For instance the three phases \((3+4\ii)/5,(3+4\ii)/5,\ii\) have product with real part \(-24/25\), a quantity invariant under individual rephasings.
+Formula \eqref{eq:port} and Theorem~\ref{thm:phase} give the exact universal boundary \(\cos(\arg u_C)\ge0\) for the full balanced-port statistic in this fixed-phase experiment.
+The construction prepares two Gram realizations, one at each endpoint.
+A single fixed ancillary Gram factor of unit moduli on a cycle could not produce a nontrivial phase there, since equality in Cauchy--Schwarz makes adjacent ancillary vectors proportional.
+No phase-control operation on unknown states is presumed.
+
+For a Gaussian optical realization use coherent amplitudes \(Z\) with covariance \(H\).
+A coherent vector of amplitude \(z\) has number-basis coefficients \(e^{-|z|^2/2}z^k/\sqrt{k!}\), normalized by the exponential series.
+A product of these vectors gives independent conditional Poisson counts \(N_i\) of means \(|Z_i|^2\).
+The covariance can be realized by independent circular Gaussian amplitudes with variances the eigenvalues of \(H\) and a passive change to its eigenbasis.
+Indeed grouping the coherent product by total degree \(k\) gives the symmetric tensor of the amplitude vector to power \(k\) divided by \(\sqrt{k!}\), times the common exponential, by the multinomial expansion.
+Hence an interferometer acts on that vector by its mode unitary.
+
+For absolutely integrable count tests, summing the conditional Poisson series and applying \eqref{eq:moments} gives
+\[
+  \E\prod_i(N_i)_{r_i}=\per H[r],\qquad
+ \E\prod_i(1+\epsilon z_i)^{N_i}=L_H(\epsilon z),
+\]
+where \((N)_r=N(N-1)\cdots(N-r+1)\).
+For a single mode of unit variance \(\E(N)_2=2\), whereas \(\E N^2=3\).
+For the negative sign and \(0<z_i\le1\) the second expression is the joint no-count probability after independent thinning with detection efficiencies \(z_i\).
+For the minus sign with other positive \(z\), the count identity is asserted only for absolutely integrable tests.
+The intensity transform itself exists for every positive \(z\).
+The inverse moments are integrals of intensity transforms.
+The counts themselves have atoms at zero, so their negative moments diverge.
+
+This gives an operational negative-sign boundary \((-1)^{|C|}\cos(\arg u_C)\ge0\), already necessary for the no-count tests by the small-closing-edge example.
+These formulas describe a circular Gaussian mixture of coherent states.
+No statement about general squeezed inputs or arbitrary individual count patterns follows.
+For example a single-mode marginal count law is fixed by the unit diagonal, so an increase in its joint no-count probabilities cannot imply strict increases of all patterns.
+
+\subsection{A distinct inverse-moment endpoint}\label{sec:haar}
+
+For a Haar unitary of size two the first row is uniform on the unit sphere by invariance.
+This law is obtained by normalizing two independent circular Gaussians, since that law too is invariant.
+Uniqueness follows by averaging any continuous test over a Haar rotation of an arbitrary unit vector, whose average is independent of the vector by transitivity.
+The squared moduli before normalization are independent exponentials.
+Changing variables to their sum \(s\) and first fraction \(t\) gives density \(se^{-s}\) on \(s>0,\ 0<t<1\), so \(t\) is uniform.
+The second row is a phase multiple of \((-\bar U_{12},\bar U_{11})\).
+Thus \(|\per U|=|2t-1|\), and
+\[
+  \E|\per U|^2=\int_0^1(2t-1)^2\,dt=\tfrac13,\qquad
+ \E|\per U|^{-1}=\int_0^1\frac{dt}{|2t-1|}=\infty .
+\] This endpoint cannot be inferred from the Gaussian intensity formulas.
+
+\clearpage
+\section{Scope of the finite checks}\label{sec:scope}
+
+The companion program \texttt{verify.py} implements the finite proof of Theorem~\ref{thm:census}.
+It enumerates subgroup actions through five letters up to relabeling, weights them by the number of distinct conjugates, reconstructs the characters in a splitting field and lifts the cyclic multiplicities to integers.
+It checks the normal-subgroup identities for the nonpositive rows and reproduces the product and exclusion counts in Table~\ref{tab:census}.
+The larger actions in the program are selected examples.
+
+The remaining computations check particular identities and counterexamples.
+These include singular recovery equations, leading terms of the lower examples, the exponent arithmetic and compressed matrices in the three-state argument, cycle and reciprocal-series coefficients, and optical normalizations.
+The dimension-free estimates, integral representations, limiting arguments, unrestricted character criterion and optical model are proved analytically.
+The finite calculations do not verify their universal quantifiers.
+
+\section*{Author contributions and use of AI}
+Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, verification scripting, and manuscript drafting.
+
+\begin{thebibliography}{9}
+\raggedright
+
+\bibitem{GaoWilde}
+L.~Gao and M.~M. Wilde,
+\emph{Recoverability for optimized quantum \(f\)-divergences},
+\href{https://arxiv.org/abs/2008.01668}{arXiv:2008.01668}, 2020.
+
+\bibitem{GaoLi}
+L.~Gao, H.~Li, I.~Marvian, and C.~Rouz\'{e},
+\emph{Sufficient statistic and recoverability via Quantum Fisher Information metrics},
+\href{https://arxiv.org/abs/2302.02341}{arXiv:2302.02341}, 2023.
+
+\bibitem{Gagola}
+S.~M. Gagola, Jr.,
+\href{https://msp.org/pjm/1983/109-2/p10.xhtml}{\emph{Characters vanishing on all but two conjugacy classes}},
+Pacific J. Math. \textbf{109} (1983), no.~2, 363--385.
+
+\bibitem{Chefles}
+A.~Chefles, R.~Jozsa, and A.~Winter,
+\emph{On the existence of physical transformations between sets of quantum states},
+\href{https://arxiv.org/abs/quant-ph/0307227}{arXiv:quant-ph/0307227}, 2003.
+
+\bibitem{Menssen}
+A.~J. Menssen, A.~E. Jones, B.~J. Metcalf, M.~C. Tichy, S.~Barz, W.~S. Kolthammer, and I.~A. Walmsley,
+\href{https://doi.org/10.1103/PhysRevLett.118.153603}{\emph{Distinguishability and many-particle interference}},
+Phys. Rev. Lett. \textbf{118} (2017), 153603
+(\href{https://arxiv.org/abs/1609.09804}{arXiv:1609.09804}).
+
+\end{thebibliography}
+\end{document}

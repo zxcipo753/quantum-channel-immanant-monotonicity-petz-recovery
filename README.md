@@ -1,0 +1,102 @@
+# Quantitative simultaneous quantum recovery from overlap permanents, subgroup immanant monotonicity, and multi-photon interferometry
+
+[Peiwei Wu](https://orcid.org/0009-0008-3096-1669) and [Qian Peng](https://orcid.org/0009-0009-2486-2485)  
+Correspondence to [Qian Peng](mailto:qianpeng@student.unimelb.edu.au)  
+Preprint 1.0.0 · December 13, 2026 · [Repository](https://github.com/zxcipo753/quantum-channel-immanant-monotonicity-petz-recovery)
+
+## How well can one channel recover all the states?
+
+Let $\rho_1,\ldots,\rho_n$ be density matrices and $a_i=\Phi(\rho_i)$ the outputs of a common quantum channel. For a fixed $0<\alpha<1$, form the overlap matrix before and after the channel and compare their permanents.
+
+$$
+B_{ij}=\operatorname{tr}(\rho_i^\alpha\rho_j^{1-\alpha}),\qquad
+B'_{ij}=\operatorname{tr}(a_i^\alpha a_j^{1-\alpha}),\qquad
+D=\operatorname{per}B'-\operatorname{per}B.
+$$
+
+Theorems 1 and 3–5 give the optimal powers in the bound
+
+$$
+\inf_{\mathcal R}\max_i \|\mathcal R(a_i)-\rho_i\|_1
+\le C(n,\alpha)D^\gamma .
+$$
+
+The infimum is over a single recovery channel used for every label. The trace norm is unhalved. The constants are independent of the Hilbert-space dimension, ranks and smallest positive eigenvalues.
+
+| Experiment | Optimal $\gamma$ | Recovery construction |
+| --- | --- | --- |
+| Two quantum states | $1/4$ | Polar alignment with equal weights |
+| Three quantum states | $1/5$ | A minimizing contraction with trace completion |
+| Any fixed $n\ge4$ quantum states | $1/8$ | Polar alignment of two block rows |
+| Classical distributions and a stochastic channel, $n\ge2$ | $1/2$ | Posterior mixture |
+
+For one label, constant preparation has zero error. With three labels the two directed triangle products can detect a change to first order. With four labels two independent binary distinctions can require the same output direction, while every contributing permutation crosses between the two pairs at least twice.
+
+Corollary 2 characterizes exact simultaneous recovery by $D=0$. Every Petz channel based on a mixture with strictly positive weights recovers the family at equality. Proposition A gives exponent $1/24$ for these prescribed maps, fixed rotations and a continuous average. Optimality for the prescribed maps remains open. An entire root fidelity array can stay fixed while the minimax error tends to two as the number of labels grows.
+
+## Subgroup immanants and interference
+
+- Theorems 6–8 identify the universally increasing irreducible character, determine which subsets equality of a subgroup permanent certifies, and characterize characters with nonpositive real parts away from the identity.
+- Lemma 9 and Theorem 10 characterize universal decrease by countably many explicit character inequalities. A violation has a finite witness. There is no general stopping bound for acceptance. Theorems 11–13 and Proposition B give finite classifications for the full symmetric group, all actions through five letters, abelian directed actions and specified symmetric abelian actions.
+- Theorem 14 gives the cycle phase conditions for Gaussian intensity transforms, positive integer moments and inverse moments. Both phased endpoint correlations must be positive semidefinite. Recovery from equality requires the omitted pairs to be unchanged and the tested quantities to be finite.
+- At a specified balanced port, preparing canonical purifications at each endpoint gives bunching probability $n^{-n}\operatorname{per}K$ for the affinity matrix $K=B(1/2)$. The permutation sector probability comes from a separate projection. Direct injection of mixed states can change the bunching probability in either direction.
+
+## Repository files
+
+| File | Contents |
+| --- | --- |
+| [main.pdf](main.pdf) | Compiled preprint PDF |
+| [main.tex](main.tex) | Self-contained manuscript with proofs and bibliography |
+| [verify.py](verify.py) | Exact finite enumeration, arithmetic checks and negative controls |
+| [README.md](README.md) | Results, scope and reproduction instructions |
+| [CITATION.cff](CITATION.cff) | Citation metadata and preferred preprint citation |
+| [.zenodo.json](.zenodo.json) | Preprint deposit metadata |
+| [LICENSE](LICENSE) | MIT License |
+| [SHA256SUMS.txt](SHA256SUMS.txt) | SHA-256 digests of the release files |
+
+## Reproduction
+
+Run the following commands from the repository root. Tectonic builds the manuscript with its embedded bibliography. A first build may download TeX resources.
+
+~~~sh
+tectonic main.tex
+~~~
+
+The verifier uses only the Python standard library. The reference runs used CPython 3.9.7. Each command below writes one compact JSON line to standard output. Run the four commands sequentially.
+
+~~~sh
+export OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1
+PYTHONHASHSEED=0 python3 -W error -I -B verify.py
+PYTHONHASHSEED=0 python3 -O -W error -I -B verify.py
+PYTHONHASHSEED=0 python3 -OO -W error -I -B verify.py
+PYTHONHASHSEED=42 python3 -W error -s -B verify.py
+~~~
+
+All four runs exited with status zero and empty standard error. Each returned **PASS** with **3262 checks**, including **114 distinct named negative controls** from **NC-01** through **NC-114**. The four outputs were byte-identical. Their SHA-256 digest, over 1,343 bytes including the final newline, was
+
+~~~text
+36e3ca09c48dbcda6a94c28454a7649e0dfbfab2000f3c90a35df3a42db5ee4b
+~~~
+
+The first three commands use isolated mode, which ignores Python environment variables including the requested hash seed. The last uses the explicit seed 42 and disables the user site directory.
+
+## Scope of the finite checks
+
+The exhaustive computation in Theorem 12 covers 37 subgroup actions up to relabeling. Weighting by distinct conjugates gives 195 labeled subgroups and 729 labeled subgroup–character pairs. The verifier reconstructs characters over the field of 601 elements and lifts cyclic multiplicities to integers. It checks normal-subgroup identities, disjoint products, single-cycle exclusions and partition witnesses. The symmetric column below combines the constant, nonpositive and further product cases. The directed column keeps the real-valued characters among them.
+
+| Letters | Labeled subgroups | Up to relabeling | Pairs | Symmetric | Directed |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 1 | 1 | 1 | 1 | 1 |
+| 2 | 2 | 2 | 3 | 2 | 2 |
+| 3 | 6 | 4 | 13 | 7 | 5 |
+| 4 | 30 | 11 | 95 | 35 | 21 |
+| 5 | 156 | 19 | 617 | 167 | 97 |
+| **Total** | **195** | **37** | **729** | **212** | **126** |
+
+Other checks concern selected larger actions, singular recovery identities, examples for the sharp powers, three-state exponent arithmetic and compressed matrices, cycle coefficients, reciprocal determinant coefficients and optical normalizations. The general operator estimates, optimality arguments, limiting and integral arguments, unrestricted character criterion and optical model rely on the analytic proofs in the manuscript. The verifier does not implement a proof assistant or exhaust larger actions.
+
+## Citation and license
+
+Please cite the preprint by Peiwei Wu and Qian Peng using the preferred citation in [CITATION.cff](CITATION.cff). The manuscript and code are distributed under the [MIT License](LICENSE).
+
+Copyright (c) 2026 Peiwei Wu and Qian Peng.
