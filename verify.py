@@ -488,8 +488,9 @@ def recovery_checks():
             "binary even terms")
     claim("lose normalization of eigenprojections", even[0], Q(-1, 8))
     claim("binary leading permanent coefficient", 2 * even[0], even[0])
-    # Evaluate (10) exactly at x=7/25 (square roots of 32/25 and 18/25
-    # share sqrt(2), so the squared average is rational).
+    # At x=7/25 we test the algebraic identity in (10), which extends
+    # beyond the proof's truncation range x < 1/4. The two square roots
+    # share a factor of sqrt(2), so the squared average is rational.
     x = Q(7, 25)
     square = Q(1, 4) * (Q(1, 1 + x) + Q(1, 1 - x) + Q(50, 24))
     require(square == Q(1225, 1152), "binary spectral formula")
@@ -575,7 +576,11 @@ def fixed(g):
     return sum(i == j for i, j in enumerate(g))
 
 
-def check_character(h, c):
+def check_real_class_function_moments(h, c):
+    # Check conjugacy invariance, unit norm and zero mean on the illustrated
+    # real tables. The manuscript proves irreducibility by representation
+    # theory. The n <= 5 census uses exact splitting-field idempotent
+    # convolution in characters().
     return (sum(x * x for x in c.values()) == len(h) and sum(c.values()) == 0 and
             all(c[conjugate(t, g)] == c[g] for t in h for g in h))
 
@@ -589,7 +594,7 @@ def split_group_controls():
     j = [[1] * 3 for _ in range(3)]
     pair = eye(3)
     edge(pair, 0, 1, 1)
-    require(check_character(h, standard), "standard character")
+    require(check_real_class_function_moments(h, standard), "standard character")
     claim("trivial decreases after pair merge", perm(pair) <= perm(a), True)
     claim("alternating increases under erasure", det(j) >= det(a), True)
     claim("standard is increasing", statistic(j, h, standard) >= statistic(a, h, standard), True)
@@ -598,7 +603,7 @@ def split_group_controls():
     claim("constant term absent from trivial statistic", statistic(a, h, trivial), 0)
     bad = dict(standard)
     bad[flip(3, (0, 1))] = 1
-    reject("alter a transposition trace", check_character, h, bad)
+    reject("alter a transposition trace", check_real_class_function_moments, h, bad)
     path = eye(3)
     edge(path, 0, 1, Q(1, 8))
     edge(path, 1, 2, Q(1, 8))
@@ -641,7 +646,7 @@ def split_group_controls():
     n4 = list(permutations(range(4)))
     a4 = [g for g in n4 if parity(g) == 1]
     char = {g: fixed(g) - 1 for g in a4}
-    require(check_character(a4, char), "even action degree four")
+    require(check_real_class_function_moments(a4, char), "even action degree four")
     claim("all nonidentity affine values strictly negative", max(char[g] for g in a4[1:]) < 0, True)
     double = flip(4, (0, 1), (2, 3))
     both = eye(4)
@@ -649,7 +654,7 @@ def split_group_controls():
     edge(both, 2, 3, 1)
     char22 = {g: sum({g[i], g[k]} == {i, k} for i, k in combinations(range(4), 2))
               - fixed(g) for g in n4}
-    require(check_character(n4, char22) and char22[double] == 2, "subset difference")
+    require(check_real_class_function_moments(n4, char22) and char22[double] == 2, "subset difference")
     claim("zero transposition trace suffices", statistic(both, n4, char22) <= 2, True)
     claim("standard degree four decreases", fixed(flip(4, (1, 2))) - 1 <= 0, True)
     product_group = group(4, [flip(4, (0, 1)), flip(4, (2, 3))])
@@ -664,13 +669,13 @@ def split_group_controls():
           1 - Q(4, 25) - Q(1, 9))
     d8 = group(4, [shift(4, 1), flip(4, (0, 2))])
     char = {g: 2 if g == shift(4, 0) else -2 if g == shift(4, 2) else 0 for g in d8}
-    require(check_character(d8, char), "dihedral plane")
+    require(check_real_class_function_moments(d8, char), "dihedral plane")
     claim("dihedral rotations all give zero", char[shift(4, 2)], 0)
     one = {compose(shift(4, k), t): (-1) ** (k + i)
            for k in range(4) for i, t in enumerate((shift(4, 0), flip(4, (0, 2))))}
-    require(check_character(d8, one), "dihedral line")
+    require(check_real_class_function_moments(d8, one), "dihedral line")
     claim("dihedral line decreases on paired merge", statistic(both, d8, one) <= 1, True)
-    # Four real inner products and one strict witness for a moment row.
+    # Check the binomial tail for four exponents.
     for beta in (Q(1, 2), Q(1, 3), Q(2, 3), Q(3, 5)):
         tail, total = 1, 0
         for k in range(1, 13):
@@ -679,10 +684,11 @@ def split_group_controls():
             tail *= 1 - Q(beta, k)
             require(total + tail == 1 and tail > 0, "polynomial tail")
     claim("tail vanishes at finite cutoff", tail, 0)
-    # Integral of the derivative 2x against a shifted cube density.
+    # Illustrative scalar polynomial check: average 2x with weight 1+x
+    # on [-1, 1]. This is not a generated violating row of Theorem 10.
     moment = lambda k: Q(1, k + 1) if k % 2 == 0 else 0
     weighted = Q(2 * (moment(1) + moment(2)), moment(0) + moment(1))
-    require(weighted == Q(2, 3), "weighted derivative moment")
+    require(weighted == Q(2, 3), "illustrative scalar derivative moment")
     claim("drop odd part of localizing weight", weighted, 2 * moment(1))
     claim("symmetric derivative counts arrow only once", weighted, Q(1, 3))
     STATS["reality"] = "oriented_cyclic_and_real_tests"
@@ -693,7 +699,7 @@ def higher_actions():
     for p in (2, 3, 5, 7):
         h = affine(p)
         char = {g: fixed(g) - 1 for g in h}
-        require(len(h) == p * (p - 1) and check_character(h, char), "affine action")
+        require(len(h) == p * (p - 1) and check_real_class_function_moments(h, char), "affine action")
         require(sum(v == -1 for v in char.values()) == p - 1, "nonzero translations")
         degrees[str(p)] = len(h)
     claim("affine exceptional degree equals orbit size", max(char.values()), 7)
@@ -705,7 +711,7 @@ def higher_actions():
     extension = group(6, [block(p, q), block(r, q), swap])
     require(len(base) == 36 and len(extension) == 72, "block actions")
     char = {g: (fixed(g[:3]) - 1) * (sum(g[i] == i for i in range(3, 6)) - 1) for g in base}
-    require(check_character(base, char), "two standard factors")
+    require(check_real_class_function_moments(base, char), "two standard factors")
     claim("exchange lies in direct product", swap in base, True)
     claim("two three-cycles have negative tensor trace", char[block(p, p)] < 0, True)
     diag = group(6, [block(p, p), block(r, r)])
@@ -716,7 +722,7 @@ def higher_actions():
     edge(matched, 0, 1, 1)
     edge(matched, 4, 5, 1)
     signs = {g: -1 if g[2] != 2 else 1 for g in binary}
-    require(check_character(binary, signs), "even binary code")
+    require(check_real_class_function_moments(binary, signs), "even binary code")
     claim("intersecting minimal words with negative signs suffice",
           statistic(matched, binary, signs) <= 1, True)
     # Left multiplication by the two quaternion generators on signed basis units.
@@ -727,14 +733,14 @@ def higher_actions():
     require(len(quats) == 8 and center == compose(b, b) and
             compose(b, a) == compose(center, compose(a, b)), "quaternion relations")
     ch = {g: 2 if g == tuple(range(8)) else -2 if g == center else 0 for g in quats}
-    require(check_character(quats, ch), "quaternion degree two")
+    require(check_real_class_function_moments(quats, ch), "quaternion degree two")
     claim("commuting quaternion generators", compose(a, b), compose(b, a))
     claim("faithful quaternion linear sign on central square",
           all(v * v == -1 for v in (1, -1)), True)
     # The two-square subdirect action, including its asymmetric obstruction.
     sub = {block(shift(4, i), shift(4, j)): (-1) ** ((i + j) // 2)
            for i in range(4) for j in range(4) if (i - j) % 2 == 0}
-    require(check_character(sub, sub) and len(sub) == 8, "subdirect character")
+    require(check_real_class_function_moments(sub, sub) and len(sub) == 8, "subdirect character")
     sym = eye(8)
     arrow = eye(8)
     for start, step in ((0, 1), (4, -1)):
@@ -755,7 +761,7 @@ def higher_actions():
     m = eye(8)
     for i in range(8):
         edge(m, i, i ^ 2, 1)
-    require(check_character(e8, e8) and statistic(m, e8, e8) == 2, "regular binary action")
+    require(check_real_class_function_moments(e8, e8) and statistic(m, e8, e8) == 2, "regular binary action")
     claim("all exponent two actions decrease", statistic(m, e8, e8) <= 1, True)
     STATS["larger_actions"] = {"affine_orders": degrees, "six": [len(base), len(extension), len(diag), len(binary)],
                                "eight": [len(quats), len(sub), len(e8)]}
@@ -922,6 +928,24 @@ def mixed_score(states):
     return result
 
 
+def fifth_root_permanent(matrix):
+    # Each entry lists the exponents in a sum of fifth roots, with
+    # multiplicity. Expand permutation products modulo X^5 - 1.
+    n = len(matrix)
+    total = [0] * 5
+    for g in permutations(range(n)):
+        term = [1, 0, 0, 0, 0]
+        for i, j in enumerate(g):
+            powers = matrix[i][j]
+            term = [sum(term[(k - e) % 5] for e in powers) for k in range(5)]
+        total = [a + b for a, b in zip(total, term)]
+    # Reduce modulo Phi_5 by replacing X^4 with -(1 + X + X^2 + X^3).
+    # Each diagonal entry counts the squared norm of its unnormalized
+    # vector. Row and column normalization divide by their product.
+    scale = mul(len(matrix[i][i]) for i in range(n))
+    return tuple(Q(c - total[4], scale) for c in total[:4])
+
+
 def optical_checks():
     for n in range(2, 7):
         denom = n ** n
@@ -967,7 +991,28 @@ def optical_checks():
     claim("binary tensor has alternating component", alt > 0, True)
     claim("Poisson ordinary powers are factorial powers", factorial(2) + factorial(1), factorial(2))
     claim("no count probability equals reciprocal of permanent", Q(1, det(plus(eye(3), example))), Q(1, perm(example)))
-    STATS["optics"] = {"balanced_sizes": [2, 3, 4, 5, 6], "sector_action": 3}
+    # Omit the five factors of 1/sqrt(2) until Gram normalization.
+    # Coordinates are powers of omega, with None denoting a zero entry.
+    vectors = [(0, None), (None, 0)] + [(0, j) for j in range(5)]
+    output = [[[(y - x) % 5 for x, y in zip(u, v) if x is not None and y is not None]
+               for v in vectors] for u in vectors]
+    # Tensoring each vector with its conjugate gives A times conjugate(A)
+    # entrywise. Discarding the second factor leaves the output vectors.
+    tensor = [[[(a - b) % 5 for a in entry for b in entry] for entry in row]
+              for row in output]
+    after = fifth_root_permanent(output)
+    before = fifth_root_permanent(tensor)
+    require(after == (45, 0, 0, 0), "seven-vector output permanent")
+    require(before == (Q(6185, 128), 0, 0, 0), "seven-vector input permanent")
+    drop = before[0] - after[0]
+    require(drop == Q(425, 128) > 0, "strict seven-vector permanent decrease")
+    p_in, p_out = Q(before[0], 7 ** 7), Q(after[0], 7 ** 7)
+    require(p_in - p_out == Q(425, 128 * 7 ** 7), "balanced-port probability decrease")
+    STATS["optics"] = {"balanced_sizes": [2, 3, 4, 5, 6], "sector_action": 3,
+                       "seven_photons": {"input_permanent": str(before[0]),
+                                         "output_permanent": str(after[0]),
+                                         "probability_drop": str(p_in - p_out)}}
+    return p_in, p_out
 
 
 
@@ -1034,7 +1079,7 @@ def localization_checks():
     require(2 * moment_k == Q(1, 72) and 2 * moment_f == Q(1, 36),
             "first half-space row")
     claim("identify the two polynomial substitutions", moment_k, moment_f)
-    # Exact finite Gram alignment: a full column-rank map W and an
+    # Exact finite Gram alignment: W has full row rank and U is an
     # isometric embedding with a rationally rotated two-frame.
     u = [[Q(3, 5), 0], [Q(4, 5), 0], [0, 1]]
     w = [[1, 0, Q(3, 5)], [0, 1, Q(4, 5)]]
@@ -1138,11 +1183,13 @@ def main():
     split_group_controls()
     higher_actions()
     gaussian_checks()
-    optical_checks()
+    p_in, p_out = optical_checks()
     localization_checks()
     reference_checks()
     fold_checks()
-    require(len(NAMES) >= 80 and len(NAMES) == len(set(NAMES)), "control coverage")
+    # Append NC-115 here to preserve the numbering of the earlier controls.
+    claim("pure-to-pure bunching never decreases without a phase restriction", p_out >= p_in, True)
+    require(len(NAMES) == 115 and len(NAMES) == len(set(NAMES)), "control coverage")
     out = {"checks": COUNT, "controls": {"count": len(NAMES), "first": "NC-01",
            "last": "NC-%02d" % len(NAMES)}, "status": "PASS", "theorems": STATS}
     print(json.dumps(out, sort_keys=True, separators=(",", ":")))

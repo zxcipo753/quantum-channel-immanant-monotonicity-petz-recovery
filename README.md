@@ -2,7 +2,7 @@
 
 [Peiwei Wu](https://orcid.org/0009-0008-3096-1669) and [Qian Peng](https://orcid.org/0009-0009-2486-2485)  
 Correspondence to [Qian Peng](mailto:qianpeng@student.unimelb.edu.au)  
-Preprint 1.0.0 · December 13, 2026 · [Repository](https://github.com/zxcipo753/quantum-channel-immanant-monotonicity-petz-recovery)
+Preprint 1.1.0 · December 13, 2026 · [Repository](https://github.com/zxcipo753/quantum-channel-immanant-monotonicity-petz-recovery)
 
 ## How well can one channel recover all the states?
 
@@ -37,9 +37,9 @@ Corollary 2 characterizes exact simultaneous recovery by $D=0$. Every Petz chann
 ## Subgroup immanants and interference
 
 - Theorems 6–8 identify the universally increasing irreducible character, determine which subsets equality of a subgroup permanent certifies, and characterize characters with nonpositive real parts away from the identity.
-- Lemma 9 and Theorem 10 characterize universal decrease by countably many explicit character inequalities. A violation has a finite witness. There is no general stopping bound for acceptance. Theorems 11–13 and Proposition B give finite classifications for the full symmetric group, all actions through five letters, abelian directed actions and specified symmetric abelian actions.
+- Lemma 9 and Theorem 10 characterize universal decrease by countably many explicit character inequalities. The criterion supplies finite witnesses of failure. We give no general stopping bound for acceptance. Theorems 11–13 and Proposition B give finite classifications for the full symmetric group, all actions through five letters, abelian directed actions and specified symmetric abelian actions.
 - Theorem 14 gives the cycle phase conditions for Gaussian intensity transforms, positive integer moments and inverse moments. Both phased endpoint correlations must be positive semidefinite. Recovery from equality requires the omitted pairs to be unchanged and the tested quantities to be finite.
-- At a specified balanced port, preparing canonical purifications at each endpoint gives bunching probability $n^{-n}\operatorname{per}K$ for the affinity matrix $K=B(1/2)$. The permutation sector probability comes from a separate projection. Direct injection of mixed states can change the bunching probability in either direction.
+- At a specified balanced port, preparing canonical purifications at each endpoint gives bunching probability $n^{-n}\operatorname{per}K$ for the affinity matrix $K=B(1/2)$. The permutation sector probability comes from a separate projection. Direct injection of mixed states can change the bunching probability in either direction. Even with pure inputs and outputs, discarding one tensor factor in a seven-photon example lowers the specified balanced-port probability by $425/(128\cdot 7^7)$.
 
 ## Repository files
 
@@ -72,10 +72,10 @@ PYTHONHASHSEED=0 python3 -OO -W error -I -B verify.py
 PYTHONHASHSEED=42 python3 -W error -s -B verify.py
 ~~~
 
-All four runs exited with status zero and empty standard error. Each returned **PASS** with **3262 checks**, including **114 distinct named negative controls** from **NC-01** through **NC-114**. The four outputs were byte-identical. Their SHA-256 digest, over 1,343 bytes including the final newline, was
+All four runs exited with status zero and empty standard error. Each returned **PASS** with **3267 checks**, including **115 distinct named negative controls** from **NC-01** through **NC-115**. The four outputs were byte-identical. Their SHA-256 digest, over 1,449 bytes including the final newline, was
 
 ~~~text
-36e3ca09c48dbcda6a94c28454a7649e0dfbfab2000f3c90a35df3a42db5ee4b
+fa172959e6060930680537df816487f4f2d78e74ab0bdd58a2c525ef2fecbd1b
 ~~~
 
 The first three commands use isolated mode, which ignores Python environment variables including the requested hash seed. The last uses the explicit seed 42 and disables the user site directory.
@@ -93,7 +93,7 @@ The exhaustive computation in Theorem 12 covers 37 subgroup actions up to relabe
 | 5 | 156 | 19 | 617 | 167 | 97 |
 | **Total** | **195** | **37** | **729** | **212** | **126** |
 
-Other checks concern selected larger actions, singular recovery identities, examples for the sharp powers, three-state exponent arithmetic and compressed matrices, cycle coefficients, reciprocal determinant coefficients and optical normalizations. The general operator estimates, optimality arguments, limiting and integral arguments, unrestricted character criterion and optical model rely on the analytic proofs in the manuscript. The verifier does not implement a proof assistant or exhaust larger actions.
+Other checks concern selected larger actions, singular recovery identities, examples for the sharp powers, three-state exponent arithmetic and compressed matrices, cycle coefficients, reciprocal determinant coefficients and optical normalizations. For the seven-vector example, exact arithmetic in the fifth cyclotomic ring gives input and output permanents of $6185/128$ and $45$, respectively. The general operator estimates, optimality arguments, limiting and integral arguments, unrestricted character criterion and optical model rely on the analytic proofs in the manuscript. The verifier does not implement a proof assistant or exhaust larger actions.
 
 ## Citation and license
 

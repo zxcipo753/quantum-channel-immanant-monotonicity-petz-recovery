@@ -75,6 +75,8 @@ where a \emph{single} channel \(\R\) acts on all the outputs.
 We use the unhalved trace norm.
 The subscripts \(1,2,\infty\) on matrix norms denote the sum, Euclidean norm and maximum of the singular values, respectively.
 We set every real or complex power to zero on the kernel, including the power with exponent zero.
+This convention applies to spectral powers of positive operators.
+In polynomials, generating functions, and probability masses, a factor with exponent zero is $1$, including at zero. In particular $(1-1)^N=\ind_{\{N=0\}}$, $z_i^0=1$, and an empty permanent equals $1$.
 
 \begin{definition}[Overlap arrays]\label{def:arrays}
 For \(0<\alpha<1\) define the Petz--R\'enyi overlaps, the affinities and the root fidelities by
@@ -92,9 +94,11 @@ A prime denotes evaluation on the outputs. We suppress the exponent when it is f
 \end{definition}
 
 \paragraph{The recovery problem.}
-Gao and Wilde~\cite{GaoWilde} relate the loss of quantum \(f\)-divergences under processing to recovery by rotated Petz maps.
+Hiai and Mosonyi~\cite{HiaiMosonyi} study reversibility through equality in data processing for quantum \(f\)-divergences.
+Carlen and Vershynina~\cite{CarlenVershynina} bound recovery errors in terms of quasi-entropy losses.
+For a pair of faithful states \(\rho,\sigma\) restricted to a subalgebra, Gao and Wilde~\cite[Theorem~4.7]{GaoWilde} bound the error of rotated Petz recovery using the Petz--R\'enyi quasi-entropy gap and the moment \(\tr(\rho^{-1}\sigma^2)\).
 Gao, Li, Marvian and Rouz\'{e}~\cite{GaoLi} characterize sufficiency for smooth full-support families through preservation of regular quantum Fisher information metrics.
-Here the data concern pairs of members of a finite experiment, possibly with different kernels.
+Here we start from the scalar gaps \(b_{ij}\) between members of a finite experiment, possibly with different kernels.
 Bounds on divergences to a common reference are unavailable at the outset.
 Even if each pair admits a recovery map, those maps need not come with a prescription for acting on the entire family.
 
@@ -158,7 +162,7 @@ Indeed, inversion reverses the positive definite order by conjugation and diagon
 \]
 follows entrywise in an eigenbasis.
 For each positive \(t\) the matrix factor is \(I-t(A+tI)^{-1}\), so the integral preserves the order.
-We also have
+For \(A,B\ge0\) we also have the Powers--St\o{}rmer inequality
 \begin{equation}\label{eq:roots}
   \|\sqrt A-\sqrt B\|_2^2\le\|A-B\|_1.
 \end{equation}
@@ -219,8 +223,8 @@ In particular, for uniform weights and \(n\ge2\),
  \min\left\{N^{1/2}\max_{i\ne j}b_{ij}^{1/4},
                   N^{3/8} D^{1/8}\right\}.
 \end{equation}
-The bounds may be capped at two.
-They are independent of the dimension, the supports and the spectra.
+The right side of \eqref{eq:uniform} may be capped at $2$, and that of \eqref{eq:weighted} at $4$.
+Both bounds are independent of the dimension, the supports and the spectra.
 For \(\ell=\log(\per B'/\per B)\) one may substitute \(n!(1-e^{-\ell})\) for \(D\), since \(1\le\per B\le\per B'\le n!\).
 \end{theorem}
 
@@ -312,7 +316,14 @@ For uniform weights we therefore have
 \]
 where the second bound uses concavity. This proves \eqref{eq:uniform}.
 
- For an individual directed gap we can also use interpolation. In fact \(B_{ij}'\le (B_{ji}')^\theta\) with \(\theta=\min(\alpha,1-\alpha)/\max(\alpha,1-\alpha)\). Write \(\alpha=\theta(1-\alpha)+(1-\theta)u\) with \(u=0\) for \(\alpha\le1/2\) and \(u=1\) otherwise. The endpoint sum is at most one. Scalar H\"older in the eigenbasis sum now gives the claim, by normalizing the two sums and applying the weighted arithmetic--geometric mean inequality. It follows that \(q_{ij}\ge b_{ij}B_{ji}'\ge b_{ij}^{1+1/\theta}\).
+For an individual directed gap put \(\theta=\min(\alpha,1-\alpha)/\max(\alpha,1-\alpha)\).
+We claim that \(B'_{ij}\le (B'_{ji})^\theta\).
+At \(\alpha=1/2\) this is the symmetry \(B'_{ij}=B'_{ji}\).
+Otherwise write \(\alpha=\theta(1-\alpha)+(1-\theta)u\), where \(u=0\) for \(\alpha<1/2\) and \(u=1\) for \(\alpha>1/2\).
+In the eigenbasis sums for \(a_i,a_j\), retain only terms with both eigenvalues \(x,y>0\), since all other terms vanish in both overlaps.
+On these terms H\"older's inequality with weights given by the squared basis overlaps interpolates \(x^\alpha y^{1-\alpha}\) between \(x^{1-\alpha}y^\alpha\) and \(x^u y^{1-u}\).
+The weighted sum of the latter is at most one by the trace normalization, proving the claim.
+Thus \(q_{ij}\ge b_{ij}B'_{ji}\ge b_{ij}^{1+1/\theta}\).
 \end{proof}
 
 \begin{example}[Asymmetric gaps]\label{ex:gaps}
@@ -373,6 +384,12 @@ Complete the missing trace as in Section~\ref{sec:intro}.
 The polar construction in \eqref{eq:weighted} is independent of this identification.
 \end{proof}
 
+Hiai, Mosonyi, Petz and B\'{e}ny~\cite[Theorem~7.1(iii),(vii)]{HiaiMosonyiPetzBeny} give equivalent criteria for simultaneous recovery.
+Part~(iii) tests preservation of a suitable \(f\)-divergence from each member to a common reference whose support contains the support of the family.
+Part~(vii) gives simultaneous Petz reversal for every reference in the convex hull with the full support of the family.
+Corollary~\ref{thm:equivalence} starts solely from overlaps between members, even when no member has that support.
+Its proof constructs a common recovery before introducing the reference mixture.
+
 \subsection{A quantitative bound for reference-dependent Petz channels}\label{sec:reference}
 
 If the recovering channel must be specified by a reference state, we can still control every label.
@@ -403,7 +420,7 @@ One may use \(d_0\le C_\alpha N^{3/4}D^{1/4}\) on the right, since \(2\sqrt{p_i 
 This gives power \(1/24\) for fixed positive weights, without any spectral parameter.
 At \(t=0\) the prefactor \(c/c(t)\) is one.
 The exponent for these prescribed maps is not claimed to be optimal.
-For the common probability density \(c(t)^2/\int_{\mathbb R} c(v)^2dv\) the averaged map satisfies the same estimate with that prefactor replaced by \(c\int c(t)dt/\int c(t)^2dt\).
+Averaging \(\mathcal P_t\) with the probability density \(\frac{\pi}{2}\operatorname{sech}^2(\pi t)\) gives the same estimate with the prefactor \(c/c(t)\) replaced by \(\pi/2\).
 \end{proposition}
 
 \begin{proof}
@@ -487,9 +504,26 @@ Taking squared moduli and dividing by the expression at zero rotation yields
   c(t)/c=\prod_{j=0}^\infty
                           (1+t^2/(j+1/2)^2)^{-1}.
 \]
-The product is positive since the logarithmic sum converges, and at most \((1+4t^2)^{-1}\).
-Both integrals for the density are finite and positive.
-Integrating the bound proves the assertion by convexity of trace norm.
+The product is positive since the logarithmic sum converges.
+To evaluate it, consider the even polynomial
+\[
+  p_m(x)=\tfrac12\bigl((1+x/(2m))^{2m}+(1-x/(2m))^{2m}\bigr).
+\]
+It has constant term one and roots \(\pm 2m\ii\tan((2j+1)\pi/(4m))\), \(0\le j<m\), obtained by taking the \(2m\)-th roots of \(-1\).
+At \(x=\pi t\) its \(j\)-th quadratic factor with constant term one tends to \(1+t^2/(j+1/2)^2\) and is bounded above by this limit since \(\tan y\ge y\) for \(0\le y<\pi/2\).
+Dominated convergence for the logarithms gives \(c/c(t)=\lim_m p_m(\pi t)=\cosh(\pi t)\).
+Since \(c=\pi\) by the substitution \(u=x^2\), we have
+\[
+  c(t)=\pi\operatorname{sech}(\pi t),\qquad
+  \int_{\mathbb R}c(t)\,dt=\pi,\qquad
+  \int_{\mathbb R}c(t)^2\,dt=2\pi,
+\]
+where the integrals follow by setting \(x=e^{\pi t}\) and by integrating the derivative of \(\tanh(\pi t)\), respectively.
+Thus the density \(c(t)^2/(2\pi)\) averages the prefactor \(c/c(t)\) to \(\pi/2\), and convexity of the trace norm gives the stated bound.
+
+On \(\supp s\) this average of rotated Petz maps is the universal recovery map of Junge, Renner, Sutter, Wilde and Winter~\cite[Theorem~2.1 and Remark~2.2]{JRSWW}.
+They average the rotation at \(u/2\) with density \(\beta_0(u)=\pi/[2(1+\cosh(\pi u))]\).
+Setting \(u=2t\) gives \(2\beta_0(2t)=\frac{\pi}{2}\operatorname{sech}^2(\pi t)\).
 \end{proof}
 
 \begin{remark}[Dependence on the reference]\label{rem:posterior}
@@ -1114,8 +1148,9 @@ On the path with edges \(\{1,2\},\{2,3\}\), the very same action detects a chang
 
 For a decreasing statistic the simplest sufficient condition is nonpositivity of the coefficients away from the identity.
 On symmetric arrays only their real parts matter.
-The following criterion treats both possibilities.
-When the character is real-valued, the nonzero values occur on two conjugacy classes, as in the setting of Gagola~\cite{Gagola}.
+For an irreducible character nonzero on exactly two conjugacy classes, Gagola~\cite[Lemma~2.1]{Gagola} showed that these classes form the unique minimal nonidentity normal subgroup, which is elementary abelian.
+Bianchi and Herzog~\cite[Section~2]{BianchiHerzog} related this two-class structure to a nontrivial intersection of the kernels of all but one irreducible character.
+Theorem~\ref{thm:normal} also treats a nonreal conjugate pair (\(r=2\)) and links the sign condition \(\Re\chi(g)\le0\) for \(g\ne1\) directly to \eqref{eq:character} and the statistic \eqref{eq:normal}.
 
 \begin{theorem}[Normal-subgroup criterion]\label{thm:normal}
 Let \(H\) now be any finite group.
@@ -1217,8 +1252,8 @@ We now give a criterion valid for every action.
 It is a countable intersection of explicit half-spaces in character coordinates.
 The normals depend only on the degree of the permutation action and the chosen overlap, and can be generated by polynomial arithmetic.
 In particular the criterion contains no optimization over channels, quantum states or test matrices.
-It gives finite certificates for failure.
-We do not claim a finite stopping bound for acceptance.
+The criterion supplies finite witnesses of failure.
+We give no general stopping bound for acceptance.
 
 \subsection{The local criterion}\label{sec:local}
 
@@ -1483,6 +1518,8 @@ Squaring its determinant gives \(9/1250\) for the determinant of the new affinit
 \end{example}
 
 \subsection{A finite classification through five letters}\label{sec:small}
+
+In the standard five-letter census (156 labeled subgroups in 19 conjugacy classes, 617 labeled subgroup--character pairs), testing monotonicity between input and output overlap arrays for every quantum channel differs from comparing a subgroup immanant with the permanent on a single positive semidefinite matrix.
 
 \begin{theorem}[Actions on at most five letters]\label{thm:census}
 For every subgroup action on at most five letters, the symmetric decreasing cases are exactly the constant case, the characters of Theorem~\ref{thm:normal}, and cases in which the real coefficient polynomial factors across two disjoint actions into statistics with nonpositive real coefficients off the identity.
@@ -1806,7 +1843,8 @@ The integral is finite when the eigenvalues are below one, and each factor is th
 The determinant identity \(\det(I-AB)=\det(I-BA)\) follows by eliminating either off-diagonal block of the matrix with identity diagonal blocks and off-diagonal blocks \(A,B\).
 The series holds near zero by absolute integration.
 The computation of \eqref{eq:moments} works for every positive semidefinite covariance, with arbitrary diagonal.
-Hence the reciprocal determinant identity extends coefficient by coefficient to arbitrary complex matrices.
+The last equality in \eqref{eq:moments}, expressing the reciprocal determinant as a series of repeated permanents, is MacMahon's master theorem.
+It extends coefficient by coefficient to arbitrary complex matrices.
 Indeed the polynomial differences vanish on the open cone of positive definite matrices in coordinates of a real Hermitian basis, which is also a complex basis of all matrices.
 
 Likewise, for \(M_{ij}=\langle u_i,v_j\rangle\), the Gaussian inner product of products of the linear forms with coefficient vectors \(u_i,v_i\) equals \(\per M\), by the same pairing count.
@@ -1981,8 +2019,9 @@ Therefore, with \(M_{ij}=\langle v_i,v_j\rangle\),
   P_b=\prod_i |U_{bi}|^2\,\per M.
 \end{equation}
 A balanced row has \(|U_{bi}|^2=1/n\), attainable by completing a unit row to an orthonormal basis.
-Formula \eqref{eq:port} gives the probability of bunching at one specified port.
-Summing over \(n\) balanced ports multiplies it by \(n\).
+For one photon per input port, \eqref{eq:port} is Tichy's enhancement relation for partially distinguishable bosons~\cite[Sec.~IV.C, Eq.~(53)]{Tichy}.
+The factor \(\per M\) multiplies the distinguishable-photon probability, so \(P_b=n^{-n}\per M\) at one specified balanced port.
+Summing over \(n\) balanced ports gives \(nP_b\).
 
 A second measurement uses the internal tensor product labeled by occupied input ports.
 Here \(H\le S_n\) again denotes a permutation group.
@@ -2068,8 +2107,39 @@ Each output permutation product is then nonnegative and its input real part is a
 Inverse permutations cancel imaginary parts.
 This covers two photons and arbitrary sizes with phases removable by rephasing.
 Isometries preserve \eqref{eq:mixed} for every mixed ensemble by cyclicity.
-The phase condition is sufficient.
-We leave open its possible relaxation for general pure-output phase patterns.
+
+\paragraph{A seven-vector obstruction.}
+The bunching probability can decrease even when all inputs and outputs are pure.
+We use the seven-vector configuration in the bunching experiment of Seron, Novo and Cerf~\cite[Eqs.~(9)--(10)]{SeronNovoCerf}.
+With \(\omega=e^{2\pi\ii/5}\) and the standard basis of \(\mathbb C^2\), put
+\[
+  v_1=e_1,\qquad v_2=e_2,\qquad
+  v_{j+3}=(e_1+\omega^j e_2)/\sqrt2\quad(0\le j\le4).
+\]
+Let \(A\) be their Gram matrix.
+Prepare \(v_i\otimes\bar v_i\) and discard the second tensor factor.
+The output is \(v_i\), so \(M'=A\), \(E=\bar A\) and \(M=A\circ\bar A\), where \(\circ\) denotes entrywise multiplication.
+The output cycle \(A_{13}A_{34}A_{41}=(1+\omega)/4\) is nonreal.
+
+We evaluate both permanents using the polynomial norm of Section~\ref{sec:gaussian}, in which distinct monomials are orthogonal and \(\|z^r\|^2=r!\).
+For the output the product of the linear forms is \(2^{-5/2}xy(x^5+y^5)\), giving
+\(\per A=2\cdot 6!/2^5=45\).
+For the input write \(s=x+y\), with \(x,y\) the two diagonal tensor coordinates and \(u,v\) the other two.
+Expanding in \(\mathbb Z[\omega]\) gives
+\[
+  \prod_{j=0}^4(s+\omega^j u+\omega^{-j}v)
+  =s^5-5s^3uv+5su^2v^2+u^5+v^5 .
+\]
+Multiply by \(xy/2^5\) to include the first two vectors and the five normalizations.
+The terms of total degree \(0,2,4,5\) in \(u,v\) contribute, respectively,
+\[
+  \per(A\circ\bar A)=\frac{42240+6600+400+240}{2^{10}}=\frac{6185}{128}>45 .
+\]
+Hence at a specified balanced port \eqref{eq:port} gives
+\(P_b-P'_b=425/(128\cdot 7^7)>0\).
+It remains open to characterize the output Gram matrices \(M'\) for which
+\(\per(M'\circ E)\le\per M'\) for every environment Gram matrix \(E\) of unit vectors.
+An intermediate goal is to find weaker sufficient conditions on the output phases.
 
 \subsection{Collective phases and Gaussian counts}\label{sec:phases}
 
@@ -2132,24 +2202,38 @@ The larger actions in the program are selected examples.
 
 The remaining computations check particular identities and counterexamples.
 These include singular recovery equations, leading terms of the lower examples, the exponent arithmetic and compressed matrices in the three-state argument, cycle and reciprocal-series coefficients, and optical normalizations.
+For the seven-vector obstruction in Section~\ref{sec:mixed}, the program independently sums the permutation products in the fifth cyclotomic ring \(\mathbb Z[\omega]\) before applying the rational normalization factors.
+It checks both permanents and the strict decrease in the specified balanced-port probability.
 The dimension-free estimates, integral representations, limiting arguments, unrestricted character criterion and optical model are proved analytically.
 The finite calculations do not verify their universal quantifiers.
 
 \section*{Author contributions and use of AI}
 Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, verification scripting, and manuscript drafting.
 
-\begin{thebibliography}{9}
+\begin{thebibliography}{99}
 \raggedright
+
+\bibitem{HiaiMosonyi}
+F.~Hiai and M.~Mosonyi,
+\emph{Different quantum \(f\)-divergences and the reversibility of quantum operations},
+\href{https://arxiv.org/abs/1604.03089}{arXiv:1604.03089}, 2016.
+
+\bibitem{CarlenVershynina}
+E.~A. Carlen and A.~Vershynina,
+\emph{Recovery and the Data Processing Inequality for Quasi-Entropies},
+\href{https://arxiv.org/abs/1710.08080}{arXiv:1710.08080}, 2017.
 
 \bibitem{GaoWilde}
 L.~Gao and M.~M. Wilde,
 \emph{Recoverability for optimized quantum \(f\)-divergences},
-\href{https://arxiv.org/abs/2008.01668}{arXiv:2008.01668}, 2020.
+J. Phys. A \textbf{54} (2021), 385302
+(\href{https://arxiv.org/abs/2008.01668}{arXiv:2008.01668}).
 
 \bibitem{GaoLi}
 L.~Gao, H.~Li, I.~Marvian, and C.~Rouz\'{e},
-\emph{Sufficient statistic and recoverability via Quantum Fisher Information metrics},
-\href{https://arxiv.org/abs/2302.02341}{arXiv:2302.02341}, 2023.
+\emph{Sufficient statistic and recoverability via Quantum Fisher Information},
+Commun. Math. Phys. \textbf{405} (2024), 180
+(\href{https://arxiv.org/abs/2302.02341}{arXiv:2302.02341}).
 
 \bibitem{Gagola}
 S.~M. Gagola, Jr.,
@@ -2166,6 +2250,31 @@ A.~J. Menssen, A.~E. Jones, B.~J. Metcalf, M.~C. Tichy, S.~Barz, W.~S. Kolthamme
 \href{https://doi.org/10.1103/PhysRevLett.118.153603}{\emph{Distinguishability and many-particle interference}},
 Phys. Rev. Lett. \textbf{118} (2017), 153603
 (\href{https://arxiv.org/abs/1609.09804}{arXiv:1609.09804}).
+
+\bibitem{HiaiMosonyiPetzBeny}
+F.~Hiai, M.~Mosonyi, D.~Petz, and C.~B\'{e}ny,
+\emph{Quantum \(f\)-divergences and error correction},
+\href{https://arxiv.org/abs/1008.2529}{arXiv:1008.2529}, 2010.
+
+\bibitem{JRSWW}
+M.~Junge, R.~Renner, D.~Sutter, M.~M. Wilde, and A.~Winter,
+\emph{Universal recovery maps and approximate sufficiency of quantum relative entropy},
+\href{https://arxiv.org/abs/1509.07127}{arXiv:1509.07127}, 2015.
+
+\bibitem{BianchiHerzog}
+M.~Bianchi and M.~Herzog,
+\emph{Finite groups with non-trivial intersections of kernels of all but one irreducible characters},
+\href{https://arxiv.org/abs/1605.01585}{arXiv:1605.01585}, 2016.
+
+\bibitem{Tichy}
+M.~C. Tichy,
+\emph{Sampling of partially distinguishable bosons and the relation to the multidimensional permanent},
+\href{https://arxiv.org/abs/1410.7687}{arXiv:1410.7687}, 2014.
+
+\bibitem{SeronNovoCerf}
+B.~Seron, L.~Novo, and N.~J. Cerf,
+\emph{Boson bunching is not maximized by indistinguishable particles},
+\href{https://arxiv.org/abs/2203.01306}{arXiv:2203.01306}, 2022.
 
 \end{thebibliography}
 \end{document}
