@@ -1,8 +1,10 @@
 # Quantitative simultaneous quantum recovery from overlap permanents, subgroup immanant monotonicity, and multi-photon interferometry
 
+[![Lean 4 Quadruple-Kernel Verified](https://img.shields.io/badge/Lean%204-4%2F4%20Kernels%20%2B%20nanoda__bin%20PASS-brightgreen)](lean/PASS_4K_READY.md)
+
 [Peiwei Wu](https://orcid.org/0009-0008-3096-1669) and [Qian Peng](https://orcid.org/0009-0009-2486-2485)  
 Correspondence to [Qian Peng](mailto:qianpeng@student.unimelb.edu.au)  
-Preprint 1.1.0 · December 13, 2026 · [Repository](https://github.com/zxcipo753/quantum-channel-immanant-monotonicity-petz-recovery)
+Preprint 1.2.0 · December 17, 2026 · [Repository](https://github.com/zxcipo753/quantum-channel-immanant-monotonicity-petz-recovery)
 
 ## How well can one channel recover all the states?
 
@@ -48,6 +50,7 @@ Corollary 2 characterizes exact simultaneous recovery by $D=0$. Every Petz chann
 | [main.pdf](main.pdf) | Compiled preprint PDF |
 | [main.tex](main.tex) | Self-contained manuscript with proofs and bibliography |
 | [verify.py](verify.py) | Exact finite enumeration, arithmetic checks and negative controls |
+| [lean/](lean/) | Lean 4.35.0 formalization (272 files, 47,372 lines, 305 audited targets, 4/4 kernels + `nanoda_bin`) |
 | [README.md](README.md) | Results, scope and reproduction instructions |
 | [CITATION.cff](CITATION.cff) | Citation metadata and preferred preprint citation |
 | [.zenodo.json](.zenodo.json) | Preprint deposit metadata |
@@ -93,10 +96,18 @@ The exhaustive computation in Theorem 12 covers 37 subgroup actions up to relabe
 | 5 | 156 | 19 | 617 | 167 | 97 |
 | **Total** | **195** | **37** | **729** | **212** | **126** |
 
-Other checks concern selected larger actions, singular recovery identities, examples for the sharp powers, three-state exponent arithmetic and compressed matrices, cycle coefficients, reciprocal determinant coefficients and optical normalizations. For the seven-vector example, exact arithmetic in the fifth cyclotomic ring gives input and output permanents of $6185/128$ and $45$, respectively. The general operator estimates, optimality arguments, limiting and integral arguments, unrestricted character criterion and optical model rely on the analytic proofs in the manuscript. The verifier does not implement a proof assistant or exhaust larger actions.
+Other checks concern selected larger actions, singular recovery identities, examples for the sharp powers, three-state exponent arithmetic and compressed matrices, cycle coefficients, reciprocal determinant coefficients and optical normalizations. For the seven-vector example, exact arithmetic in the fifth cyclotomic ring gives input and output permanents of $6185/128$ and $45$, respectively. The Python verifier does not implement a proof assistant or exhaust larger actions; machine-checked proofs are provided separately in [`lean/`](lean/).
+
+## Formal verification in Lean 4
+
+The [`lean/`](lean/) directory contains a Lean 4.35.0 formalization (Mathlib revision `56a00585`) of the finite-dimensional recovery bounds and sharp exponents, exact recovery criteria, prescribed Petz estimates, root-fidelity obstruction, character classifications, Gaussian phase criteria, and selected optical identities and counterexamples (`272` files, `47,372` lines, `2,723` theorem/lemma declarations, `305` audited targets including `152` native Mathlib `rfl` specification gates, `0 sorry`, `0 admit`, `0` custom axioms, `0 native_decide`). All `305/305` audited targets depend solely on `[propext, Classical.choice, Quot.sound]` and pass four independent kernel checks on the identical proof export (`81,112` declarations, raw NDJSON SHA-256 `e3bb76c5bd1b1ddeedbad4e8232116071e3447c1c957299a7b98c6e9e044242e`): `lake --wfail build` (`0` warnings), `leanchecker --from-export`, `leanchecker-paranoid --from-export`, and stock Rust `nanoda_bin` (`0` errors). The compressed proof export archive (`quantum_immanant_petz_export.ndjson.gz`) is attached to the GitHub `v1.2.0` release.
 
 ## Citation and license
 
 Please cite the preprint by Peiwei Wu and Qian Peng using the preferred citation in [CITATION.cff](CITATION.cff). The manuscript and code are distributed under the [MIT License](LICENSE).
+
+## Author contributions and use of AI
+
+Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
 Copyright (c) 2026 Peiwei Wu and Qian Peng.

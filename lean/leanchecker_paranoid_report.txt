@@ -1,0 +1,5 @@
+leanchecker-paranoid --from-export
+Lean 4.35.0
+SHA-256 e3bb76c5bd1b1ddeedbad4e8232116071e3447c1c957299a7b98c6e9e044242e
+PASS (1009.36s)
+Lean default kernel accepts the solution

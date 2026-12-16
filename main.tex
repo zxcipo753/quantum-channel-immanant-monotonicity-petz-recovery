@@ -43,7 +43,7 @@
 \renewcommand{\@title}{\parbox{0.84\textwidth}{\centering\fulltitle}}
 \makeatother
 \author{Peiwei Wu \and Qian Peng\thanks{Corresponding author. \href{mailto:qianpeng@student.unimelb.edu.au}{qianpeng@student.unimelb.edu.au}.}}
-\date{December 13, 2026}
+\date{December 17, 2026}
 
 \begin{document}
 \maketitle
@@ -2207,8 +2207,11 @@ It checks both permanents and the strict decrease in the specified balanced-port
 The dimension-free estimates, integral representations, limiting arguments, unrestricted character criterion and optical model are proved analytically.
 The finite calculations do not verify their universal quantifiers.
 
+\subsection*{Formal verification in Lean 4}
+The companion directory \texttt{lean/} provides a Lean~4.35.0 formalization (Mathlib revision \texttt{56a00585}) comprising 272 files and 47{,}372 lines of code with zero \texttt{sorry}, zero \texttt{admit}, zero custom axioms, and zero \texttt{native\_decide}. We formalized the finite-dimensional recovery bounds and sharp exponents, exact recovery criteria, prescribed Petz estimates, root-fidelity obstruction, character classifications, Gaussian phase criteria, and selected optical identities and counterexamples. Channels are represented by finite trace-preserving Kraus families; recovery estimates use explicit witnesses and lower bounds against arbitrary decoders; the averaged Petz estimate concerns entrywise integrated outputs; and photon-count identities use iterated expectations. The 305 audited targets (152 headline theorems, 152 native Mathlib \texttt{rfl} specification gates, and the master bundle) depend solely on the standard axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}. The classification through five letters and the two labeled totals (195 subgroups and 729 pairs) are proved directly, while the finer census breakdown is checked via encoded certificates; in the rare-label example the direct channel bound is checked for \(0<t\le 1/8\), which suffices for sharpness. The paper supplies the interpretation of the census certificates, the passage to abstract channels, and the remaining analytic illustrations. All 305 targets pass \texttt{lake --wfail build} with zero warnings, and the identical proof export (81{,}112 declarations) passes \texttt{leanchecker --from-export}, \texttt{leanchecker-paranoid --from-export}, and the independent Rust kernel \texttt{nanoda\_bin} with zero errors.
+
 \section*{Author contributions and use of AI}
-Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, verification scripting, and manuscript drafting.
+Peiwei Wu and Qian Peng conceived the research program, shaped the mathematical framework and proof strategy, and take responsibility for the content of the paper. An AI assistant (Antigravity) contributed to proof exploration, Lean 4 formalization, verification scripting, and manuscript drafting.
 
 \begin{thebibliography}{99}
 \raggedright

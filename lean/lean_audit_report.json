@@ -1,0 +1,3156 @@
+{
+  "archive_sha256": "2057b7d05310adb1454ae304dd8a5ad8be281c9bb808757bf1e96b1433dfd4a0",
+  "axioms": {
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_directed_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_matching_necessity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_orbit_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_prime_divisors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_two_group_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_all_moment_cycle_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_alphabet_compression": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_averaged_mixture_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_balanced_port_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_binary_quarter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_binary_word_necessity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_canonical_bunching_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_character_arithmetic_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_classical_arithmetic_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_classical_arrow_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_classical_orbit_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_classical_posterior_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_classical_rational_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_classical_sqrt_optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_classical_sqrt_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_complete_support_transitivity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_complex_mellin_normalization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_cube_polynomial_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_decreasing_immanant_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_directed_immanant_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_dominated_reference_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_elementary_normal_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_entries_iff_common_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_exact_repeated_permanent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_exceptional_character_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_exceptional_normal_characters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_exponent_two_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_faithful_many_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_faithful_ordered_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_faithful_three_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_faithful_two_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_arithmetic_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_edge_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_orbit_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_preserving_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_rational_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_finite_alphabet_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_finite_census_certificates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_finite_rotation_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_five_letter_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_fixed_graph_detection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_four_state_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_cycle_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_equality_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_inverse_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_normalization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_transform_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_wick_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_grid_fold_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_grid_marked_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_grid_path_coefficients": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_grid_port_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_grid_series": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_group_character_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_group_character_totals": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_immanant_increase_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_intensity_inverse_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_intensity_moment_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_intensity_transform_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_interior_spectral_radius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_inverse_moment_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_inverse_moment_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_involution_generators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_localization_remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_logarithmic_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_marked_triangle_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_matching_factorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_mixed_photon_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_mixed_photon_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_mixture_petz_at_equality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_negative_unphased_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_nonnegative_output_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_normal_character_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_normal_degree_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_one_point_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_optical_sector_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_optical_sector_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_ordered_gap_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_overlap_permanent_monotone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_path_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_permanent_cycle_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_petz_data_processing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_petz_root_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_phased_bunching_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_phased_permanent_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_photon_factorial_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_photon_generating_function": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_power_tail_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_prescribed_petz_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_prior_deficit_estimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_pure_output_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_arithmetic_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_arrow_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_orbit_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_rational_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_residual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_readout_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_reciprocal_determinant_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_repeated_moment_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_resolvent_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_affinity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_corners": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_data_processing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_increase": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_rotated_mixture_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_rotation_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_binomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_collision": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_coverage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_eight_letters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_extensions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_flag": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_four_letters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_gaussian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_mixed_optics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_posterior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_prior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_reciprocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_seven_port": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_small_state": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_sylvester": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_three_letters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_sample_whitening": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_seven_photon_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_seven_state_channel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_signed_gaussian_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_simultaneous_capped": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_simultaneous_eighth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_simultaneous_weighted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_simultaneous_weighted_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_singleton_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_symmetric_group_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_symmetric_immanant_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_ternary_character_antitone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_three_column_cancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_three_mode_determinant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_three_state_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_trace_norm_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_triad_phase_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_triple_fifth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_two_sided_residual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_two_state_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_unique_minimal_normal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_unrestricted_coverage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_unrotated_mixture_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.spec_gate_weighted_observable_contraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.Audit.verified_bundle": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.abelian_directed_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.abelian_matching_necessity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.abelian_orbit_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.abelian_prime_divisors": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.abelian_two_group_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.all_moment_cycle_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.alphabet_compression": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.averaged_mixture_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.balanced_port_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.binary_quarter": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.binary_word_necessity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.canonical_bunching_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.character_arithmetic_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.classical_arithmetic_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.classical_arrow_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.classical_orbit_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.classical_posterior_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.classical_rational_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.classical_sqrt_optimal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.classical_sqrt_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.complete_support_transitivity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.complex_mellin_normalization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.cube_polynomial_average": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.decreasing_immanant_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.directed_immanant_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.dominated_reference_tail": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.elementary_normal_support": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.entries_iff_common_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.exact_repeated_permanent": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.exceptional_character_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.exceptional_normal_characters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.exponent_two_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.faithful_many_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.faithful_ordered_gap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.faithful_three_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.faithful_two_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.fidelity_arithmetic_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.fidelity_edge_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.fidelity_orbit_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.fidelity_preserving_readout": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.fidelity_rational_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.finite_alphabet_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.finite_census_certificates": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.finite_rotation_envelope": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.five_letter_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.fixed_graph_detection": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.four_state_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.gaussian_cycle_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.gaussian_equality_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.gaussian_inverse_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.gaussian_normalization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.gaussian_transform_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.gaussian_wick_integral": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.grid_fold_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.grid_marked_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.grid_path_coefficients": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.grid_port_grid": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.grid_series": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.group_character_counts": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.group_character_totals": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.immanant_increase_iff": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.intensity_inverse_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.intensity_moment_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.intensity_transform_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.interior_spectral_radius": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.inverse_moment_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.inverse_moment_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.involution_generators": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.localization_remainder": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.logarithmic_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.marked_triangle_bound": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.matching_factorization": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.mixed_photon_bounds": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.mixed_photon_law": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.mixture_petz_at_equality": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.negative_unphased_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.nonnegative_output_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.normal_character_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.normal_degree_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.one_point_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.optical_sector_pair": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.optical_sector_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.ordered_gap_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.overlap_permanent_monotone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.path_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.permanent_cycle_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.petz_data_processing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.petz_root_transfer": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.phased_bunching_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.phased_permanent_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.photon_factorial_moments": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.photon_generating_function": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.power_tail_control": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.prescribed_petz_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.prior_deficit_estimate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.pure_output_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.quantum_arithmetic_test": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.quantum_arrow_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.quantum_orbit_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.quantum_rational_rows": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.quantum_residual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.readout_threshold": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.reciprocal_determinant_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.repeated_moment_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.resolvent_constant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.root_fidelity_affinity": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.root_fidelity_corners": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.root_fidelity_data_processing": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.root_fidelity_increase": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.rotated_mixture_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.rotation_probability": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_binomial": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_collision": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_coverage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_cut": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_eight_letters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_extensions": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_flag": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_four_letters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_gaussian": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_mixed_optics": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_posterior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_prior": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_reciprocal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_seven_port": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_small_state": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_sylvester": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_three_letters": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.sample_whitening": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.seven_photon_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.seven_state_channel": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.signed_gaussian_growth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.simultaneous_capped": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.simultaneous_eighth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.simultaneous_weighted": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.simultaneous_weighted_cap": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.singleton_recovery": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.symmetric_group_classification": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.symmetric_immanant_real": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.ternary_character_antitone": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.three_column_cancellation": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.three_mode_determinant": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.three_state_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.trace_norm_formula": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.triad_phase_criterion": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.triple_fifth": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.two_sided_residual": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.two_state_obstruction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.unique_minimal_normal": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.unrestricted_coverage": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.unrotated_mixture_rate": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "QuantumImmanantPetz.weighted_observable_contraction": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ]
+  },
+  "build": {
+    "exit_code": 0,
+    "seconds": 9.1,
+    "warnings": 0
+  },
+  "elapsed_seconds": 2363.07,
+  "explicit_audit_targets": [
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_directed_classification",
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_matching_necessity",
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_orbit_test",
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_prime_divisors",
+    "QuantumImmanantPetz.Audit.spec_gate_abelian_two_group_classification",
+    "QuantumImmanantPetz.Audit.spec_gate_all_moment_cycle_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_alphabet_compression",
+    "QuantumImmanantPetz.Audit.spec_gate_averaged_mixture_rate",
+    "QuantumImmanantPetz.Audit.spec_gate_balanced_port_probability",
+    "QuantumImmanantPetz.Audit.spec_gate_binary_quarter",
+    "QuantumImmanantPetz.Audit.spec_gate_binary_word_necessity",
+    "QuantumImmanantPetz.Audit.spec_gate_canonical_bunching_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_character_arithmetic_test",
+    "QuantumImmanantPetz.Audit.spec_gate_classical_arithmetic_test",
+    "QuantumImmanantPetz.Audit.spec_gate_classical_arrow_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_classical_orbit_rows",
+    "QuantumImmanantPetz.Audit.spec_gate_classical_posterior_control",
+    "QuantumImmanantPetz.Audit.spec_gate_classical_rational_rows",
+    "QuantumImmanantPetz.Audit.spec_gate_classical_sqrt_optimal",
+    "QuantumImmanantPetz.Audit.spec_gate_classical_sqrt_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_complete_support_transitivity",
+    "QuantumImmanantPetz.Audit.spec_gate_complex_mellin_normalization",
+    "QuantumImmanantPetz.Audit.spec_gate_cube_polynomial_average",
+    "QuantumImmanantPetz.Audit.spec_gate_decreasing_immanant_iff",
+    "QuantumImmanantPetz.Audit.spec_gate_directed_immanant_real",
+    "QuantumImmanantPetz.Audit.spec_gate_dominated_reference_tail",
+    "QuantumImmanantPetz.Audit.spec_gate_elementary_normal_support",
+    "QuantumImmanantPetz.Audit.spec_gate_entries_iff_common_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_exact_repeated_permanent",
+    "QuantumImmanantPetz.Audit.spec_gate_exceptional_character_test",
+    "QuantumImmanantPetz.Audit.spec_gate_exceptional_normal_characters",
+    "QuantumImmanantPetz.Audit.spec_gate_exponent_two_classification",
+    "QuantumImmanantPetz.Audit.spec_gate_faithful_many_obstruction",
+    "QuantumImmanantPetz.Audit.spec_gate_faithful_ordered_gap",
+    "QuantumImmanantPetz.Audit.spec_gate_faithful_three_obstruction",
+    "QuantumImmanantPetz.Audit.spec_gate_faithful_two_obstruction",
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_arithmetic_test",
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_edge_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_orbit_rows",
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_preserving_readout",
+    "QuantumImmanantPetz.Audit.spec_gate_fidelity_rational_rows",
+    "QuantumImmanantPetz.Audit.spec_gate_finite_alphabet_rows",
+    "QuantumImmanantPetz.Audit.spec_gate_finite_census_certificates",
+    "QuantumImmanantPetz.Audit.spec_gate_finite_rotation_envelope",
+    "QuantumImmanantPetz.Audit.spec_gate_five_letter_classification",
+    "QuantumImmanantPetz.Audit.spec_gate_fixed_graph_detection",
+    "QuantumImmanantPetz.Audit.spec_gate_four_state_obstruction",
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_cycle_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_equality_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_inverse_integral",
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_normalization",
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_transform_integral",
+    "QuantumImmanantPetz.Audit.spec_gate_gaussian_wick_integral",
+    "QuantumImmanantPetz.Audit.spec_gate_grid_fold_grid",
+    "QuantumImmanantPetz.Audit.spec_gate_grid_marked_grid",
+    "QuantumImmanantPetz.Audit.spec_gate_grid_path_coefficients",
+    "QuantumImmanantPetz.Audit.spec_gate_grid_port_grid",
+    "QuantumImmanantPetz.Audit.spec_gate_grid_series",
+    "QuantumImmanantPetz.Audit.spec_gate_group_character_counts",
+    "QuantumImmanantPetz.Audit.spec_gate_group_character_totals",
+    "QuantumImmanantPetz.Audit.spec_gate_immanant_increase_iff",
+    "QuantumImmanantPetz.Audit.spec_gate_intensity_inverse_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_intensity_moment_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_intensity_transform_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_interior_spectral_radius",
+    "QuantumImmanantPetz.Audit.spec_gate_inverse_moment_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_inverse_moment_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_involution_generators",
+    "QuantumImmanantPetz.Audit.spec_gate_localization_remainder",
+    "QuantumImmanantPetz.Audit.spec_gate_logarithmic_bound",
+    "QuantumImmanantPetz.Audit.spec_gate_marked_triangle_bound",
+    "QuantumImmanantPetz.Audit.spec_gate_matching_factorization",
+    "QuantumImmanantPetz.Audit.spec_gate_mixed_photon_bounds",
+    "QuantumImmanantPetz.Audit.spec_gate_mixed_photon_law",
+    "QuantumImmanantPetz.Audit.spec_gate_mixture_petz_at_equality",
+    "QuantumImmanantPetz.Audit.spec_gate_negative_unphased_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_nonnegative_output_growth",
+    "QuantumImmanantPetz.Audit.spec_gate_normal_character_formula",
+    "QuantumImmanantPetz.Audit.spec_gate_normal_degree_test",
+    "QuantumImmanantPetz.Audit.spec_gate_one_point_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_optical_sector_pair",
+    "QuantumImmanantPetz.Audit.spec_gate_optical_sector_probability",
+    "QuantumImmanantPetz.Audit.spec_gate_ordered_gap_obstruction",
+    "QuantumImmanantPetz.Audit.spec_gate_overlap_permanent_monotone",
+    "QuantumImmanantPetz.Audit.spec_gate_path_control",
+    "QuantumImmanantPetz.Audit.spec_gate_permanent_cycle_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_petz_data_processing",
+    "QuantumImmanantPetz.Audit.spec_gate_petz_root_transfer",
+    "QuantumImmanantPetz.Audit.spec_gate_phased_bunching_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_phased_permanent_growth",
+    "QuantumImmanantPetz.Audit.spec_gate_photon_factorial_moments",
+    "QuantumImmanantPetz.Audit.spec_gate_photon_generating_function",
+    "QuantumImmanantPetz.Audit.spec_gate_power_tail_control",
+    "QuantumImmanantPetz.Audit.spec_gate_prescribed_petz_constant",
+    "QuantumImmanantPetz.Audit.spec_gate_prior_deficit_estimate",
+    "QuantumImmanantPetz.Audit.spec_gate_pure_output_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_arithmetic_test",
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_arrow_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_orbit_rows",
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_rational_rows",
+    "QuantumImmanantPetz.Audit.spec_gate_quantum_residual",
+    "QuantumImmanantPetz.Audit.spec_gate_readout_threshold",
+    "QuantumImmanantPetz.Audit.spec_gate_reciprocal_determinant_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_repeated_moment_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_resolvent_constant",
+    "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_affinity",
+    "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_corners",
+    "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_data_processing",
+    "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_increase",
+    "QuantumImmanantPetz.Audit.spec_gate_rotated_mixture_rate",
+    "QuantumImmanantPetz.Audit.spec_gate_rotation_probability",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_binomial",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_collision",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_coverage",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_cut",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_eight_letters",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_extensions",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_flag",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_four_letters",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_gaussian",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_mixed_optics",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_posterior",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_prior",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_reciprocal",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_seven_port",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_small_state",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_sylvester",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_three_letters",
+    "QuantumImmanantPetz.Audit.spec_gate_sample_whitening",
+    "QuantumImmanantPetz.Audit.spec_gate_seven_photon_obstruction",
+    "QuantumImmanantPetz.Audit.spec_gate_seven_state_channel",
+    "QuantumImmanantPetz.Audit.spec_gate_signed_gaussian_growth",
+    "QuantumImmanantPetz.Audit.spec_gate_simultaneous_capped",
+    "QuantumImmanantPetz.Audit.spec_gate_simultaneous_eighth",
+    "QuantumImmanantPetz.Audit.spec_gate_simultaneous_weighted",
+    "QuantumImmanantPetz.Audit.spec_gate_simultaneous_weighted_cap",
+    "QuantumImmanantPetz.Audit.spec_gate_singleton_recovery",
+    "QuantumImmanantPetz.Audit.spec_gate_symmetric_group_classification",
+    "QuantumImmanantPetz.Audit.spec_gate_symmetric_immanant_real",
+    "QuantumImmanantPetz.Audit.spec_gate_ternary_character_antitone",
+    "QuantumImmanantPetz.Audit.spec_gate_three_column_cancellation",
+    "QuantumImmanantPetz.Audit.spec_gate_three_mode_determinant",
+    "QuantumImmanantPetz.Audit.spec_gate_three_state_obstruction",
+    "QuantumImmanantPetz.Audit.spec_gate_trace_norm_formula",
+    "QuantumImmanantPetz.Audit.spec_gate_triad_phase_criterion",
+    "QuantumImmanantPetz.Audit.spec_gate_triple_fifth",
+    "QuantumImmanantPetz.Audit.spec_gate_two_sided_residual",
+    "QuantumImmanantPetz.Audit.spec_gate_two_state_obstruction",
+    "QuantumImmanantPetz.Audit.spec_gate_unique_minimal_normal",
+    "QuantumImmanantPetz.Audit.spec_gate_unrestricted_coverage",
+    "QuantumImmanantPetz.Audit.spec_gate_unrotated_mixture_rate",
+    "QuantumImmanantPetz.Audit.spec_gate_weighted_observable_contraction",
+    "QuantumImmanantPetz.Audit.verified_bundle",
+    "QuantumImmanantPetz.abelian_directed_classification",
+    "QuantumImmanantPetz.abelian_matching_necessity",
+    "QuantumImmanantPetz.abelian_orbit_test",
+    "QuantumImmanantPetz.abelian_prime_divisors",
+    "QuantumImmanantPetz.abelian_two_group_classification",
+    "QuantumImmanantPetz.all_moment_cycle_criterion",
+    "QuantumImmanantPetz.alphabet_compression",
+    "QuantumImmanantPetz.averaged_mixture_rate",
+    "QuantumImmanantPetz.balanced_port_probability",
+    "QuantumImmanantPetz.binary_quarter",
+    "QuantumImmanantPetz.binary_word_necessity",
+    "QuantumImmanantPetz.canonical_bunching_recovery",
+    "QuantumImmanantPetz.character_arithmetic_test",
+    "QuantumImmanantPetz.classical_arithmetic_test",
+    "QuantumImmanantPetz.classical_arrow_criterion",
+    "QuantumImmanantPetz.classical_orbit_rows",
+    "QuantumImmanantPetz.classical_posterior_control",
+    "QuantumImmanantPetz.classical_rational_rows",
+    "QuantumImmanantPetz.classical_sqrt_optimal",
+    "QuantumImmanantPetz.classical_sqrt_recovery",
+    "QuantumImmanantPetz.complete_support_transitivity",
+    "QuantumImmanantPetz.complex_mellin_normalization",
+    "QuantumImmanantPetz.cube_polynomial_average",
+    "QuantumImmanantPetz.decreasing_immanant_iff",
+    "QuantumImmanantPetz.directed_immanant_real",
+    "QuantumImmanantPetz.dominated_reference_tail",
+    "QuantumImmanantPetz.elementary_normal_support",
+    "QuantumImmanantPetz.entries_iff_common_recovery",
+    "QuantumImmanantPetz.exact_repeated_permanent",
+    "QuantumImmanantPetz.exceptional_character_test",
+    "QuantumImmanantPetz.exceptional_normal_characters",
+    "QuantumImmanantPetz.exponent_two_classification",
+    "QuantumImmanantPetz.faithful_many_obstruction",
+    "QuantumImmanantPetz.faithful_ordered_gap",
+    "QuantumImmanantPetz.faithful_three_obstruction",
+    "QuantumImmanantPetz.faithful_two_obstruction",
+    "QuantumImmanantPetz.fidelity_arithmetic_test",
+    "QuantumImmanantPetz.fidelity_edge_criterion",
+    "QuantumImmanantPetz.fidelity_orbit_rows",
+    "QuantumImmanantPetz.fidelity_preserving_readout",
+    "QuantumImmanantPetz.fidelity_rational_rows",
+    "QuantumImmanantPetz.finite_alphabet_rows",
+    "QuantumImmanantPetz.finite_census_certificates",
+    "QuantumImmanantPetz.finite_rotation_envelope",
+    "QuantumImmanantPetz.five_letter_classification",
+    "QuantumImmanantPetz.fixed_graph_detection",
+    "QuantumImmanantPetz.four_state_obstruction",
+    "QuantumImmanantPetz.gaussian_cycle_criterion",
+    "QuantumImmanantPetz.gaussian_equality_recovery",
+    "QuantumImmanantPetz.gaussian_inverse_integral",
+    "QuantumImmanantPetz.gaussian_normalization",
+    "QuantumImmanantPetz.gaussian_transform_integral",
+    "QuantumImmanantPetz.gaussian_wick_integral",
+    "QuantumImmanantPetz.grid_fold_grid",
+    "QuantumImmanantPetz.grid_marked_grid",
+    "QuantumImmanantPetz.grid_path_coefficients",
+    "QuantumImmanantPetz.grid_port_grid",
+    "QuantumImmanantPetz.grid_series",
+    "QuantumImmanantPetz.group_character_counts",
+    "QuantumImmanantPetz.group_character_totals",
+    "QuantumImmanantPetz.immanant_increase_iff",
+    "QuantumImmanantPetz.intensity_inverse_criterion",
+    "QuantumImmanantPetz.intensity_moment_criterion",
+    "QuantumImmanantPetz.intensity_transform_criterion",
+    "QuantumImmanantPetz.interior_spectral_radius",
+    "QuantumImmanantPetz.inverse_moment_criterion",
+    "QuantumImmanantPetz.inverse_moment_recovery",
+    "QuantumImmanantPetz.involution_generators",
+    "QuantumImmanantPetz.localization_remainder",
+    "QuantumImmanantPetz.logarithmic_bound",
+    "QuantumImmanantPetz.marked_triangle_bound",
+    "QuantumImmanantPetz.matching_factorization",
+    "QuantumImmanantPetz.mixed_photon_bounds",
+    "QuantumImmanantPetz.mixed_photon_law",
+    "QuantumImmanantPetz.mixture_petz_at_equality",
+    "QuantumImmanantPetz.negative_unphased_criterion",
+    "QuantumImmanantPetz.nonnegative_output_growth",
+    "QuantumImmanantPetz.normal_character_formula",
+    "QuantumImmanantPetz.normal_degree_test",
+    "QuantumImmanantPetz.one_point_recovery",
+    "QuantumImmanantPetz.optical_sector_pair",
+    "QuantumImmanantPetz.optical_sector_probability",
+    "QuantumImmanantPetz.ordered_gap_obstruction",
+    "QuantumImmanantPetz.overlap_permanent_monotone",
+    "QuantumImmanantPetz.path_control",
+    "QuantumImmanantPetz.permanent_cycle_criterion",
+    "QuantumImmanantPetz.petz_data_processing",
+    "QuantumImmanantPetz.petz_root_transfer",
+    "QuantumImmanantPetz.phased_bunching_recovery",
+    "QuantumImmanantPetz.phased_permanent_growth",
+    "QuantumImmanantPetz.photon_factorial_moments",
+    "QuantumImmanantPetz.photon_generating_function",
+    "QuantumImmanantPetz.power_tail_control",
+    "QuantumImmanantPetz.prescribed_petz_constant",
+    "QuantumImmanantPetz.prior_deficit_estimate",
+    "QuantumImmanantPetz.pure_output_criterion",
+    "QuantumImmanantPetz.quantum_arithmetic_test",
+    "QuantumImmanantPetz.quantum_arrow_criterion",
+    "QuantumImmanantPetz.quantum_orbit_rows",
+    "QuantumImmanantPetz.quantum_rational_rows",
+    "QuantumImmanantPetz.quantum_residual",
+    "QuantumImmanantPetz.readout_threshold",
+    "QuantumImmanantPetz.reciprocal_determinant_recovery",
+    "QuantumImmanantPetz.repeated_moment_recovery",
+    "QuantumImmanantPetz.resolvent_constant",
+    "QuantumImmanantPetz.root_fidelity_affinity",
+    "QuantumImmanantPetz.root_fidelity_corners",
+    "QuantumImmanantPetz.root_fidelity_data_processing",
+    "QuantumImmanantPetz.root_fidelity_increase",
+    "QuantumImmanantPetz.rotated_mixture_rate",
+    "QuantumImmanantPetz.rotation_probability",
+    "QuantumImmanantPetz.sample_binomial",
+    "QuantumImmanantPetz.sample_collision",
+    "QuantumImmanantPetz.sample_coverage",
+    "QuantumImmanantPetz.sample_cut",
+    "QuantumImmanantPetz.sample_eight_letters",
+    "QuantumImmanantPetz.sample_extensions",
+    "QuantumImmanantPetz.sample_flag",
+    "QuantumImmanantPetz.sample_four_letters",
+    "QuantumImmanantPetz.sample_gaussian",
+    "QuantumImmanantPetz.sample_mixed_optics",
+    "QuantumImmanantPetz.sample_posterior",
+    "QuantumImmanantPetz.sample_prior",
+    "QuantumImmanantPetz.sample_reciprocal",
+    "QuantumImmanantPetz.sample_seven_port",
+    "QuantumImmanantPetz.sample_small_state",
+    "QuantumImmanantPetz.sample_sylvester",
+    "QuantumImmanantPetz.sample_three_letters",
+    "QuantumImmanantPetz.sample_whitening",
+    "QuantumImmanantPetz.seven_photon_obstruction",
+    "QuantumImmanantPetz.seven_state_channel",
+    "QuantumImmanantPetz.signed_gaussian_growth",
+    "QuantumImmanantPetz.simultaneous_capped",
+    "QuantumImmanantPetz.simultaneous_eighth",
+    "QuantumImmanantPetz.simultaneous_weighted",
+    "QuantumImmanantPetz.simultaneous_weighted_cap",
+    "QuantumImmanantPetz.singleton_recovery",
+    "QuantumImmanantPetz.symmetric_group_classification",
+    "QuantumImmanantPetz.symmetric_immanant_real",
+    "QuantumImmanantPetz.ternary_character_antitone",
+    "QuantumImmanantPetz.three_column_cancellation",
+    "QuantumImmanantPetz.three_mode_determinant",
+    "QuantumImmanantPetz.three_state_obstruction",
+    "QuantumImmanantPetz.trace_norm_formula",
+    "QuantumImmanantPetz.triad_phase_criterion",
+    "QuantumImmanantPetz.triple_fifth",
+    "QuantumImmanantPetz.two_sided_residual",
+    "QuantumImmanantPetz.two_state_obstruction",
+    "QuantumImmanantPetz.unique_minimal_normal",
+    "QuantumImmanantPetz.unrestricted_coverage",
+    "QuantumImmanantPetz.unrotated_mixture_rate",
+    "QuantumImmanantPetz.weighted_observable_contraction"
+  ],
+  "export": {
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "bytes": 692164889,
+    "decl_counts": {
+      "axiom": 3,
+      "ctors": 1264,
+      "def": 14950,
+      "opaque": 54,
+      "quot": 4,
+      "recs": 1158,
+      "thm": 62523,
+      "types": 1156
+    },
+    "exporter": {
+      "name": "lean4export",
+      "version": "3.1.0"
+    },
+    "format": {
+      "version": "3.1.0"
+    },
+    "lean_githash": "eb6cafb7290e8bd5f2937522d8d804f58f02bafc",
+    "lean_version": "4.35.0",
+    "lines": 12905601,
+    "seconds": 102.28,
+    "sha256": "e3bb76c5bd1b1ddeedbad4e8232116071e3447c1c957299a7b98c6e9e044242e",
+    "targets": [
+      "QuantumImmanantPetz.Audit.spec_gate_abelian_directed_classification",
+      "QuantumImmanantPetz.Audit.spec_gate_abelian_matching_necessity",
+      "QuantumImmanantPetz.Audit.spec_gate_abelian_orbit_test",
+      "QuantumImmanantPetz.Audit.spec_gate_abelian_prime_divisors",
+      "QuantumImmanantPetz.Audit.spec_gate_abelian_two_group_classification",
+      "QuantumImmanantPetz.Audit.spec_gate_all_moment_cycle_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_alphabet_compression",
+      "QuantumImmanantPetz.Audit.spec_gate_averaged_mixture_rate",
+      "QuantumImmanantPetz.Audit.spec_gate_balanced_port_probability",
+      "QuantumImmanantPetz.Audit.spec_gate_binary_quarter",
+      "QuantumImmanantPetz.Audit.spec_gate_binary_word_necessity",
+      "QuantumImmanantPetz.Audit.spec_gate_canonical_bunching_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_character_arithmetic_test",
+      "QuantumImmanantPetz.Audit.spec_gate_classical_arithmetic_test",
+      "QuantumImmanantPetz.Audit.spec_gate_classical_arrow_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_classical_orbit_rows",
+      "QuantumImmanantPetz.Audit.spec_gate_classical_posterior_control",
+      "QuantumImmanantPetz.Audit.spec_gate_classical_rational_rows",
+      "QuantumImmanantPetz.Audit.spec_gate_classical_sqrt_optimal",
+      "QuantumImmanantPetz.Audit.spec_gate_classical_sqrt_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_complete_support_transitivity",
+      "QuantumImmanantPetz.Audit.spec_gate_complex_mellin_normalization",
+      "QuantumImmanantPetz.Audit.spec_gate_cube_polynomial_average",
+      "QuantumImmanantPetz.Audit.spec_gate_decreasing_immanant_iff",
+      "QuantumImmanantPetz.Audit.spec_gate_directed_immanant_real",
+      "QuantumImmanantPetz.Audit.spec_gate_dominated_reference_tail",
+      "QuantumImmanantPetz.Audit.spec_gate_elementary_normal_support",
+      "QuantumImmanantPetz.Audit.spec_gate_entries_iff_common_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_exact_repeated_permanent",
+      "QuantumImmanantPetz.Audit.spec_gate_exceptional_character_test",
+      "QuantumImmanantPetz.Audit.spec_gate_exceptional_normal_characters",
+      "QuantumImmanantPetz.Audit.spec_gate_exponent_two_classification",
+      "QuantumImmanantPetz.Audit.spec_gate_faithful_many_obstruction",
+      "QuantumImmanantPetz.Audit.spec_gate_faithful_ordered_gap",
+      "QuantumImmanantPetz.Audit.spec_gate_faithful_three_obstruction",
+      "QuantumImmanantPetz.Audit.spec_gate_faithful_two_obstruction",
+      "QuantumImmanantPetz.Audit.spec_gate_fidelity_arithmetic_test",
+      "QuantumImmanantPetz.Audit.spec_gate_fidelity_edge_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_fidelity_orbit_rows",
+      "QuantumImmanantPetz.Audit.spec_gate_fidelity_preserving_readout",
+      "QuantumImmanantPetz.Audit.spec_gate_fidelity_rational_rows",
+      "QuantumImmanantPetz.Audit.spec_gate_finite_alphabet_rows",
+      "QuantumImmanantPetz.Audit.spec_gate_finite_census_certificates",
+      "QuantumImmanantPetz.Audit.spec_gate_finite_rotation_envelope",
+      "QuantumImmanantPetz.Audit.spec_gate_five_letter_classification",
+      "QuantumImmanantPetz.Audit.spec_gate_fixed_graph_detection",
+      "QuantumImmanantPetz.Audit.spec_gate_four_state_obstruction",
+      "QuantumImmanantPetz.Audit.spec_gate_gaussian_cycle_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_gaussian_equality_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_gaussian_inverse_integral",
+      "QuantumImmanantPetz.Audit.spec_gate_gaussian_normalization",
+      "QuantumImmanantPetz.Audit.spec_gate_gaussian_transform_integral",
+      "QuantumImmanantPetz.Audit.spec_gate_gaussian_wick_integral",
+      "QuantumImmanantPetz.Audit.spec_gate_grid_fold_grid",
+      "QuantumImmanantPetz.Audit.spec_gate_grid_marked_grid",
+      "QuantumImmanantPetz.Audit.spec_gate_grid_path_coefficients",
+      "QuantumImmanantPetz.Audit.spec_gate_grid_port_grid",
+      "QuantumImmanantPetz.Audit.spec_gate_grid_series",
+      "QuantumImmanantPetz.Audit.spec_gate_group_character_counts",
+      "QuantumImmanantPetz.Audit.spec_gate_group_character_totals",
+      "QuantumImmanantPetz.Audit.spec_gate_immanant_increase_iff",
+      "QuantumImmanantPetz.Audit.spec_gate_intensity_inverse_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_intensity_moment_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_intensity_transform_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_interior_spectral_radius",
+      "QuantumImmanantPetz.Audit.spec_gate_inverse_moment_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_inverse_moment_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_involution_generators",
+      "QuantumImmanantPetz.Audit.spec_gate_localization_remainder",
+      "QuantumImmanantPetz.Audit.spec_gate_logarithmic_bound",
+      "QuantumImmanantPetz.Audit.spec_gate_marked_triangle_bound",
+      "QuantumImmanantPetz.Audit.spec_gate_matching_factorization",
+      "QuantumImmanantPetz.Audit.spec_gate_mixed_photon_bounds",
+      "QuantumImmanantPetz.Audit.spec_gate_mixed_photon_law",
+      "QuantumImmanantPetz.Audit.spec_gate_mixture_petz_at_equality",
+      "QuantumImmanantPetz.Audit.spec_gate_negative_unphased_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_nonnegative_output_growth",
+      "QuantumImmanantPetz.Audit.spec_gate_normal_character_formula",
+      "QuantumImmanantPetz.Audit.spec_gate_normal_degree_test",
+      "QuantumImmanantPetz.Audit.spec_gate_one_point_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_optical_sector_pair",
+      "QuantumImmanantPetz.Audit.spec_gate_optical_sector_probability",
+      "QuantumImmanantPetz.Audit.spec_gate_ordered_gap_obstruction",
+      "QuantumImmanantPetz.Audit.spec_gate_overlap_permanent_monotone",
+      "QuantumImmanantPetz.Audit.spec_gate_path_control",
+      "QuantumImmanantPetz.Audit.spec_gate_permanent_cycle_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_petz_data_processing",
+      "QuantumImmanantPetz.Audit.spec_gate_petz_root_transfer",
+      "QuantumImmanantPetz.Audit.spec_gate_phased_bunching_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_phased_permanent_growth",
+      "QuantumImmanantPetz.Audit.spec_gate_photon_factorial_moments",
+      "QuantumImmanantPetz.Audit.spec_gate_photon_generating_function",
+      "QuantumImmanantPetz.Audit.spec_gate_power_tail_control",
+      "QuantumImmanantPetz.Audit.spec_gate_prescribed_petz_constant",
+      "QuantumImmanantPetz.Audit.spec_gate_prior_deficit_estimate",
+      "QuantumImmanantPetz.Audit.spec_gate_pure_output_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_quantum_arithmetic_test",
+      "QuantumImmanantPetz.Audit.spec_gate_quantum_arrow_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_quantum_orbit_rows",
+      "QuantumImmanantPetz.Audit.spec_gate_quantum_rational_rows",
+      "QuantumImmanantPetz.Audit.spec_gate_quantum_residual",
+      "QuantumImmanantPetz.Audit.spec_gate_readout_threshold",
+      "QuantumImmanantPetz.Audit.spec_gate_reciprocal_determinant_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_repeated_moment_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_resolvent_constant",
+      "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_affinity",
+      "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_corners",
+      "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_data_processing",
+      "QuantumImmanantPetz.Audit.spec_gate_root_fidelity_increase",
+      "QuantumImmanantPetz.Audit.spec_gate_rotated_mixture_rate",
+      "QuantumImmanantPetz.Audit.spec_gate_rotation_probability",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_binomial",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_collision",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_coverage",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_cut",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_eight_letters",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_extensions",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_flag",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_four_letters",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_gaussian",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_mixed_optics",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_posterior",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_prior",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_reciprocal",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_seven_port",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_small_state",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_sylvester",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_three_letters",
+      "QuantumImmanantPetz.Audit.spec_gate_sample_whitening",
+      "QuantumImmanantPetz.Audit.spec_gate_seven_photon_obstruction",
+      "QuantumImmanantPetz.Audit.spec_gate_seven_state_channel",
+      "QuantumImmanantPetz.Audit.spec_gate_signed_gaussian_growth",
+      "QuantumImmanantPetz.Audit.spec_gate_simultaneous_capped",
+      "QuantumImmanantPetz.Audit.spec_gate_simultaneous_eighth",
+      "QuantumImmanantPetz.Audit.spec_gate_simultaneous_weighted",
+      "QuantumImmanantPetz.Audit.spec_gate_simultaneous_weighted_cap",
+      "QuantumImmanantPetz.Audit.spec_gate_singleton_recovery",
+      "QuantumImmanantPetz.Audit.spec_gate_symmetric_group_classification",
+      "QuantumImmanantPetz.Audit.spec_gate_symmetric_immanant_real",
+      "QuantumImmanantPetz.Audit.spec_gate_ternary_character_antitone",
+      "QuantumImmanantPetz.Audit.spec_gate_three_column_cancellation",
+      "QuantumImmanantPetz.Audit.spec_gate_three_mode_determinant",
+      "QuantumImmanantPetz.Audit.spec_gate_three_state_obstruction",
+      "QuantumImmanantPetz.Audit.spec_gate_trace_norm_formula",
+      "QuantumImmanantPetz.Audit.spec_gate_triad_phase_criterion",
+      "QuantumImmanantPetz.Audit.spec_gate_triple_fifth",
+      "QuantumImmanantPetz.Audit.spec_gate_two_sided_residual",
+      "QuantumImmanantPetz.Audit.spec_gate_two_state_obstruction",
+      "QuantumImmanantPetz.Audit.spec_gate_unique_minimal_normal",
+      "QuantumImmanantPetz.Audit.spec_gate_unrestricted_coverage",
+      "QuantumImmanantPetz.Audit.spec_gate_unrotated_mixture_rate",
+      "QuantumImmanantPetz.Audit.spec_gate_weighted_observable_contraction",
+      "QuantumImmanantPetz.Audit.verified_bundle",
+      "QuantumImmanantPetz.abelian_directed_classification",
+      "QuantumImmanantPetz.abelian_matching_necessity",
+      "QuantumImmanantPetz.abelian_orbit_test",
+      "QuantumImmanantPetz.abelian_prime_divisors",
+      "QuantumImmanantPetz.abelian_two_group_classification",
+      "QuantumImmanantPetz.all_moment_cycle_criterion",
+      "QuantumImmanantPetz.alphabet_compression",
+      "QuantumImmanantPetz.averaged_mixture_rate",
+      "QuantumImmanantPetz.balanced_port_probability",
+      "QuantumImmanantPetz.binary_quarter",
+      "QuantumImmanantPetz.binary_word_necessity",
+      "QuantumImmanantPetz.canonical_bunching_recovery",
+      "QuantumImmanantPetz.character_arithmetic_test",
+      "QuantumImmanantPetz.classical_arithmetic_test",
+      "QuantumImmanantPetz.classical_arrow_criterion",
+      "QuantumImmanantPetz.classical_orbit_rows",
+      "QuantumImmanantPetz.classical_posterior_control",
+      "QuantumImmanantPetz.classical_rational_rows",
+      "QuantumImmanantPetz.classical_sqrt_optimal",
+      "QuantumImmanantPetz.classical_sqrt_recovery",
+      "QuantumImmanantPetz.complete_support_transitivity",
+      "QuantumImmanantPetz.complex_mellin_normalization",
+      "QuantumImmanantPetz.cube_polynomial_average",
+      "QuantumImmanantPetz.decreasing_immanant_iff",
+      "QuantumImmanantPetz.directed_immanant_real",
+      "QuantumImmanantPetz.dominated_reference_tail",
+      "QuantumImmanantPetz.elementary_normal_support",
+      "QuantumImmanantPetz.entries_iff_common_recovery",
+      "QuantumImmanantPetz.exact_repeated_permanent",
+      "QuantumImmanantPetz.exceptional_character_test",
+      "QuantumImmanantPetz.exceptional_normal_characters",
+      "QuantumImmanantPetz.exponent_two_classification",
+      "QuantumImmanantPetz.faithful_many_obstruction",
+      "QuantumImmanantPetz.faithful_ordered_gap",
+      "QuantumImmanantPetz.faithful_three_obstruction",
+      "QuantumImmanantPetz.faithful_two_obstruction",
+      "QuantumImmanantPetz.fidelity_arithmetic_test",
+      "QuantumImmanantPetz.fidelity_edge_criterion",
+      "QuantumImmanantPetz.fidelity_orbit_rows",
+      "QuantumImmanantPetz.fidelity_preserving_readout",
+      "QuantumImmanantPetz.fidelity_rational_rows",
+      "QuantumImmanantPetz.finite_alphabet_rows",
+      "QuantumImmanantPetz.finite_census_certificates",
+      "QuantumImmanantPetz.finite_rotation_envelope",
+      "QuantumImmanantPetz.five_letter_classification",
+      "QuantumImmanantPetz.fixed_graph_detection",
+      "QuantumImmanantPetz.four_state_obstruction",
+      "QuantumImmanantPetz.gaussian_cycle_criterion",
+      "QuantumImmanantPetz.gaussian_equality_recovery",
+      "QuantumImmanantPetz.gaussian_inverse_integral",
+      "QuantumImmanantPetz.gaussian_normalization",
+      "QuantumImmanantPetz.gaussian_transform_integral",
+      "QuantumImmanantPetz.gaussian_wick_integral",
+      "QuantumImmanantPetz.grid_fold_grid",
+      "QuantumImmanantPetz.grid_marked_grid",
+      "QuantumImmanantPetz.grid_path_coefficients",
+      "QuantumImmanantPetz.grid_port_grid",
+      "QuantumImmanantPetz.grid_series",
+      "QuantumImmanantPetz.group_character_counts",
+      "QuantumImmanantPetz.group_character_totals",
+      "QuantumImmanantPetz.immanant_increase_iff",
+      "QuantumImmanantPetz.intensity_inverse_criterion",
+      "QuantumImmanantPetz.intensity_moment_criterion",
+      "QuantumImmanantPetz.intensity_transform_criterion",
+      "QuantumImmanantPetz.interior_spectral_radius",
+      "QuantumImmanantPetz.inverse_moment_criterion",
+      "QuantumImmanantPetz.inverse_moment_recovery",
+      "QuantumImmanantPetz.involution_generators",
+      "QuantumImmanantPetz.localization_remainder",
+      "QuantumImmanantPetz.logarithmic_bound",
+      "QuantumImmanantPetz.marked_triangle_bound",
+      "QuantumImmanantPetz.matching_factorization",
+      "QuantumImmanantPetz.mixed_photon_bounds",
+      "QuantumImmanantPetz.mixed_photon_law",
+      "QuantumImmanantPetz.mixture_petz_at_equality",
+      "QuantumImmanantPetz.negative_unphased_criterion",
+      "QuantumImmanantPetz.nonnegative_output_growth",
+      "QuantumImmanantPetz.normal_character_formula",
+      "QuantumImmanantPetz.normal_degree_test",
+      "QuantumImmanantPetz.one_point_recovery",
+      "QuantumImmanantPetz.optical_sector_pair",
+      "QuantumImmanantPetz.optical_sector_probability",
+      "QuantumImmanantPetz.ordered_gap_obstruction",
+      "QuantumImmanantPetz.overlap_permanent_monotone",
+      "QuantumImmanantPetz.path_control",
+      "QuantumImmanantPetz.permanent_cycle_criterion",
+      "QuantumImmanantPetz.petz_data_processing",
+      "QuantumImmanantPetz.petz_root_transfer",
+      "QuantumImmanantPetz.phased_bunching_recovery",
+      "QuantumImmanantPetz.phased_permanent_growth",
+      "QuantumImmanantPetz.photon_factorial_moments",
+      "QuantumImmanantPetz.photon_generating_function",
+      "QuantumImmanantPetz.power_tail_control",
+      "QuantumImmanantPetz.prescribed_petz_constant",
+      "QuantumImmanantPetz.prior_deficit_estimate",
+      "QuantumImmanantPetz.pure_output_criterion",
+      "QuantumImmanantPetz.quantum_arithmetic_test",
+      "QuantumImmanantPetz.quantum_arrow_criterion",
+      "QuantumImmanantPetz.quantum_orbit_rows",
+      "QuantumImmanantPetz.quantum_rational_rows",
+      "QuantumImmanantPetz.quantum_residual",
+      "QuantumImmanantPetz.readout_threshold",
+      "QuantumImmanantPetz.reciprocal_determinant_recovery",
+      "QuantumImmanantPetz.repeated_moment_recovery",
+      "QuantumImmanantPetz.resolvent_constant",
+      "QuantumImmanantPetz.root_fidelity_affinity",
+      "QuantumImmanantPetz.root_fidelity_corners",
+      "QuantumImmanantPetz.root_fidelity_data_processing",
+      "QuantumImmanantPetz.root_fidelity_increase",
+      "QuantumImmanantPetz.rotated_mixture_rate",
+      "QuantumImmanantPetz.rotation_probability",
+      "QuantumImmanantPetz.sample_binomial",
+      "QuantumImmanantPetz.sample_collision",
+      "QuantumImmanantPetz.sample_coverage",
+      "QuantumImmanantPetz.sample_cut",
+      "QuantumImmanantPetz.sample_eight_letters",
+      "QuantumImmanantPetz.sample_extensions",
+      "QuantumImmanantPetz.sample_flag",
+      "QuantumImmanantPetz.sample_four_letters",
+      "QuantumImmanantPetz.sample_gaussian",
+      "QuantumImmanantPetz.sample_mixed_optics",
+      "QuantumImmanantPetz.sample_posterior",
+      "QuantumImmanantPetz.sample_prior",
+      "QuantumImmanantPetz.sample_reciprocal",
+      "QuantumImmanantPetz.sample_seven_port",
+      "QuantumImmanantPetz.sample_small_state",
+      "QuantumImmanantPetz.sample_sylvester",
+      "QuantumImmanantPetz.sample_three_letters",
+      "QuantumImmanantPetz.sample_whitening",
+      "QuantumImmanantPetz.seven_photon_obstruction",
+      "QuantumImmanantPetz.seven_state_channel",
+      "QuantumImmanantPetz.signed_gaussian_growth",
+      "QuantumImmanantPetz.simultaneous_capped",
+      "QuantumImmanantPetz.simultaneous_eighth",
+      "QuantumImmanantPetz.simultaneous_weighted",
+      "QuantumImmanantPetz.simultaneous_weighted_cap",
+      "QuantumImmanantPetz.singleton_recovery",
+      "QuantumImmanantPetz.symmetric_group_classification",
+      "QuantumImmanantPetz.symmetric_immanant_real",
+      "QuantumImmanantPetz.ternary_character_antitone",
+      "QuantumImmanantPetz.three_column_cancellation",
+      "QuantumImmanantPetz.three_mode_determinant",
+      "QuantumImmanantPetz.three_state_obstruction",
+      "QuantumImmanantPetz.trace_norm_formula",
+      "QuantumImmanantPetz.triad_phase_criterion",
+      "QuantumImmanantPetz.triple_fifth",
+      "QuantumImmanantPetz.two_sided_residual",
+      "QuantumImmanantPetz.two_state_obstruction",
+      "QuantumImmanantPetz.unique_minimal_normal",
+      "QuantumImmanantPetz.unrestricted_coverage",
+      "QuantumImmanantPetz.unrotated_mixture_rate",
+      "QuantumImmanantPetz.weighted_observable_contraction"
+    ],
+    "total_exported_decls": 81112
+  },
+  "file_count": 272,
+  "forbidden_constructs": 0,
+  "headline_count": 152,
+  "lean_version": "4.35.0",
+  "leanchecker-paranoid_from_export": {
+    "exit_code": 0,
+    "output": "Lean default kernel accepts the solution",
+    "seconds": 1009.36
+  },
+  "leanchecker_from_export": {
+    "exit_code": 0,
+    "output": "Lean default kernel accepts the solution",
+    "seconds": 937.55
+  },
+  "nanoda_bin": {
+    "declarations": 81112,
+    "errors": 0,
+    "exit_code": 0,
+    "output": "axiom propext {a b : Prop} : Iff a b \u2192 Eq a b\n\naxiom Quot.sound.{u} {\u03b1 : Sort u} {r : \u03b1 \u2192 \u03b1 \u2192 Prop} {a b : \u03b1} : r a b \u2192 Eq (Quot.mk r a) (Quot.mk r b)\n\naxiom Classical.choice.{u} {\u03b1 : Sort u} : Nonempty \u03b1 \u2192 \u03b1\n\nChecked 81112 declarations with no errors",
+    "seconds": 227.4,
+    "threads": 8
+  },
+  "negative_control_count": 115,
+  "paper_target_index": {
+    "prop:abelian": [
+      "abelian_two_group_classification",
+      "abelian_prime_divisors",
+      "abelian_orbit_test",
+      "root_fidelity_corners",
+      "abelian_matching_necessity"
+    ],
+    "prop:reference": [
+      "prior_deficit_estimate",
+      "prescribed_petz_constant",
+      "complex_mellin_normalization",
+      "rotation_probability",
+      "unrotated_mixture_rate",
+      "rotated_mixture_rate",
+      "averaged_mixture_rate"
+    ],
+    "thm:census": [
+      "five_letter_classification",
+      "finite_census_certificates",
+      "group_character_counts",
+      "group_character_totals"
+    ],
+    "thm:criterion": [
+      "decreasing_immanant_iff",
+      "character_arithmetic_test",
+      "classical_arithmetic_test",
+      "quantum_arithmetic_test",
+      "fidelity_arithmetic_test",
+      "cube_polynomial_average",
+      "classical_orbit_rows",
+      "quantum_orbit_rows",
+      "fidelity_orbit_rows",
+      "alphabet_compression",
+      "finite_alphabet_rows"
+    ],
+    "thm:derivative": [
+      "quantum_arrow_criterion",
+      "fidelity_edge_criterion",
+      "classical_arrow_criterion"
+    ],
+    "thm:directed": [
+      "abelian_directed_classification",
+      "exponent_two_classification"
+    ],
+    "thm:equivalence": [
+      "entries_iff_common_recovery",
+      "exact_repeated_permanent",
+      "interior_spectral_radius",
+      "one_point_recovery",
+      "reciprocal_determinant_recovery",
+      "mixture_petz_at_equality"
+    ],
+    "thm:graph": [
+      "fixed_graph_detection",
+      "unrestricted_coverage",
+      "complete_support_transitivity"
+    ],
+    "thm:normal": [
+      "normal_degree_test",
+      "normal_character_formula",
+      "unique_minimal_normal",
+      "elementary_normal_support",
+      "exceptional_normal_characters",
+      "exceptional_character_test"
+    ],
+    "thm:phase": [
+      "intensity_transform_criterion",
+      "intensity_moment_criterion",
+      "intensity_inverse_criterion",
+      "permanent_cycle_criterion",
+      "gaussian_cycle_criterion",
+      "all_moment_cycle_criterion",
+      "inverse_moment_criterion",
+      "negative_unphased_criterion",
+      "gaussian_equality_recovery",
+      "repeated_moment_recovery",
+      "inverse_moment_recovery",
+      "phased_bunching_recovery"
+    ],
+    "thm:polar": [
+      "petz_data_processing",
+      "resolvent_constant",
+      "quantum_residual",
+      "simultaneous_weighted",
+      "simultaneous_weighted_cap",
+      "simultaneous_eighth",
+      "simultaneous_capped",
+      "logarithmic_bound"
+    ],
+    "thm:reality": [
+      "symmetric_immanant_real",
+      "directed_immanant_real",
+      "immanant_increase_iff",
+      "root_fidelity_increase"
+    ],
+    "thm:refinements": [
+      "binary_quarter",
+      "classical_posterior_control",
+      "classical_sqrt_recovery"
+    ],
+    "thm:sharpness": [
+      "two_state_obstruction",
+      "four_state_obstruction",
+      "ordered_gap_obstruction",
+      "faithful_ordered_gap",
+      "faithful_two_obstruction",
+      "faithful_many_obstruction",
+      "classical_sqrt_optimal",
+      "singleton_recovery"
+    ],
+    "thm:symmetric-group": [
+      "binary_word_necessity",
+      "symmetric_group_classification"
+    ],
+    "thm:triple": [
+      "three_column_cancellation",
+      "two_sided_residual",
+      "triple_fifth",
+      "three_state_obstruction",
+      "faithful_three_obstruction"
+    ]
+  },
+  "per_file_lines": {
+    "QuantumImmanantPetz.lean": 5,
+    "QuantumImmanantPetz/ActiveSteps.lean": 126,
+    "QuantumImmanantPetz/AffinityComparison.lean": 103,
+    "QuantumImmanantPetz/Alignment.lean": 124,
+    "QuantumImmanantPetz/Alphabet.lean": 129,
+    "QuantumImmanantPetz/ArithmeticCriterion.lean": 152,
+    "QuantumImmanantPetz/ArithmeticErrors.lean": 121,
+    "QuantumImmanantPetz/Audit.lean": 6646,
+    "QuantumImmanantPetz/AveragedPetz.lean": 112,
+    "QuantumImmanantPetz/BalancePair.lean": 125,
+    "QuantumImmanantPetz/BasicMatches.lean": 107,
+    "QuantumImmanantPetz/BasisWord.lean": 112,
+    "QuantumImmanantPetz/BetaRotation.lean": 153,
+    "QuantumImmanantPetz/BinaryAlignment.lean": 89,
+    "QuantumImmanantPetz/BinaryBound.lean": 148,
+    "QuantumImmanantPetz/BinaryClasses.lean": 110,
+    "QuantumImmanantPetz/BinaryDecoder.lean": 96,
+    "QuantumImmanantPetz/BinaryGrams.lean": 85,
+    "QuantumImmanantPetz/BinaryRecovery.lean": 102,
+    "QuantumImmanantPetz/BinaryStates.lean": 146,
+    "QuantumImmanantPetz/BinarySupport.lean": 81,
+    "QuantumImmanantPetz/BinaryTests.lean": 91,
+    "QuantumImmanantPetz/BinomialTail.lean": 143,
+    "QuantumImmanantPetz/BipartitePhases.lean": 152,
+    "QuantumImmanantPetz/BlockSegment.lean": 82,
+    "QuantumImmanantPetz/BlockTests.lean": 117,
+    "QuantumImmanantPetz/BosonCosets.lean": 83,
+    "QuantumImmanantPetz/BosonLower.lean": 114,
+    "QuantumImmanantPetz/Bounds.lean": 124,
+    "QuantumImmanantPetz/CanonicalOptics.lean": 72,
+    "QuantumImmanantPetz/Catalogue.lean": 101,
+    "QuantumImmanantPetz/CatalogueClasses.lean": 95,
+    "QuantumImmanantPetz/CensusArithmetic.lean": 120,
+    "QuantumImmanantPetz/CensusCharacters.lean": 179,
+    "QuantumImmanantPetz/CensusData.lean": 1272,
+    "QuantumImmanantPetz/CensusEvaluation.lean": 835,
+    "QuantumImmanantPetz/CentralAverage.lean": 110,
+    "QuantumImmanantPetz/CentralSwap.lean": 138,
+    "QuantumImmanantPetz/CharacterArithmetic.lean": 49,
+    "QuantumImmanantPetz/CharacterConvolution.lean": 53,
+    "QuantumImmanantPetz/CharacterCount.lean": 117,
+    "QuantumImmanantPetz/CharacterDegree.lean": 100,
+    "QuantumImmanantPetz/CharacterRows.lean": 80,
+    "QuantumImmanantPetz/CharacterSupport.lean": 118,
+    "QuantumImmanantPetz/Characters.lean": 201,
+    "QuantumImmanantPetz/ChargedTransfer.lean": 114,
+    "QuantumImmanantPetz/ClassicalCriterion.lean": 109,
+    "QuantumImmanantPetz/ClassicalOverlap.lean": 190,
+    "QuantumImmanantPetz/ClassicalRecovery.lean": 114,
+    "QuantumImmanantPetz/ClassicalRows.lean": 80,
+    "QuantumImmanantPetz/ClassicalSharpness.lean": 153,
+    "QuantumImmanantPetz/ColumnWeight.lean": 119,
+    "QuantumImmanantPetz/CommonChannel.lean": 71,
+    "QuantumImmanantPetz/Companion.lean": 136,
+    "QuantumImmanantPetz/ComplexSeparation.lean": 127,
+    "QuantumImmanantPetz/CompressedTrace.lean": 117,
+    "QuantumImmanantPetz/ConicReduction.lean": 75,
+    "QuantumImmanantPetz/Contrast.lean": 94,
+    "QuantumImmanantPetz/ControlGrids.lean": 713,
+    "QuantumImmanantPetz/ControlsActions.lean": 376,
+    "QuantumImmanantPetz/ControlsEstimates.lean": 207,
+    "QuantumImmanantPetz/ControlsOptics.lean": 259,
+    "QuantumImmanantPetz/ControlsRecovery.lean": 528,
+    "QuantumImmanantPetz/CoordinateReadout.lean": 118,
+    "QuantumImmanantPetz/Coverage.lean": 156,
+    "QuantumImmanantPetz/CrossCompression.lean": 92,
+    "QuantumImmanantPetz/CubeFactors.lean": 133,
+    "QuantumImmanantPetz/CubeMoments.lean": 51,
+    "QuantumImmanantPetz/CubeSeparation.lean": 123,
+    "QuantumImmanantPetz/CubeWeights.lean": 100,
+    "QuantumImmanantPetz/CutLoss.lean": 106,
+    "QuantumImmanantPetz/CycleExpansion.lean": 133,
+    "QuantumImmanantPetz/CycleMass.lean": 107,
+    "QuantumImmanantPetz/CyclePartition.lean": 103,
+    "QuantumImmanantPetz/DenseTests.lean": 83,
+    "QuantumImmanantPetz/Diagonal.lean": 92,
+    "QuantumImmanantPetz/DiagonalRows.lean": 145,
+    "QuantumImmanantPetz/Differential.lean": 158,
+    "QuantumImmanantPetz/DirectSum.lean": 130,
+    "QuantumImmanantPetz/DirectedGrid.lean": 167,
+    "QuantumImmanantPetz/DirectedShift.lean": 150,
+    "QuantumImmanantPetz/DisjointActions.lean": 129,
+    "QuantumImmanantPetz/DisjointMatches.lean": 92,
+    "QuantumImmanantPetz/DistinctCopies.lean": 143,
+    "QuantumImmanantPetz/DyadicWindow.lean": 76,
+    "QuantumImmanantPetz/Equality.lean": 172,
+    "QuantumImmanantPetz/Exceptional.lean": 159,
+    "QuantumImmanantPetz/ExceptionalCriterion.lean": 83,
+    "QuantumImmanantPetz/FactorBounds.lean": 114,
+    "QuantumImmanantPetz/Faithful.lean": 132,
+    "QuantumImmanantPetz/FaithfulGap.lean": 66,
+    "QuantumImmanantPetz/Fidelity.lean": 123,
+    "QuantumImmanantPetz/FidelityActions.lean": 95,
+    "QuantumImmanantPetz/FidelityCriterion.lean": 75,
+    "QuantumImmanantPetz/FidelityWords.lean": 113,
+    "QuantumImmanantPetz/FifthRoot.lean": 106,
+    "QuantumImmanantPetz/FiveCycles.lean": 119,
+    "QuantumImmanantPetz/FiveLetters.lean": 70,
+    "QuantumImmanantPetz/FlagBound.lean": 78,
+    "QuantumImmanantPetz/FourLetters.lean": 151,
+    "QuantumImmanantPetz/FullGroup.lean": 72,
+    "QuantumImmanantPetz/GaussianCoordinate.lean": 109,
+    "QuantumImmanantPetz/GaussianDensity.lean": 92,
+    "QuantumImmanantPetz/GaussianExpectation.lean": 105,
+    "QuantumImmanantPetz/GaussianRecovery.lean": 75,
+    "QuantumImmanantPetz/GaussianTests.lean": 83,
+    "QuantumImmanantPetz/GaussianWords.lean": 89,
+    "QuantumImmanantPetz/GramRows.lean": 100,
+    "QuantumImmanantPetz/GraphTheorem.lean": 93,
+    "QuantumImmanantPetz/HalfProjections.lean": 138,
+    "QuantumImmanantPetz/IncidentSigns.lean": 97,
+    "QuantumImmanantPetz/Increase.lean": 80,
+    "QuantumImmanantPetz/IntegralBounds.lean": 119,
+    "QuantumImmanantPetz/IntensityCriteria.lean": 70,
+    "QuantumImmanantPetz/Interior.lean": 114,
+    "QuantumImmanantPetz/Interpolation.lean": 137,
+    "QuantumImmanantPetz/InvariantBasis.lean": 92,
+    "QuantumImmanantPetz/InverseCriterion.lean": 93,
+    "QuantumImmanantPetz/InverseDerivative.lean": 117,
+    "QuantumImmanantPetz/InverseEnvelope.lean": 148,
+    "QuantumImmanantPetz/InverseExpectation.lean": 85,
+    "QuantumImmanantPetz/InverseMoment.lean": 107,
+    "QuantumImmanantPetz/InverseSign.lean": 104,
+    "QuantumImmanantPetz/InverseWeights.lean": 130,
+    "QuantumImmanantPetz/IrreduciblePart.lean": 72,
+    "QuantumImmanantPetz/Kraus.lean": 109,
+    "QuantumImmanantPetz/LabelCycles.lean": 112,
+    "QuantumImmanantPetz/LabelData.lean": 2545,
+    "QuantumImmanantPetz/LabelEvaluation.lean": 1497,
+    "QuantumImmanantPetz/LabelledCensus.lean": 57,
+    "QuantumImmanantPetz/LaplaceWeights.lean": 93,
+    "QuantumImmanantPetz/LinearDecoder.lean": 108,
+    "QuantumImmanantPetz/ListedGroup.lean": 111,
+    "QuantumImmanantPetz/LocalCycles.lean": 113,
+    "QuantumImmanantPetz/LocalTrace.lean": 74,
+    "QuantumImmanantPetz/LocalizedPair.lean": 100,
+    "QuantumImmanantPetz/Main.lean": 618,
+    "QuantumImmanantPetz/MarkedPair.lean": 70,
+    "QuantumImmanantPetz/MaskedGrid.lean": 118,
+    "QuantumImmanantPetz/MatchActions.lean": 102,
+    "QuantumImmanantPetz/MatchFactors.lean": 118,
+    "QuantumImmanantPetz/MatchProduct.lean": 114,
+    "QuantumImmanantPetz/MatchingTest.lean": 119,
+    "QuantumImmanantPetz/MatrixApprox.lean": 108,
+    "QuantumImmanantPetz/Mellin.lean": 102,
+    "QuantumImmanantPetz/MellinRotation.lean": 67,
+    "QuantumImmanantPetz/MinimalWord.lean": 79,
+    "QuantumImmanantPetz/MixedBound.lean": 99,
+    "QuantumImmanantPetz/MixedTrace.lean": 96,
+    "QuantumImmanantPetz/MixtureDistance.lean": 93,
+    "QuantumImmanantPetz/MixtureSupport.lean": 137,
+    "QuantumImmanantPetz/ModularAction.lean": 120,
+    "QuantumImmanantPetz/ModularPolarization.lean": 127,
+    "QuantumImmanantPetz/ModularReverse.lean": 126,
+    "QuantumImmanantPetz/MomentConvolution.lean": 97,
+    "QuantumImmanantPetz/MomentExpansion.lean": 115,
+    "QuantumImmanantPetz/MomentGrowth.lean": 124,
+    "QuantumImmanantPetz/NormalAverage.lean": 127,
+    "QuantumImmanantPetz/NormalCriterion.lean": 81,
+    "QuantumImmanantPetz/NormalOrders.lean": 122,
+    "QuantumImmanantPetz/Normalization.lean": 59,
+    "QuantumImmanantPetz/Nuclear.lean": 98,
+    "QuantumImmanantPetz/OpticalChannel.lean": 99,
+    "QuantumImmanantPetz/Optics.lean": 92,
+    "QuantumImmanantPetz/OptimalTests.lean": 93,
+    "QuantumImmanantPetz/OrbitCorners.lean": 124,
+    "QuantumImmanantPetz/OrbitRows.lean": 144,
+    "QuantumImmanantPetz/PairCentralizer.lean": 90,
+    "QuantumImmanantPetz/PairImage.lean": 117,
+    "QuantumImmanantPetz/PairSum.lean": 93,
+    "QuantumImmanantPetz/PairTest.lean": 119,
+    "QuantumImmanantPetz/PathDirection.lean": 107,
+    "QuantumImmanantPetz/Permanent.lean": 164,
+    "QuantumImmanantPetz/PermutationRanking.lean": 114,
+    "QuantumImmanantPetz/Perturbation.lean": 118,
+    "QuantumImmanantPetz/Petz.lean": 152,
+    "QuantumImmanantPetz/PetzComparison.lean": 100,
+    "QuantumImmanantPetz/PetzRate.lean": 146,
+    "QuantumImmanantPetz/PhaseCoefficients.lean": 103,
+    "QuantumImmanantPetz/PhasedDeterminant.lean": 149,
+    "QuantumImmanantPetz/PhasedPermanent.lean": 112,
+    "QuantumImmanantPetz/Phases.lean": 82,
+    "QuantumImmanantPetz/PhotonCounts.lean": 129,
+    "QuantumImmanantPetz/PhotonExpansion.lean": 260,
+    "QuantumImmanantPetz/Pinning.lean": 167,
+    "QuantumImmanantPetz/PointRecovery.lean": 65,
+    "QuantumImmanantPetz/PolarControl.lean": 147,
+    "QuantumImmanantPetz/PolynomialRows.lean": 114,
+    "QuantumImmanantPetz/PositiveNeighborhood.lean": 73,
+    "QuantumImmanantPetz/Posterior.lean": 231,
+    "QuantumImmanantPetz/PrescribedChannels.lean": 102,
+    "QuantumImmanantPetz/PrimeBound.lean": 75,
+    "QuantumImmanantPetz/PrimeSteps.lean": 113,
+    "QuantumImmanantPetz/PrincipalMinors.lean": 86,
+    "QuantumImmanantPetz/PriorAffinity.lean": 139,
+    "QuantumImmanantPetz/PrivateAtoms.lean": 185,
+    "QuantumImmanantPetz/PrivateBlocks.lean": 98,
+    "QuantumImmanantPetz/PureChannel.lean": 90,
+    "QuantumImmanantPetz/PureOutput.lean": 92,
+    "QuantumImmanantPetz/PureStates.lean": 139,
+    "QuantumImmanantPetz/QuantumCriterion.lean": 77,
+    "QuantumImmanantPetz/QuantumSharpness.lean": 86,
+    "QuantumImmanantPetz/RareLabel.lean": 143,
+    "QuantumImmanantPetz/RationalRows.lean": 54,
+    "QuantumImmanantPetz/ReadoutRisk.lean": 71,
+    "QuantumImmanantPetz/Reality.lean": 75,
+    "QuantumImmanantPetz/Reciprocal.lean": 157,
+    "QuantumImmanantPetz/Recovery.lean": 158,
+    "QuantumImmanantPetz/RectangularPolar.lean": 127,
+    "QuantumImmanantPetz/ReferenceBlocks.lean": 128,
+    "QuantumImmanantPetz/ReferenceEstimate.lean": 114,
+    "QuantumImmanantPetz/ReferenceSignal.lean": 108,
+    "QuantumImmanantPetz/ReferenceSplit.lean": 111,
+    "QuantumImmanantPetz/ReferenceTail.lean": 111,
+    "QuantumImmanantPetz/ReferenceTests.lean": 105,
+    "QuantumImmanantPetz/ReferenceWave.lean": 129,
+    "QuantumImmanantPetz/RegularCharacters.lean": 136,
+    "QuantumImmanantPetz/RepeatedMoments.lean": 120,
+    "QuantumImmanantPetz/Residual.lean": 131,
+    "QuantumImmanantPetz/ResolventBounds.lean": 103,
+    "QuantumImmanantPetz/RotatedChannel.lean": 83,
+    "QuantumImmanantPetz/RotatedRate.lean": 92,
+    "QuantumImmanantPetz/RotatedTests.lean": 82,
+    "QuantumImmanantPetz/RotationDensity.lean": 75,
+    "QuantumImmanantPetz/RotationEntries.lean": 95,
+    "QuantumImmanantPetz/RowAllowance.lean": 107,
+    "QuantumImmanantPetz/Saddle.lean": 87,
+    "QuantumImmanantPetz/SectorOptics.lean": 75,
+    "QuantumImmanantPetz/SevenBasis.lean": 65,
+    "QuantumImmanantPetz/SevenOutput.lean": 1221,
+    "QuantumImmanantPetz/SevenPhotons.lean": 106,
+    "QuantumImmanantPetz/SevenTensor.lean": 1221,
+    "QuantumImmanantPetz/SharedPowers.lean": 132,
+    "QuantumImmanantPetz/SharedSector.lean": 93,
+    "QuantumImmanantPetz/SharedSymbols.lean": 112,
+    "QuantumImmanantPetz/ShiftClasses.lean": 118,
+    "QuantumImmanantPetz/SmallCharacters.lean": 124,
+    "QuantumImmanantPetz/SmallOrbits.lean": 114,
+    "QuantumImmanantPetz/SmallPermanent.lean": 91,
+    "QuantumImmanantPetz/SpecGate.lean": 1054,
+    "QuantumImmanantPetz/SpectralCut.lean": 95,
+    "QuantumImmanantPetz/SpectralInterior.lean": 111,
+    "QuantumImmanantPetz/SpectralWindow.lean": 111,
+    "QuantumImmanantPetz/Spectrum.lean": 167,
+    "QuantumImmanantPetz/SquareRoots.lean": 104,
+    "QuantumImmanantPetz/StepClasses.lean": 138,
+    "QuantumImmanantPetz/SwapAverage.lean": 136,
+    "QuantumImmanantPetz/SwapCutoff.lean": 103,
+    "QuantumImmanantPetz/SwapIsolation.lean": 97,
+    "QuantumImmanantPetz/SymmetricSteps.lean": 96,
+    "QuantumImmanantPetz/ThreeCancellation.lean": 97,
+    "QuantumImmanantPetz/TraceDistance.lean": 119,
+    "QuantumImmanantPetz/TraceFormula.lean": 107,
+    "QuantumImmanantPetz/TraceTests.lean": 97,
+    "QuantumImmanantPetz/Transfer.lean": 161,
+    "QuantumImmanantPetz/TriadTransform.lean": 89,
+    "QuantumImmanantPetz/TriangleSwaps.lean": 108,
+    "QuantumImmanantPetz/TripleFrames.lean": 96,
+    "QuantumImmanantPetz/TripleIncident.lean": 85,
+    "QuantumImmanantPetz/TripleRecovery.lean": 63,
+    "QuantumImmanantPetz/TripleScale.lean": 91,
+    "QuantumImmanantPetz/UniformRecovery.lean": 80,
+    "QuantumImmanantPetz/UniversalPhases.lean": 132,
+    "QuantumImmanantPetz/WeightedBlocks.lean": 112,
+    "QuantumImmanantPetz/WeightedInverse.lean": 119,
+    "QuantumImmanantPetz/WeightedRecovery.lean": 73,
+    "QuantumImmanantPetz/WeightedTest.lean": 129,
+    "QuantumImmanantPetz/Wick.lean": 109,
+    "QuantumImmanantPetz/WindowDecay.lean": 79,
+    "QuantumImmanantPetz/WindowEstimate.lean": 96,
+    "QuantumImmanantPetz/WordProjection.lean": 92,
+    "QuantumImmanantPetz/WordSpan.lean": 147
+  },
+  "source_sha256": {
+    "QuantumImmanantPetz.lean": "d849da370544172ec60d604e44826aefd2538e056ac04defe562c472a855ba92",
+    "QuantumImmanantPetz/ActiveSteps.lean": "671d7230046b1e0b78a5a33aaf7a3f3b16eb4d3a35ec6bc9e59c2d319902a811",
+    "QuantumImmanantPetz/AffinityComparison.lean": "a7335e9694833358628f2214e418ec22d4822119c6e4e212f602390fd23cf953",
+    "QuantumImmanantPetz/Alignment.lean": "28ca1c531dd58e1640b3c56026f96513d1a2582ae3c8e4c73ede6a1343a189f2",
+    "QuantumImmanantPetz/Alphabet.lean": "4bdf824dd029cc016a41c6a2613cff1c4ac46a67035ce2e47ff44efd4442500d",
+    "QuantumImmanantPetz/ArithmeticCriterion.lean": "7ca2480db54b1890cb907dadd1241c3c7dd8e00aad72f4b0c0ab7c98c38bfc58",
+    "QuantumImmanantPetz/ArithmeticErrors.lean": "6f7759dcbe91bd26d7926f1794d7decfd2fb40637fe833a2616d2355800c177b",
+    "QuantumImmanantPetz/Audit.lean": "98461badfd745d0423d4d503c54429d14524ace5144d807dfec5db9d8b232c04",
+    "QuantumImmanantPetz/AveragedPetz.lean": "8d91b69b4b48ff0d9b364b1e7dafe9ecc6b614fbf269358ead416060a67a8775",
+    "QuantumImmanantPetz/BalancePair.lean": "2cfae83d83f9e2683d0fcb078f754d3fc47138cf03c8dcd5dd8f31a16241707c",
+    "QuantumImmanantPetz/BasicMatches.lean": "91bc25145d27339a62aac52f5e76883c9639b0ac2281213b27bcf20849e1b8f4",
+    "QuantumImmanantPetz/BasisWord.lean": "7b04a2f16eab4ce7772c307deb75bfce91c83314f82d9c4d092f9200a6f5af79",
+    "QuantumImmanantPetz/BetaRotation.lean": "25702164c3a82758eebed4496c63dce9ea1155f4ae333f79a7acf52503c5899e",
+    "QuantumImmanantPetz/BinaryAlignment.lean": "d9fab1a0e38bba3742f51e886748400c23950c85a33d4d7c71d2bc3fe2ff8930",
+    "QuantumImmanantPetz/BinaryBound.lean": "8f89d943488590f9d1b8e9763e6aa11589d661724f3f4dd713dee6027907843f",
+    "QuantumImmanantPetz/BinaryClasses.lean": "bbde8128c0ccc4ba245950f4bd24048e6441ab563833e676cf1857bb4b5ab893",
+    "QuantumImmanantPetz/BinaryDecoder.lean": "8f51557b9cfac12822d7c0c21501d493a8f9129a4fa142999e76294412d396e5",
+    "QuantumImmanantPetz/BinaryGrams.lean": "26fddecad873353feff51bc0e588d3ef299ed9cb3862b5e534862a30a6e0694f",
+    "QuantumImmanantPetz/BinaryRecovery.lean": "54645afa47531a5d6b3d1def759b104303cd541e0397345bdeaf0161a439958f",
+    "QuantumImmanantPetz/BinaryStates.lean": "bb7c6908e1df2c0992618799a348143e0502516d9affac0ffc7d37974d38b28a",
+    "QuantumImmanantPetz/BinarySupport.lean": "df3517fca409ee3c2c64781827e41f2eedd85ad7bc484b0f61ed59e77836d75f",
+    "QuantumImmanantPetz/BinaryTests.lean": "7ea2d8537bbc9d78d2e7b841408a4983599462b07e1a85aaa52e5d300ada8535",
+    "QuantumImmanantPetz/BinomialTail.lean": "f86c64e998aee51356acf91288ab5409c3185311b1bc3493c17a5a1e7e348c99",
+    "QuantumImmanantPetz/BipartitePhases.lean": "adb0dbe1fb6e0bafc83acc6b47448eb4c259e87c076e50d88927de7ff9fa48e9",
+    "QuantumImmanantPetz/BlockSegment.lean": "a80f5b672224bef170742c76903dcf5aca807b41acf5047807720a61be9b8c1a",
+    "QuantumImmanantPetz/BlockTests.lean": "d3c20f3cac1583952669ba5094152b17bfb9c0495120d4063cd807a4fe41fcae",
+    "QuantumImmanantPetz/BosonCosets.lean": "084dc7898dc2b7355ae03bda971b8ef73cdb6fc27cdab14b64bd4ae80688ea30",
+    "QuantumImmanantPetz/BosonLower.lean": "a3eb7d2f9ef401052ebd8a50c0df629615aa5c90f70797323eaa8db0ef0be442",
+    "QuantumImmanantPetz/Bounds.lean": "a1a6baa765221a4036299c23173af764656f65f18dfcea8ffb9647ae84036866",
+    "QuantumImmanantPetz/CanonicalOptics.lean": "f2267c38bb330d9d669153c7ea670c654cbe65b812dc35c0d19c3011bc4d9777",
+    "QuantumImmanantPetz/Catalogue.lean": "e72240c49051a8b3bc8a246a4cfe309747b69b5727830dcc846bd1fc71623441",
+    "QuantumImmanantPetz/CatalogueClasses.lean": "381b3c47b1f6463b3caae94cb2a5029d8f1a83637a3ace064311a7cceeb42742",
+    "QuantumImmanantPetz/CensusArithmetic.lean": "dca660175905fd94b75327d3b744b7036fefc02dd19474cd78bbf75a8ae868ff",
+    "QuantumImmanantPetz/CensusCharacters.lean": "a26d72980e9df328850ab4f5c51eac2f7dc0be96eaac80b1ea45bb740a21872a",
+    "QuantumImmanantPetz/CensusData.lean": "b6a35fdb964f165b397ff60a2aff5051a6fd220401e7e2da3f02817e1e4348a7",
+    "QuantumImmanantPetz/CensusEvaluation.lean": "d73868e63bb9a8ce4b297c6179bb57c15e65e5e4a341e788517abcd8a3c2ca53",
+    "QuantumImmanantPetz/CentralAverage.lean": "154c9d616f796e2688a1146187f7f07d2aa5296903742ac7eedcca269f359703",
+    "QuantumImmanantPetz/CentralSwap.lean": "54e6fa39ea2cb693b92f03f0efc513ebf5604202795b7e66d3083f24cf9b1ee7",
+    "QuantumImmanantPetz/CharacterArithmetic.lean": "42596cbb2454600af16f703828d8af875e863cad1bd0fad11dacb5acfc29420e",
+    "QuantumImmanantPetz/CharacterConvolution.lean": "823f8c58ca59586586dddaf5c5089b57ac39f1e4e9067f27097449230e3659a9",
+    "QuantumImmanantPetz/CharacterCount.lean": "57f9277263f707c2035d5179957b327b4781475ae6eeb8b5d9181552ad7a1ddc",
+    "QuantumImmanantPetz/CharacterDegree.lean": "bdeb70538fd1f46b9f82c78d3d9a97e2ee029a01abb23ad5fc21c703dbb88350",
+    "QuantumImmanantPetz/CharacterRows.lean": "4443a10166d9dbaf5346a706abdf566d5ce9f06e280d83eb1377532462dd8a7e",
+    "QuantumImmanantPetz/CharacterSupport.lean": "dfbd36d4dbb071f380ebf2c284402bf6dd1d00151177fca5cd78303bc86a2f53",
+    "QuantumImmanantPetz/Characters.lean": "5bba766bd667c469e2128ec1a630fbddc71c6a0fd026edef01d79eae3ee9d33c",
+    "QuantumImmanantPetz/ChargedTransfer.lean": "62feece5915bb1337361e9fd39fc2b513e32971804eb79b3bd88667f2cb6035f",
+    "QuantumImmanantPetz/ClassicalCriterion.lean": "2a5ddba37dae393206f880da183d8f89d6c77d55a76bcb96f454a2684aa91d6c",
+    "QuantumImmanantPetz/ClassicalOverlap.lean": "cfac8adbccd8433030108cba09b6934915101768f4d1930d9ef6b4216d6f32ef",
+    "QuantumImmanantPetz/ClassicalRecovery.lean": "bf63811fe595b0111f256e490c880c590478553131f1f596a12ee899800142d1",
+    "QuantumImmanantPetz/ClassicalRows.lean": "e782ad41b6df819d36c94269516067939d2340dcb86f7c9a76e3d4511d264e79",
+    "QuantumImmanantPetz/ClassicalSharpness.lean": "5795adfbddfd7ba1edbeb0f77bae2a4f7a0df23b76760d29d436c6df60d5ecb6",
+    "QuantumImmanantPetz/ColumnWeight.lean": "e2fc88aadd98a89ce67992d469ccbab59fb2e3a1a476b2bc9ab553bd0415bbdb",
+    "QuantumImmanantPetz/CommonChannel.lean": "329154d7f7de3b49ef2ae36d2c99d1cea31cc6d85f13d973fc6a14e56fd1547e",
+    "QuantumImmanantPetz/Companion.lean": "7c6a3b7153bf39a1826a46bd6ea620de8036b2c34f76d2a2c7c4d785ebfe0ec3",
+    "QuantumImmanantPetz/ComplexSeparation.lean": "877bc98c8953eba390e885ae0a4c59f42e22694cab007b121e55d02fbd012199",
+    "QuantumImmanantPetz/CompressedTrace.lean": "efdf94f7ce52681790ea75011998f1527b01fd037071f1313f79907e9738a67e",
+    "QuantumImmanantPetz/ConicReduction.lean": "2e6882c9d657f1205f8974856ae53600b7452ec550dc1a53b07cf914f758c537",
+    "QuantumImmanantPetz/Contrast.lean": "7fab0d4631a132f3aa46fc65ba9767f2bb54f80ea6d04b3c76987d3fc04146a0",
+    "QuantumImmanantPetz/ControlGrids.lean": "4c2d7ccd65d156b05429118a91c7f926be5126b1131c8fcbcebdf60d14352b09",
+    "QuantumImmanantPetz/ControlsActions.lean": "4c0ee7e6881a0c1011eb1df2d50c13f36304f81e1c196fd25bea617f29c69026",
+    "QuantumImmanantPetz/ControlsEstimates.lean": "0df6c0a2974d264a09ee8d2e6e8c59e817a2fedf556964d88929790ae16dc02e",
+    "QuantumImmanantPetz/ControlsOptics.lean": "1b07cf904a21d3b2847dc31983e2523bfb2c9531461c17e09ddcb04313c96647",
+    "QuantumImmanantPetz/ControlsRecovery.lean": "a628145c6b7afd9cd0d66cfbae327bfca4c9ebe76ee5124d47b6d3e91cf757a0",
+    "QuantumImmanantPetz/CoordinateReadout.lean": "7eb887d2eb2bb1dabdd6eeba320a1b3523673ad89664258be241c13933cac6ff",
+    "QuantumImmanantPetz/Coverage.lean": "1af723b0887406567170c6a8059e0c43d0cf09c98661804b1b7297458777eb2c",
+    "QuantumImmanantPetz/CrossCompression.lean": "bbd4c84c8363654517f24fdba2c94af445f90cf8d0c324d931f968356ca929b8",
+    "QuantumImmanantPetz/CubeFactors.lean": "e6ac9552fd72fca618b3e959edcb338279a48855b8772f95031732978ef04fc5",
+    "QuantumImmanantPetz/CubeMoments.lean": "1aab821b1ba9535344e08a2ad67453bf9c54cfe9170f735e61ad31af904270f6",
+    "QuantumImmanantPetz/CubeSeparation.lean": "e23395b3dc6a3e84ef044d132ccc7f88f246bcb5de83e8b24c2b043f94c4af0a",
+    "QuantumImmanantPetz/CubeWeights.lean": "56d0207b481acba285114448d77ec92ef4112c7043dc7921896004039ea17ef3",
+    "QuantumImmanantPetz/CutLoss.lean": "d148ff6dcd3c57ab08bd6fecb1da109e52c320a32e44c535fbd7143b808ab6d5",
+    "QuantumImmanantPetz/CycleExpansion.lean": "15e0364a9902a62fcd259941a9b13a4facf45990cbde18f6708de5fff2d2a0c9",
+    "QuantumImmanantPetz/CycleMass.lean": "86c39d7cccb7051dad07a707bb4e66231276d9f9340b630d071332622aba227e",
+    "QuantumImmanantPetz/CyclePartition.lean": "efc085534cd57d435907ffb1f323b9799c1cd3dbc0dad0cda4f676d9b7aa48aa",
+    "QuantumImmanantPetz/DenseTests.lean": "16a7f25a6fba4d7e1328e791207920aae05e658155dd5d40fe69300706a740b5",
+    "QuantumImmanantPetz/Diagonal.lean": "5e4b47db59a1d9d8b751eac2d005f60ab496855e7477f01354318e93b7eefe13",
+    "QuantumImmanantPetz/DiagonalRows.lean": "13df959908ea3d53db91c1136d497fd592b471b746f4ae332219ef1391991fbb",
+    "QuantumImmanantPetz/Differential.lean": "f238346f959f491130373794f6222b2527b99d6bdad365561ab09c19112b3b3a",
+    "QuantumImmanantPetz/DirectSum.lean": "2a5c95d2d6dcebdefe0c687afca3df6b625e9eb91fa51932d2c5794005761379",
+    "QuantumImmanantPetz/DirectedGrid.lean": "1a2b041dcefe98e5811c62be88e6f2b357b2733843fb459f5bd47e2b4e49d5ee",
+    "QuantumImmanantPetz/DirectedShift.lean": "cbf922272b6562de6b7c59cd7663dbd56c3935e53d4c90ab6231dfc8f439b381",
+    "QuantumImmanantPetz/DisjointActions.lean": "a145e8120eb64a96c80af2209744ab5d1ee9ac69fdbce3320979d6ae49177c42",
+    "QuantumImmanantPetz/DisjointMatches.lean": "0ea99d0b73e1b12fdb01c85cdc9bb9dcfaf96f6c2af3e24d2a0d4fc8dffd61d8",
+    "QuantumImmanantPetz/DistinctCopies.lean": "ae3da567023ec1852455ac29dbe492b52a77e1aac7c5897c47c476d5d347d2c7",
+    "QuantumImmanantPetz/DyadicWindow.lean": "d389bc011864860340473619daa556592a641631f2c5e2a17f9ef48fbedcefc7",
+    "QuantumImmanantPetz/Equality.lean": "87361bb1eaca394c80c8dae016bd731038c79f8ab01d08c74ad7fe3e9be3c02e",
+    "QuantumImmanantPetz/Exceptional.lean": "03b9ce6b89083912b8cdb6e2c9c475bb3e2a27849928b7b3b2b56d62c507173b",
+    "QuantumImmanantPetz/ExceptionalCriterion.lean": "df9a11a5066dbdd45eb2cf09d9d4d0521f69b3ba9d2ae2aa82b07e382e1fe035",
+    "QuantumImmanantPetz/FactorBounds.lean": "80b9bf562a2028e171029251a48c5cc48250345d4a8a55077f69f44470dcbdb6",
+    "QuantumImmanantPetz/Faithful.lean": "2f45e59ef64af972a2242bd9759bb2373d5eaf8943d9d53b64f8f5ce1866c9bb",
+    "QuantumImmanantPetz/FaithfulGap.lean": "a698af8ce08d9e95d84b35c4726c122c329fc02c50eca0ec805924dc735c7c9d",
+    "QuantumImmanantPetz/Fidelity.lean": "61dbc7b20be818ed0aa5270649b6a8c3cab8dc636842e0b3c089e381b6a4d73f",
+    "QuantumImmanantPetz/FidelityActions.lean": "68df1bbab79793f2ebf63b777e019bd8d4fe94cb57c90ec7b49f7a597db61d40",
+    "QuantumImmanantPetz/FidelityCriterion.lean": "360a06bfeb2606c25627b0dcee608c7994594bd12f3903c05cb94675ce6ffa87",
+    "QuantumImmanantPetz/FidelityWords.lean": "41c0d22cbf6c60958aa732c4953e57e4673b18186596dd10b51ece52f8ffbf1b",
+    "QuantumImmanantPetz/FifthRoot.lean": "6fd66ba2a74ccc38eef0d20cc35192fcd00f1e1853ac001507d9f07dccb2c93a",
+    "QuantumImmanantPetz/FiveCycles.lean": "f3abb9266aaa470bcea812084e0a60bbd9b5ea1e6b0f73cb4b7e1344be2f8995",
+    "QuantumImmanantPetz/FiveLetters.lean": "2574e4dcd7f9e32fee08064cf82d7eab4f8d318add5f39bca27e0804600a4795",
+    "QuantumImmanantPetz/FlagBound.lean": "c2a00f9dffba9761ee74fd73dcd1189dbcee65352b3a38a95e76d5f9f7ed1b65",
+    "QuantumImmanantPetz/FourLetters.lean": "295addc955ace0c7ee9de7a1d507bb2c146ff88f6fb0fd9617d18c0c87447a99",
+    "QuantumImmanantPetz/FullGroup.lean": "34757e0636c0e75201306d709a11f79a350d45ae8812f52ac117a94d79f869a3",
+    "QuantumImmanantPetz/GaussianCoordinate.lean": "843f7a53ec79208f8212ab2ebceb500d967238443a073fe076c73fc51f57da5e",
+    "QuantumImmanantPetz/GaussianDensity.lean": "c24888850af376db0cb66f91188808d5d8293cebdff79edb9a5617a2320448ba",
+    "QuantumImmanantPetz/GaussianExpectation.lean": "31d4326cf1a1c7a1c6ff262d987c795b4373f4d0fe5535c5bf7e5ea9014817e6",
+    "QuantumImmanantPetz/GaussianRecovery.lean": "5af1a68b8d12352a40a386065e2a5d12f64eb48e58c4445ecd7322a698bfcb49",
+    "QuantumImmanantPetz/GaussianTests.lean": "65a6e7de5ff0a64d60380b291f20b065d3fd4255b62769f1b133c3c3dbfbaedb",
+    "QuantumImmanantPetz/GaussianWords.lean": "98a08f683365afa58e1089cfc4680bd20f24b51a660bb2af2ab1e96ec3e597a2",
+    "QuantumImmanantPetz/GramRows.lean": "e3702dc0922ba0057bd01e287501c858f75d33844fc3fa408ee361efb20862be",
+    "QuantumImmanantPetz/GraphTheorem.lean": "ebabf19a8ec3699e1240dd88f1f0e812f378f38d554271e1d6e4f16639eaba3a",
+    "QuantumImmanantPetz/HalfProjections.lean": "b117ca969f682d02ac87e93c150cfcaa753543f1e4b2607106602a5851824cd7",
+    "QuantumImmanantPetz/IncidentSigns.lean": "f327ad56b722f5de5ba9cd8ca0c35cd6fb7bf3b2842f2f8e2f777c66e180f714",
+    "QuantumImmanantPetz/Increase.lean": "11e83b7f983c8d3e2b8f82221cb08fdc4655eadc50aaacb6a9829d33290a87cf",
+    "QuantumImmanantPetz/IntegralBounds.lean": "1aabe5bad46693819e0bf4f5d383d3356fdf157a650ef25607ce75ac5b7a4075",
+    "QuantumImmanantPetz/IntensityCriteria.lean": "52b8901a74360ad21233da422312bac898ac54714bc32d7f2c41a0c30ffc8ef7",
+    "QuantumImmanantPetz/Interior.lean": "542916c1e778a2a15c544ef95a699424dd7c0e81c1668fe8a59760eeb671eab6",
+    "QuantumImmanantPetz/Interpolation.lean": "f6c82dc78ba3398442b8007031a9e96b9bda94319cbc798b88928e4193952287",
+    "QuantumImmanantPetz/InvariantBasis.lean": "69a5ecefcc77c6a5648bbe8014f8e7c34ea0bb749ea4120157fba95b09f856d1",
+    "QuantumImmanantPetz/InverseCriterion.lean": "4a57243bf45a088a271c8e76c7c75d46ec7a7818bed2b1868eabfcd56dba4b06",
+    "QuantumImmanantPetz/InverseDerivative.lean": "3dc77e1a31d8458b68a1afdff6c57cdbf4a04dd74c6d2dd433c76fa81a128c0d",
+    "QuantumImmanantPetz/InverseEnvelope.lean": "30feaaac93187b4dd78e8f35b521618a40a3211eb83610062654ec3576fde48f",
+    "QuantumImmanantPetz/InverseExpectation.lean": "4d4741aa595eea01296a410a6b257c8185c3d28d5a32592ca80c00bc16b950a4",
+    "QuantumImmanantPetz/InverseMoment.lean": "fe2419ccb19d1433d3126a2482fe7b1720bb440a1abb50a1e4a29e278c1a5014",
+    "QuantumImmanantPetz/InverseSign.lean": "58c8c3d4f88d36db7e5b7f0fe7efe53c8c7e078a3ce6b5fe6f03f6d8af193496",
+    "QuantumImmanantPetz/InverseWeights.lean": "a9068a805404c98fa30bb5cc7122fe993db788ffb4cf3709d08ef10622d0ae6d",
+    "QuantumImmanantPetz/IrreduciblePart.lean": "a783aa4f0fa1dd652ece797a9c575bdd53c1b43340d9cf7b3b1ac1ed4baccbfb",
+    "QuantumImmanantPetz/Kraus.lean": "0755fa33f79626e2199df681abc32d3eb437218f2f0c1733776c5023955d925f",
+    "QuantumImmanantPetz/LabelCycles.lean": "f096b571600f60116e08d9c4479c8619956bfbcb329056b732a980ead7b65713",
+    "QuantumImmanantPetz/LabelData.lean": "e8884e40993195218b741ab0d783f52e9b9449d6599fc4317d383dc6b5f14247",
+    "QuantumImmanantPetz/LabelEvaluation.lean": "48ff098499cf73d931579313209d63d42c1bb3991bb081a0cc6205ac8a04ee95",
+    "QuantumImmanantPetz/LabelledCensus.lean": "990262c627e5d4cf3d2bfc3a84c1ed7156bf1a85c5f5164ddfcd351c9c1a0b45",
+    "QuantumImmanantPetz/LaplaceWeights.lean": "a98a3c32772678f4d06cec33dbe477dc9cf6947e213c630aea32c53f4a54741e",
+    "QuantumImmanantPetz/LinearDecoder.lean": "ea5ece4ac23ed3ff2d74fd011af1b408e5934ba3585828100af314c5fd212ff0",
+    "QuantumImmanantPetz/ListedGroup.lean": "afc9e8561effc0093b1f65c657d59452f324d041e15442d48cdee3befb2ec5b1",
+    "QuantumImmanantPetz/LocalCycles.lean": "901ddcd4ce0ce4534754cda6d9b99cd5fcf874b4f76f07f9d40bc9a1a4d3f764",
+    "QuantumImmanantPetz/LocalTrace.lean": "6b3f5d9d7685c6046dc398e3f202ca2d76a950a79f1bc5aabf12e9ed866f6dc8",
+    "QuantumImmanantPetz/LocalizedPair.lean": "6e4c04826a284e901a5e613a7bdc6628b76cde9dbd645cd2d02f30307d574caa",
+    "QuantumImmanantPetz/Main.lean": "f034fbd7ad3b12ecbe541da99a903868a7eb15ad358c70f7c954705b7b309439",
+    "QuantumImmanantPetz/MarkedPair.lean": "35bbde65403adff80a3fdade442cf9f6b9ec102d22a8426b17e796789468c873",
+    "QuantumImmanantPetz/MaskedGrid.lean": "8092b8dd28d219545fd8b9fb8e343813143e6e20717afe7de6e0a78503fd42a2",
+    "QuantumImmanantPetz/MatchActions.lean": "b66e176138ff3772c28de19ed1e17d79a984105cf118600dcabd9afa3f66d021",
+    "QuantumImmanantPetz/MatchFactors.lean": "d46f429970d822bd98097e6036d79ce522514ddf3bcd4d86e53c792aa0073822",
+    "QuantumImmanantPetz/MatchProduct.lean": "e04deb30235e23e65c786cd2cc1abbda1f75c6a74ae511af08c80948ff31bb8e",
+    "QuantumImmanantPetz/MatchingTest.lean": "76dcffbe2d37354b58d02cab31a7abb6b8d9ae4a32eefeff3449261f2ccc03cb",
+    "QuantumImmanantPetz/MatrixApprox.lean": "9850ff537a66efe4a9f1ad0b069b06800fb1ba51beba727d23f18b6d494e5eea",
+    "QuantumImmanantPetz/Mellin.lean": "b463b1350ad63527b0f5d2abefc967e1ea964d479046f796bc0d05ff419f7421",
+    "QuantumImmanantPetz/MellinRotation.lean": "8b4d26f2f41d496f611f7c4f80f4d4bbcb41d1580f5eadd02d4ed5080d4496ca",
+    "QuantumImmanantPetz/MinimalWord.lean": "642ebd9064e52f3a0d5e8cf5f364a59831cd66103033283c916a7ce50bc50aa4",
+    "QuantumImmanantPetz/MixedBound.lean": "c87c8248f086f962b8d8d8cd13ba4a151c99133bf84bbbd3c21927ffb93506c6",
+    "QuantumImmanantPetz/MixedTrace.lean": "c86cd1aaf8b70904951e46891975d0ea56491eaff06e0032f816d414a8889334",
+    "QuantumImmanantPetz/MixtureDistance.lean": "1d8132fe2a85a81a7ac4267d27c65a2e5a881a8bcd49d32b3316376e93098a4d",
+    "QuantumImmanantPetz/MixtureSupport.lean": "aeb3a76e7be4a36b6d9e1db9c1c8cc42a9515542dbaa2be3b5f9dd9958b6255a",
+    "QuantumImmanantPetz/ModularAction.lean": "8f5a9f1c6bdf36ca9cca4e6aec2f7bde94cc4d127f9a892338a05e6816585ebf",
+    "QuantumImmanantPetz/ModularPolarization.lean": "0957be1be6be3482dbd4e846df360299f0b4a468cab906a1618cc62e623b938c",
+    "QuantumImmanantPetz/ModularReverse.lean": "57879df8489b53da76ef6aa3781f7a4a04b4b0d6c1dba948f2ac3dc2cf5ca93f",
+    "QuantumImmanantPetz/MomentConvolution.lean": "1be249f3d7c4d5394084d02e4578c22fa0c9fad8c03a939e1d06919703c55bd8",
+    "QuantumImmanantPetz/MomentExpansion.lean": "f6602f99cf566c967da8cdfed0d0f9cb5c9e1d472ed163b6b11cd75d4d4ee477",
+    "QuantumImmanantPetz/MomentGrowth.lean": "b462593f93d2ea03cd7b8a350c83df85be5bf08410da10ef532b64dc56b8f2df",
+    "QuantumImmanantPetz/NormalAverage.lean": "4afb20cda500ae73330b8b929583a4a37473e492f0235cc11379acb65f5bcc09",
+    "QuantumImmanantPetz/NormalCriterion.lean": "500a9504e0a80ecc1f12985f3fa5bb0c6a636bb4d58563bf876bfbd21673549d",
+    "QuantumImmanantPetz/NormalOrders.lean": "7c83ff287b9904427a0c17674585d7252a659207e3b0f6b04b7ec9877c59c59a",
+    "QuantumImmanantPetz/Normalization.lean": "06ec0187a864abbff1a29a0ff0fd6263a12622716d8e537d97e3baadbf20b8a4",
+    "QuantumImmanantPetz/Nuclear.lean": "ebb9e331b2b8939d9d4546ec1bde35665fe8f054b889c9777b932bb41c5239b4",
+    "QuantumImmanantPetz/OpticalChannel.lean": "51e62b754ec0e18ae76c053636a68a1afd9e41c0f6fca70e0c46521268a7961d",
+    "QuantumImmanantPetz/Optics.lean": "13de8284cf4c767b1f33fc1c10bf96bf618dce46e6dbcb00c142f0dab46a7ea9",
+    "QuantumImmanantPetz/OptimalTests.lean": "419621e78f96bb06a0321abe54dbeaf58d8be5b8e8b766b197480a5cb1837e12",
+    "QuantumImmanantPetz/OrbitCorners.lean": "7137fd60a6ba0cb587133f1420b1bba82459db18dc932bfad5713faeb3f99c35",
+    "QuantumImmanantPetz/OrbitRows.lean": "8575e808a9948d41bd1dde878f4566f99ce84b16818cbfabd0f851148cef6abd",
+    "QuantumImmanantPetz/PairCentralizer.lean": "000d5a5937aceb8fdb3dc5d40dcd94fd714fae8e9e991eabd903c465f3e2f7d9",
+    "QuantumImmanantPetz/PairImage.lean": "64d5e45ebb745198fa1d399f32fac93508cc83046d6f76d78a4313f6abe0d0fc",
+    "QuantumImmanantPetz/PairSum.lean": "382aff826e43a7043a5eb6092a3d57f93550f821a79f579afd8fee38a7d9c9e0",
+    "QuantumImmanantPetz/PairTest.lean": "d6b7ab763ce4e8b4069771d8c8be9cd8996a216dc0b7f6705ebf57c55d4b6f81",
+    "QuantumImmanantPetz/PathDirection.lean": "003ffa904558c77a73b7e72a37afff7f69e3370e7d12b37bcae15c19ba6d54ca",
+    "QuantumImmanantPetz/Permanent.lean": "8bd3945a1dfcc90e7068f0942c274d7819acb42e30ff17b70c92821676e03f12",
+    "QuantumImmanantPetz/PermutationRanking.lean": "9900d16b9fec1c97e78d9825d5b3543cb5acf04f14c00d0259e999f583c275c4",
+    "QuantumImmanantPetz/Perturbation.lean": "ed83c96354bec8905aeb4ac778e6bd57bdad3f4b0329c46c474907433da8e05b",
+    "QuantumImmanantPetz/Petz.lean": "f399482a643c4078717410e15f6a67360799c1fb7b4b383ee4aaf2c1cf51bc1f",
+    "QuantumImmanantPetz/PetzComparison.lean": "e3c1ea9f8cb2d6bd07184b368c8f8f356e965cf4da96d475f8c066ea73bf0dbc",
+    "QuantumImmanantPetz/PetzRate.lean": "ebb913c7b09956f77a4961fd04e83964c991fdbdecca65ad69c0d69f62a86a60",
+    "QuantumImmanantPetz/PhaseCoefficients.lean": "48de0c67c54d56ec799d0356128244de6356596d54b56b68c2e7dd9f0444b43d",
+    "QuantumImmanantPetz/PhasedDeterminant.lean": "4cc0aa6bc3a4f19a31a4cbde067a71373da3046934c22ddededbbf7048ae6ae9",
+    "QuantumImmanantPetz/PhasedPermanent.lean": "21d45739306d13721b3cf15da8d486317cd2cc7ec123e1a05d4032d35c643b56",
+    "QuantumImmanantPetz/Phases.lean": "709af44701912993d1587c17280b461806047cd9cb7ad79aa20535b167024466",
+    "QuantumImmanantPetz/PhotonCounts.lean": "7e16b0980ed01ed5bfb90cf16940c624a8bba091871bf53bd52aefea55074805",
+    "QuantumImmanantPetz/PhotonExpansion.lean": "3adb6973b45124b00ff16c4a06581800f397b93411b284b517674e0c98173bb6",
+    "QuantumImmanantPetz/Pinning.lean": "52b82a9f8278fc2157c1b11c5b171dd452d74dae5cc5f9a85abcf141f04e9f39",
+    "QuantumImmanantPetz/PointRecovery.lean": "efe09058e5619d54788b5bcd07e29e75356d0e3719ced87bb71e002cca5ba63d",
+    "QuantumImmanantPetz/PolarControl.lean": "c031a75d70b2d2ebbbda4656da1c2b375e4730f7e0334657c6b999fab6e55382",
+    "QuantumImmanantPetz/PolynomialRows.lean": "aa79d6780c6930dbf62540fd8f66c10eadcb3419ba6c5ff8bc082b2b414f8f48",
+    "QuantumImmanantPetz/PositiveNeighborhood.lean": "5d68b93751fc5fb4096edc95bbd00e000fe12e2848d48d612187a983cff81c4b",
+    "QuantumImmanantPetz/Posterior.lean": "6e8a3163ba509f86d98a68653a484aa3c563d46a1d3e460712262b90e497e3bd",
+    "QuantumImmanantPetz/PrescribedChannels.lean": "908969361d40adade50696f941cf9011a90b0ac8f79c63c3fa3bdef957ef96b2",
+    "QuantumImmanantPetz/PrimeBound.lean": "6b917726040a2fca1baab84527f4ae636c4419b7c0e8604f2097d88838eafda5",
+    "QuantumImmanantPetz/PrimeSteps.lean": "96d9be7f81eff3e92cf9a42e26ddd82424fb090d701e4ffe1a050f1de57617ac",
+    "QuantumImmanantPetz/PrincipalMinors.lean": "5f626ca0373e9e52a8a726ba275eb5a28bf6d2891f273c34df73c69faf693397",
+    "QuantumImmanantPetz/PriorAffinity.lean": "13b4bde03afbff465578fa7bbee870b98d5176f23727882ae15f83bed508e702",
+    "QuantumImmanantPetz/PrivateAtoms.lean": "4158d1fd3768a4ea76ffa0e578fe722aa96d151dcf5093ef3cd45d150f65d2be",
+    "QuantumImmanantPetz/PrivateBlocks.lean": "032f60458c621228aa296b911e8a0b8fe71d17b0ea9858e759ab98aecf07d490",
+    "QuantumImmanantPetz/PureChannel.lean": "c14bc5bae88b90d9f47274fac31b609559a19a7fbbf85dbaa1d9188be19dda70",
+    "QuantumImmanantPetz/PureOutput.lean": "cd987d4edef51d6c92ba106706adcf7a86d60174d6ea364e8daba0fc1b7aa723",
+    "QuantumImmanantPetz/PureStates.lean": "5371a514c83f32255b98286fe48757a77a7443a45dc7467deb42264277535e78",
+    "QuantumImmanantPetz/QuantumCriterion.lean": "40749562c44755103a3ce30b06588f3957d8a71ee6ee9674b58a2da1bbb8a2e6",
+    "QuantumImmanantPetz/QuantumSharpness.lean": "e0a100495a4dc7d56aa9007ea88a53ad030d403905747eb37ba4061a46cd6f1c",
+    "QuantumImmanantPetz/RareLabel.lean": "c2f8f91974e8b22a60289e8ccc4267f854e83ea0fa251c95fe0a0878e1b02dfb",
+    "QuantumImmanantPetz/RationalRows.lean": "7e8b2d7ba36b4e9672f49591f04ef977bbab1c8a1097d5503061af2eac2b70af",
+    "QuantumImmanantPetz/ReadoutRisk.lean": "7f829e52136adb830fd1277eb6045976bc6784f67c2cd8af60fb7d1e96645dcc",
+    "QuantumImmanantPetz/Reality.lean": "297f21bcc3a2511ce65509171527876f70a501b5aea30a2cf14d840ad351d081",
+    "QuantumImmanantPetz/Reciprocal.lean": "7b5c6f91fa23ff936c3206b7f950dadb65e7b4f1459ba0e4bcf3744da9e88140",
+    "QuantumImmanantPetz/Recovery.lean": "caa163358dec58fb0ef61c6c4f2eb69218cbca2239a55177e84cd5ec0e9b79c8",
+    "QuantumImmanantPetz/RectangularPolar.lean": "8265eef5f6caa373fa1a81031654c2354c3d2a1907bcfe6b3e43b46263279147",
+    "QuantumImmanantPetz/ReferenceBlocks.lean": "8f7fc1069c18968625b2e8d27f10b8ca22604906b3cdb263a2ab9a70278aca9c",
+    "QuantumImmanantPetz/ReferenceEstimate.lean": "e1d69effba72fc474a234425090bdce0caab7e7795b389961db0e643a8a1813c",
+    "QuantumImmanantPetz/ReferenceSignal.lean": "ae78a775099fab9b20633f1adfe81bba300915e1f2ec32358ab5a0e2d501324d",
+    "QuantumImmanantPetz/ReferenceSplit.lean": "7703d3070856546e70fe1911b50d2c55fe46e59d9accc6c5673367ad6c7d5257",
+    "QuantumImmanantPetz/ReferenceTail.lean": "d0e64b736eea0483f6963cd4e37207d626d545a920b19204ad03752df868d0ee",
+    "QuantumImmanantPetz/ReferenceTests.lean": "416381ba33c3dbfa06ea32752dab8fcc895ec8b1fb773040be8dca8410cbc93d",
+    "QuantumImmanantPetz/ReferenceWave.lean": "ee42547e6cc8559693c956a9660cfba96717e05bcff4926d4c608a78b8311a46",
+    "QuantumImmanantPetz/RegularCharacters.lean": "ca5155a0472ae9b2bf5cc9f8ad860edf4d146437a8ed64aa2b631eff92e32900",
+    "QuantumImmanantPetz/RepeatedMoments.lean": "bf63223ace8a0354c24264027f12dc02fd6ed226dc7ed0bc827e189ac1e4e054",
+    "QuantumImmanantPetz/Residual.lean": "619ef5e5da49da992bc93d542ec4524f924c491f75a72b0048d19d7c3638eefd",
+    "QuantumImmanantPetz/ResolventBounds.lean": "dc78d6e392b5e66842f50336af65573555d20bfa4a5c541e5268b59b1bbfea99",
+    "QuantumImmanantPetz/RotatedChannel.lean": "6c8979946d2e57bf38704f9f482d0d9d49772ab50d03fbc3407cd92cbffb5ad8",
+    "QuantumImmanantPetz/RotatedRate.lean": "301bae1cbc104fd13fdc3a8ae91629d27c98c33e6aadfe8f4d260d47d9c2782e",
+    "QuantumImmanantPetz/RotatedTests.lean": "cc02e8df44692b8ff670721ede0f0b818f64ee2d2ebbb84d17c5976e60361a5b",
+    "QuantumImmanantPetz/RotationDensity.lean": "838d636e448c15d5730ca43c7c87cd44c62ebedf1590243bc52481d8d9434c9d",
+    "QuantumImmanantPetz/RotationEntries.lean": "3091cfd3e912b2a95fbe2d37c3f667bd70f8151af94d714509f3ac6b71df1d93",
+    "QuantumImmanantPetz/RowAllowance.lean": "8082e1bf37a6ff1fd50738a9ff6747a3e1decb9042976c4b5d054b40f140886e",
+    "QuantumImmanantPetz/Saddle.lean": "39ec4649b268663c9d482b2fa1023d8b8244d5cd1a6580adced78f4820828d54",
+    "QuantumImmanantPetz/SectorOptics.lean": "24c837eaa3f99efb08cb9c4c92f2c86fca89bb1e5eb9f550b8dddf408188963e",
+    "QuantumImmanantPetz/SevenBasis.lean": "f794b58541930b97dfba2257dfa90dc7f1193b199fd468dea60e249da416cedd",
+    "QuantumImmanantPetz/SevenOutput.lean": "167ff0df950623ebe34ddfb4e7c0f3f581b626c86b85b759aef03400633c9fc9",
+    "QuantumImmanantPetz/SevenPhotons.lean": "4e08c114ca2f9559aeba184018c78832f10d854b2439b20c5393aee5dd62074b",
+    "QuantumImmanantPetz/SevenTensor.lean": "14e32e9b1e0684753ace2f067e9b6c95109ed150fdb525c413a58f8fb42f4d5b",
+    "QuantumImmanantPetz/SharedPowers.lean": "f266cc7e268b5953f14b01a6623a05300f7e619b8b31d9938f0a54468a454d27",
+    "QuantumImmanantPetz/SharedSector.lean": "92c7cf9864ca715262c6c68b6ba20308c656137c6723954542dda35388d6ee43",
+    "QuantumImmanantPetz/SharedSymbols.lean": "fbbdd93db4a6fcd658b7b7411217211f1674b0952ef98cb14d07d33d56d165c5",
+    "QuantumImmanantPetz/ShiftClasses.lean": "254267510c56a92b1ae13fa5e9c012b02c3c2d0960d85efd24e38253f45b29a5",
+    "QuantumImmanantPetz/SmallCharacters.lean": "7bbeaab14d7c5eb25ec937d27f267d3ffa8409f209dbeca197249b451fff5b22",
+    "QuantumImmanantPetz/SmallOrbits.lean": "08a1ec25d4a90afb34846265d7aed409ff2246267e7fffa4047a83e77657f48a",
+    "QuantumImmanantPetz/SmallPermanent.lean": "36e23676083cf3cc490a3d15b01b286ff09cc53c30ae6bafda9c7d34976629bc",
+    "QuantumImmanantPetz/SpecGate.lean": "8e5a42d6ea1ae928b4b2ad2880c4bce6dba3314aebee531d6bb464ee8d60da96",
+    "QuantumImmanantPetz/SpectralCut.lean": "513aa17f3557face55aaf2040c7189f16ee8324bec352cf11224b7bd69d3c44e",
+    "QuantumImmanantPetz/SpectralInterior.lean": "a0075ab194883fc8763fb7800c19c419ce4ab2804f6a96c06faa719af058e7fd",
+    "QuantumImmanantPetz/SpectralWindow.lean": "a7d688f9924ae0267711fc8c0b578dad092adc85c1673fdfd2e07e83536e8de1",
+    "QuantumImmanantPetz/Spectrum.lean": "c648f1bb9331f1ad1fc1dd83f1eed105d1932f3264c706c8e3df080588806885",
+    "QuantumImmanantPetz/SquareRoots.lean": "20a513da89f7d8808809223696c92b3c8f533583443f18120bdd40a28eb238a5",
+    "QuantumImmanantPetz/StepClasses.lean": "0eb5a95b3bbaa9a60ee9cf4e98971cf7de7675473777e4df9ebcd6da91b09faa",
+    "QuantumImmanantPetz/SwapAverage.lean": "4fbee85de125beeca94015b5854ca797c278e3cee1862c673c380f6405f8b14e",
+    "QuantumImmanantPetz/SwapCutoff.lean": "335805e3ae7db2b6b07565ce0891d8dc9923834fc35209c1a2e4a8e2296e7120",
+    "QuantumImmanantPetz/SwapIsolation.lean": "651dbad1072673c4b4227009634db695836b6b055e8683c494b08b523bea69f9",
+    "QuantumImmanantPetz/SymmetricSteps.lean": "fdc86b10c52ec128f430871c9182deb50ad1a41b7865cc8df00f1bb7339c66e5",
+    "QuantumImmanantPetz/ThreeCancellation.lean": "22edb73fa87952c971b5654f41b112bc3f9e0e5267c5bcee8f5f09bbfdd0a707",
+    "QuantumImmanantPetz/TraceDistance.lean": "05f9f2bf101cebc604fb527cd8cfe4f6a85f91250e0328941d33d48c192c6c1c",
+    "QuantumImmanantPetz/TraceFormula.lean": "b111424593c02eded70de34297e3bb1253c57176b72b47bbb09715a8c85c144e",
+    "QuantumImmanantPetz/TraceTests.lean": "2201827c5dd4f7bb891dba0920266c05b94f7b3bcd7f0483004f6ba1a25a0259",
+    "QuantumImmanantPetz/Transfer.lean": "b12e7e32bb20cdedaa55519056c6c1a2658d2722bbe3fa87df97c7dd678899c1",
+    "QuantumImmanantPetz/TriadTransform.lean": "6cc2612a1ef28262e2b7477216c58c3d8abe1e468fb0ca14f79ce863d521ba83",
+    "QuantumImmanantPetz/TriangleSwaps.lean": "dff87e6051d56f9ae4f0ef03857beaad6aba00ae1bf4d8e20ba9018e88fb2bd2",
+    "QuantumImmanantPetz/TripleFrames.lean": "74477e8ea7d5aaf7e91f09e718153ab7043508a12e41094cc0570038d0edf961",
+    "QuantumImmanantPetz/TripleIncident.lean": "fff1e455ab6d7d196044a2626c4db12c03eed859cdc9417af82b38109b1bdde0",
+    "QuantumImmanantPetz/TripleRecovery.lean": "ca853195d8939a3b03a90780e367bc5e915b7909bce4b660708a41a9c5aac5d1",
+    "QuantumImmanantPetz/TripleScale.lean": "af99a7d04ede46efc7ab559171514eafa6233a1d96f1760ee47a8ee59cf54f58",
+    "QuantumImmanantPetz/UniformRecovery.lean": "3e56c4dbb0908d26dd36265d030430fa392e146de7c5f1c7bb10c436d8963159",
+    "QuantumImmanantPetz/UniversalPhases.lean": "06db18c4ecdee021427316103fc365fe7ca1e6b04779e1f92f9227b50c86fee0",
+    "QuantumImmanantPetz/WeightedBlocks.lean": "5bb171877582be4274703d8033e3831d6c35c4840af7d9888bba4cb75b566152",
+    "QuantumImmanantPetz/WeightedInverse.lean": "6a2326f56a4e5365ebd0181e721fef719e49b685cfda8cf865c478142cf130ef",
+    "QuantumImmanantPetz/WeightedRecovery.lean": "414b037fa09c06e3ff30ab74496c819871b4e55e969f1389778ddf5cb87b5b07",
+    "QuantumImmanantPetz/WeightedTest.lean": "7a4da833c4ecc6fa2b59f97107b53ec81587e5e2544336765c079c95b2d472e2",
+    "QuantumImmanantPetz/Wick.lean": "81cddec403b11946241c0dbc0f134fe09dc2891ad7d723047a02c4bb7978c61e",
+    "QuantumImmanantPetz/WindowDecay.lean": "f398e38d917d0b751942076824cca9430d0eea5513edbad786216be676dc64e7",
+    "QuantumImmanantPetz/WindowEstimate.lean": "895756288a80b258cb20bd24ed4336c973999781def01d5c9ab5a7d3ce445186",
+    "QuantumImmanantPetz/WordProjection.lean": "4cc5f1c0d60ebd43598c4773f8ec7c4f605ad2a7876f5bbb96b35be894dd8bde",
+    "QuantumImmanantPetz/WordSpan.lean": "909dba96c9335eea15774ab35c87749efec6e0506e85b2ee1f93f8c3486a7be1"
+  },
+  "spec_gate_count": 152,
+  "stage": "complete",
+  "status": "passed",
+  "target_count": 305,
+  "theorem_count": 2723,
+  "theorems_per_file": {
+    "QuantumImmanantPetz.lean": 0,
+    "QuantumImmanantPetz/ActiveSteps.lean": 9,
+    "QuantumImmanantPetz/AffinityComparison.lean": 6,
+    "QuantumImmanantPetz/Alignment.lean": 8,
+    "QuantumImmanantPetz/Alphabet.lean": 7,
+    "QuantumImmanantPetz/ArithmeticCriterion.lean": 6,
+    "QuantumImmanantPetz/ArithmeticErrors.lean": 6,
+    "QuantumImmanantPetz/Audit.lean": 153,
+    "QuantumImmanantPetz/AveragedPetz.lean": 6,
+    "QuantumImmanantPetz/BalancePair.lean": 12,
+    "QuantumImmanantPetz/BasicMatches.lean": 11,
+    "QuantumImmanantPetz/BasisWord.lean": 8,
+    "QuantumImmanantPetz/BetaRotation.lean": 10,
+    "QuantumImmanantPetz/BinaryAlignment.lean": 7,
+    "QuantumImmanantPetz/BinaryBound.lean": 7,
+    "QuantumImmanantPetz/BinaryClasses.lean": 5,
+    "QuantumImmanantPetz/BinaryDecoder.lean": 5,
+    "QuantumImmanantPetz/BinaryGrams.lean": 3,
+    "QuantumImmanantPetz/BinaryRecovery.lean": 3,
+    "QuantumImmanantPetz/BinaryStates.lean": 14,
+    "QuantumImmanantPetz/BinarySupport.lean": 3,
+    "QuantumImmanantPetz/BinaryTests.lean": 5,
+    "QuantumImmanantPetz/BinomialTail.lean": 8,
+    "QuantumImmanantPetz/BipartitePhases.lean": 5,
+    "QuantumImmanantPetz/BlockSegment.lean": 7,
+    "QuantumImmanantPetz/BlockTests.lean": 8,
+    "QuantumImmanantPetz/BosonCosets.lean": 5,
+    "QuantumImmanantPetz/BosonLower.lean": 5,
+    "QuantumImmanantPetz/Bounds.lean": 7,
+    "QuantumImmanantPetz/CanonicalOptics.lean": 3,
+    "QuantumImmanantPetz/Catalogue.lean": 5,
+    "QuantumImmanantPetz/CatalogueClasses.lean": 5,
+    "QuantumImmanantPetz/CensusArithmetic.lean": 0,
+    "QuantumImmanantPetz/CensusCharacters.lean": 0,
+    "QuantumImmanantPetz/CensusData.lean": 0,
+    "QuantumImmanantPetz/CensusEvaluation.lean": 162,
+    "QuantumImmanantPetz/CentralAverage.lean": 7,
+    "QuantumImmanantPetz/CentralSwap.lean": 4,
+    "QuantumImmanantPetz/CharacterArithmetic.lean": 2,
+    "QuantumImmanantPetz/CharacterConvolution.lean": 3,
+    "QuantumImmanantPetz/CharacterCount.lean": 8,
+    "QuantumImmanantPetz/CharacterDegree.lean": 5,
+    "QuantumImmanantPetz/CharacterRows.lean": 2,
+    "QuantumImmanantPetz/CharacterSupport.lean": 3,
+    "QuantumImmanantPetz/Characters.lean": 17,
+    "QuantumImmanantPetz/ChargedTransfer.lean": 7,
+    "QuantumImmanantPetz/ClassicalCriterion.lean": 4,
+    "QuantumImmanantPetz/ClassicalOverlap.lean": 22,
+    "QuantumImmanantPetz/ClassicalRecovery.lean": 6,
+    "QuantumImmanantPetz/ClassicalRows.lean": 7,
+    "QuantumImmanantPetz/ClassicalSharpness.lean": 8,
+    "QuantumImmanantPetz/ColumnWeight.lean": 8,
+    "QuantumImmanantPetz/CommonChannel.lean": 2,
+    "QuantumImmanantPetz/Companion.lean": 5,
+    "QuantumImmanantPetz/ComplexSeparation.lean": 5,
+    "QuantumImmanantPetz/CompressedTrace.lean": 7,
+    "QuantumImmanantPetz/ConicReduction.lean": 3,
+    "QuantumImmanantPetz/Contrast.lean": 7,
+    "QuantumImmanantPetz/ControlGrids.lean": 21,
+    "QuantumImmanantPetz/ControlsActions.lean": 9,
+    "QuantumImmanantPetz/ControlsEstimates.lean": 6,
+    "QuantumImmanantPetz/ControlsOptics.lean": 6,
+    "QuantumImmanantPetz/ControlsRecovery.lean": 48,
+    "QuantumImmanantPetz/CoordinateReadout.lean": 12,
+    "QuantumImmanantPetz/Coverage.lean": 7,
+    "QuantumImmanantPetz/CrossCompression.lean": 5,
+    "QuantumImmanantPetz/CubeFactors.lean": 9,
+    "QuantumImmanantPetz/CubeMoments.lean": 3,
+    "QuantumImmanantPetz/CubeSeparation.lean": 10,
+    "QuantumImmanantPetz/CubeWeights.lean": 11,
+    "QuantumImmanantPetz/CutLoss.lean": 5,
+    "QuantumImmanantPetz/CycleExpansion.lean": 9,
+    "QuantumImmanantPetz/CycleMass.lean": 8,
+    "QuantumImmanantPetz/CyclePartition.lean": 9,
+    "QuantumImmanantPetz/DenseTests.lean": 6,
+    "QuantumImmanantPetz/Diagonal.lean": 9,
+    "QuantumImmanantPetz/DiagonalRows.lean": 6,
+    "QuantumImmanantPetz/Differential.lean": 9,
+    "QuantumImmanantPetz/DirectSum.lean": 10,
+    "QuantumImmanantPetz/DirectedGrid.lean": 6,
+    "QuantumImmanantPetz/DirectedShift.lean": 9,
+    "QuantumImmanantPetz/DisjointActions.lean": 4,
+    "QuantumImmanantPetz/DisjointMatches.lean": 5,
+    "QuantumImmanantPetz/DistinctCopies.lean": 6,
+    "QuantumImmanantPetz/DyadicWindow.lean": 2,
+    "QuantumImmanantPetz/Equality.lean": 12,
+    "QuantumImmanantPetz/Exceptional.lean": 7,
+    "QuantumImmanantPetz/ExceptionalCriterion.lean": 2,
+    "QuantumImmanantPetz/FactorBounds.lean": 4,
+    "QuantumImmanantPetz/Faithful.lean": 7,
+    "QuantumImmanantPetz/FaithfulGap.lean": 1,
+    "QuantumImmanantPetz/Fidelity.lean": 9,
+    "QuantumImmanantPetz/FidelityActions.lean": 2,
+    "QuantumImmanantPetz/FidelityCriterion.lean": 1,
+    "QuantumImmanantPetz/FidelityWords.lean": 13,
+    "QuantumImmanantPetz/FifthRoot.lean": 4,
+    "QuantumImmanantPetz/FiveCycles.lean": 4,
+    "QuantumImmanantPetz/FiveLetters.lean": 3,
+    "QuantumImmanantPetz/FlagBound.lean": 4,
+    "QuantumImmanantPetz/FourLetters.lean": 6,
+    "QuantumImmanantPetz/FullGroup.lean": 5,
+    "QuantumImmanantPetz/GaussianCoordinate.lean": 7,
+    "QuantumImmanantPetz/GaussianDensity.lean": 8,
+    "QuantumImmanantPetz/GaussianExpectation.lean": 3,
+    "QuantumImmanantPetz/GaussianRecovery.lean": 3,
+    "QuantumImmanantPetz/GaussianTests.lean": 4,
+    "QuantumImmanantPetz/GaussianWords.lean": 5,
+    "QuantumImmanantPetz/GramRows.lean": 10,
+    "QuantumImmanantPetz/GraphTheorem.lean": 2,
+    "QuantumImmanantPetz/HalfProjections.lean": 5,
+    "QuantumImmanantPetz/IncidentSigns.lean": 3,
+    "QuantumImmanantPetz/Increase.lean": 3,
+    "QuantumImmanantPetz/IntegralBounds.lean": 6,
+    "QuantumImmanantPetz/IntensityCriteria.lean": 4,
+    "QuantumImmanantPetz/Interior.lean": 6,
+    "QuantumImmanantPetz/Interpolation.lean": 4,
+    "QuantumImmanantPetz/InvariantBasis.lean": 4,
+    "QuantumImmanantPetz/InverseCriterion.lean": 3,
+    "QuantumImmanantPetz/InverseDerivative.lean": 6,
+    "QuantumImmanantPetz/InverseEnvelope.lean": 11,
+    "QuantumImmanantPetz/InverseExpectation.lean": 4,
+    "QuantumImmanantPetz/InverseMoment.lean": 6,
+    "QuantumImmanantPetz/InverseSign.lean": 4,
+    "QuantumImmanantPetz/InverseWeights.lean": 7,
+    "QuantumImmanantPetz/IrreduciblePart.lean": 3,
+    "QuantumImmanantPetz/Kraus.lean": 10,
+    "QuantumImmanantPetz/LabelCycles.lean": 5,
+    "QuantumImmanantPetz/LabelData.lean": 0,
+    "QuantumImmanantPetz/LabelEvaluation.lean": 363,
+    "QuantumImmanantPetz/LabelledCensus.lean": 3,
+    "QuantumImmanantPetz/LaplaceWeights.lean": 2,
+    "QuantumImmanantPetz/LinearDecoder.lean": 5,
+    "QuantumImmanantPetz/ListedGroup.lean": 6,
+    "QuantumImmanantPetz/LocalCycles.lean": 6,
+    "QuantumImmanantPetz/LocalTrace.lean": 3,
+    "QuantumImmanantPetz/LocalizedPair.lean": 5,
+    "QuantumImmanantPetz/Main.lean": 152,
+    "QuantumImmanantPetz/MarkedPair.lean": 2,
+    "QuantumImmanantPetz/MaskedGrid.lean": 4,
+    "QuantumImmanantPetz/MatchActions.lean": 4,
+    "QuantumImmanantPetz/MatchFactors.lean": 6,
+    "QuantumImmanantPetz/MatchProduct.lean": 4,
+    "QuantumImmanantPetz/MatchingTest.lean": 5,
+    "QuantumImmanantPetz/MatrixApprox.lean": 11,
+    "QuantumImmanantPetz/Mellin.lean": 8,
+    "QuantumImmanantPetz/MellinRotation.lean": 2,
+    "QuantumImmanantPetz/MinimalWord.lean": 3,
+    "QuantumImmanantPetz/MixedBound.lean": 6,
+    "QuantumImmanantPetz/MixedTrace.lean": 6,
+    "QuantumImmanantPetz/MixtureDistance.lean": 5,
+    "QuantumImmanantPetz/MixtureSupport.lean": 9,
+    "QuantumImmanantPetz/ModularAction.lean": 11,
+    "QuantumImmanantPetz/ModularPolarization.lean": 7,
+    "QuantumImmanantPetz/ModularReverse.lean": 5,
+    "QuantumImmanantPetz/MomentConvolution.lean": 6,
+    "QuantumImmanantPetz/MomentExpansion.lean": 6,
+    "QuantumImmanantPetz/MomentGrowth.lean": 7,
+    "QuantumImmanantPetz/NormalAverage.lean": 6,
+    "QuantumImmanantPetz/NormalCriterion.lean": 2,
+    "QuantumImmanantPetz/NormalOrders.lean": 3,
+    "QuantumImmanantPetz/Normalization.lean": 3,
+    "QuantumImmanantPetz/Nuclear.lean": 12,
+    "QuantumImmanantPetz/OpticalChannel.lean": 5,
+    "QuantumImmanantPetz/Optics.lean": 7,
+    "QuantumImmanantPetz/OptimalTests.lean": 4,
+    "QuantumImmanantPetz/OrbitCorners.lean": 5,
+    "QuantumImmanantPetz/OrbitRows.lean": 8,
+    "QuantumImmanantPetz/PairCentralizer.lean": 5,
+    "QuantumImmanantPetz/PairImage.lean": 6,
+    "QuantumImmanantPetz/PairSum.lean": 5,
+    "QuantumImmanantPetz/PairTest.lean": 6,
+    "QuantumImmanantPetz/PathDirection.lean": 5,
+    "QuantumImmanantPetz/Permanent.lean": 16,
+    "QuantumImmanantPetz/PermutationRanking.lean": 9,
+    "QuantumImmanantPetz/Perturbation.lean": 11,
+    "QuantumImmanantPetz/Petz.lean": 9,
+    "QuantumImmanantPetz/PetzComparison.lean": 3,
+    "QuantumImmanantPetz/PetzRate.lean": 5,
+    "QuantumImmanantPetz/PhaseCoefficients.lean": 5,
+    "QuantumImmanantPetz/PhasedDeterminant.lean": 7,
+    "QuantumImmanantPetz/PhasedPermanent.lean": 4,
+    "QuantumImmanantPetz/Phases.lean": 5,
+    "QuantumImmanantPetz/PhotonCounts.lean": 10,
+    "QuantumImmanantPetz/PhotonExpansion.lean": 9,
+    "QuantumImmanantPetz/Pinning.lean": 8,
+    "QuantumImmanantPetz/PointRecovery.lean": 2,
+    "QuantumImmanantPetz/PolarControl.lean": 7,
+    "QuantumImmanantPetz/PolynomialRows.lean": 7,
+    "QuantumImmanantPetz/PositiveNeighborhood.lean": 5,
+    "QuantumImmanantPetz/Posterior.lean": 15,
+    "QuantumImmanantPetz/PrescribedChannels.lean": 3,
+    "QuantumImmanantPetz/PrimeBound.lean": 2,
+    "QuantumImmanantPetz/PrimeSteps.lean": 6,
+    "QuantumImmanantPetz/PrincipalMinors.lean": 3,
+    "QuantumImmanantPetz/PriorAffinity.lean": 5,
+    "QuantumImmanantPetz/PrivateAtoms.lean": 9,
+    "QuantumImmanantPetz/PrivateBlocks.lean": 6,
+    "QuantumImmanantPetz/PureChannel.lean": 4,
+    "QuantumImmanantPetz/PureOutput.lean": 5,
+    "QuantumImmanantPetz/PureStates.lean": 11,
+    "QuantumImmanantPetz/QuantumCriterion.lean": 1,
+    "QuantumImmanantPetz/QuantumSharpness.lean": 2,
+    "QuantumImmanantPetz/RareLabel.lean": 11,
+    "QuantumImmanantPetz/RationalRows.lean": 3,
+    "QuantumImmanantPetz/ReadoutRisk.lean": 4,
+    "QuantumImmanantPetz/Reality.lean": 3,
+    "QuantumImmanantPetz/Reciprocal.lean": 7,
+    "QuantumImmanantPetz/Recovery.lean": 7,
+    "QuantumImmanantPetz/RectangularPolar.lean": 12,
+    "QuantumImmanantPetz/ReferenceBlocks.lean": 10,
+    "QuantumImmanantPetz/ReferenceEstimate.lean": 4,
+    "QuantumImmanantPetz/ReferenceSignal.lean": 5,
+    "QuantumImmanantPetz/ReferenceSplit.lean": 2,
+    "QuantumImmanantPetz/ReferenceTail.lean": 5,
+    "QuantumImmanantPetz/ReferenceTests.lean": 4,
+    "QuantumImmanantPetz/ReferenceWave.lean": 7,
+    "QuantumImmanantPetz/RegularCharacters.lean": 8,
+    "QuantumImmanantPetz/RepeatedMoments.lean": 5,
+    "QuantumImmanantPetz/Residual.lean": 6,
+    "QuantumImmanantPetz/ResolventBounds.lean": 6,
+    "QuantumImmanantPetz/RotatedChannel.lean": 4,
+    "QuantumImmanantPetz/RotatedRate.lean": 2,
+    "QuantumImmanantPetz/RotatedTests.lean": 4,
+    "QuantumImmanantPetz/RotationDensity.lean": 7,
+    "QuantumImmanantPetz/RotationEntries.lean": 10,
+    "QuantumImmanantPetz/RowAllowance.lean": 4,
+    "QuantumImmanantPetz/Saddle.lean": 4,
+    "QuantumImmanantPetz/SectorOptics.lean": 6,
+    "QuantumImmanantPetz/SevenBasis.lean": 3,
+    "QuantumImmanantPetz/SevenOutput.lean": 127,
+    "QuantumImmanantPetz/SevenPhotons.lean": 7,
+    "QuantumImmanantPetz/SevenTensor.lean": 127,
+    "QuantumImmanantPetz/SharedPowers.lean": 7,
+    "QuantumImmanantPetz/SharedSector.lean": 5,
+    "QuantumImmanantPetz/SharedSymbols.lean": 5,
+    "QuantumImmanantPetz/ShiftClasses.lean": 8,
+    "QuantumImmanantPetz/SmallCharacters.lean": 7,
+    "QuantumImmanantPetz/SmallOrbits.lean": 4,
+    "QuantumImmanantPetz/SmallPermanent.lean": 6,
+    "QuantumImmanantPetz/SpecGate.lean": 0,
+    "QuantumImmanantPetz/SpectralCut.lean": 5,
+    "QuantumImmanantPetz/SpectralInterior.lean": 4,
+    "QuantumImmanantPetz/SpectralWindow.lean": 8,
+    "QuantumImmanantPetz/Spectrum.lean": 17,
+    "QuantumImmanantPetz/SquareRoots.lean": 5,
+    "QuantumImmanantPetz/StepClasses.lean": 10,
+    "QuantumImmanantPetz/SwapAverage.lean": 7,
+    "QuantumImmanantPetz/SwapCutoff.lean": 3,
+    "QuantumImmanantPetz/SwapIsolation.lean": 7,
+    "QuantumImmanantPetz/SymmetricSteps.lean": 4,
+    "QuantumImmanantPetz/ThreeCancellation.lean": 5,
+    "QuantumImmanantPetz/TraceDistance.lean": 9,
+    "QuantumImmanantPetz/TraceFormula.lean": 10,
+    "QuantumImmanantPetz/TraceTests.lean": 8,
+    "QuantumImmanantPetz/Transfer.lean": 11,
+    "QuantumImmanantPetz/TriadTransform.lean": 4,
+    "QuantumImmanantPetz/TriangleSwaps.lean": 4,
+    "QuantumImmanantPetz/TripleFrames.lean": 3,
+    "QuantumImmanantPetz/TripleIncident.lean": 5,
+    "QuantumImmanantPetz/TripleRecovery.lean": 2,
+    "QuantumImmanantPetz/TripleScale.lean": 4,
+    "QuantumImmanantPetz/UniformRecovery.lean": 3,
+    "QuantumImmanantPetz/UniversalPhases.lean": 5,
+    "QuantumImmanantPetz/WeightedBlocks.lean": 8,
+    "QuantumImmanantPetz/WeightedInverse.lean": 11,
+    "QuantumImmanantPetz/WeightedRecovery.lean": 4,
+    "QuantumImmanantPetz/WeightedTest.lean": 9,
+    "QuantumImmanantPetz/Wick.lean": 6,
+    "QuantumImmanantPetz/WindowDecay.lean": 5,
+    "QuantumImmanantPetz/WindowEstimate.lean": 3,
+    "QuantumImmanantPetz/WordProjection.lean": 7,
+    "QuantumImmanantPetz/WordSpan.lean": 7
+  },
+  "threads": 8,
+  "total_lines": 47372
+}
